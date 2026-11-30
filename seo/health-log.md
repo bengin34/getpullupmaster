@@ -5,3 +5,9 @@
 - GSC: no access (sites list empty; service account not added to property). Skipped page-2/CTR analysis.
 - Fixed: `/privacy/` meta description trimmed to ~150 chars.
 - Left: add agent-ops-ga service account to GSC property for getpullupmaster.app.
+
+## 2026-11-30 (MEN-1517)
+- Crawl: 254 URLs. FATAL 0, REVENUE 0, FLUFF 0 (was FLUFF 1; privacy description fix holds). No regressions.
+- GSC: no access (sites list empty, second run in a row). Skipped page-2/CTR analysis.
+- Fixed: nothing needed.
+- Left: add agent-ops-ga service account (Restricted) to the Search Console property for getpullupmaster.app (owner-only UI step).
