@@ -11,3 +11,9 @@
 - GSC: no access (sites list empty, second run in a row). Skipped page-2/CTR analysis.
 - Fixed: nothing needed.
 - Left: add agent-ops-ga service account (Restricted) to the Search Console property for getpullupmaster.app (owner-only UI step).
+
+## 2026-12-12 (MEN-1722)
+- Crawl: 279 URLs (+25 from MEN-1708). FATAL 0, REVENUE 0, FLUFF 0. No regressions.
+- GSC: skipped, gcloud impersonation token failed (401). Third run without page-2/CTR data.
+- Fixed: nothing needed.
+- Left: add agent-ops-ga service account (Restricted) to the Search Console property for getpullupmaster.app (owner-only UI step).
