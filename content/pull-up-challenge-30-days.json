@@ -1,0 +1,467 @@
+{
+  "slugs": {
+    "en": "pull-up-challenge-30-days",
+    "de": "klimmzug-challenge-30-tage",
+    "tr": "30-gunluk-barfiks-challenge",
+    "es": "reto-dominadas-30-dias",
+    "fr": "defi-tractions-30-jours"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "30-Day Pull-Up Challenge: A Realistic Plan, Not Daily Max Reps",
+      "description": "30-day pull-up challenge: why doing pull-ups every day is risky, a 3-days-a-week plan for 30 days, beginner scaling and how PullUp Master adjusts it.",
+      "headline": "30-day pull-up challenge: a realistic plan, not daily max reps",
+      "subtitle": "Why every day backfires, how to scale it and how to retest on day 30",
+      "read_time": "8 min read",
+      "lede": "A good 30-day pull-up challenge trains pull-ups about three days a week, keeps most sets short of failure and ends with a retest on day 30. Doing them every single day is the part most challenges get wrong: tendons and muscles recover more slowly than the calendar suggests. We found no study of a 30-day pull-up challenge, so this plan applies general resistance-training evidence and says where it runs out.",
+      "body_html": "<h2>Is a 30-day pull-up challenge a good idea?</h2>\n<p>It can be, if you treat the 30 days as a container for a sensible plan and not as a promise of a result. We found no trial that tested a 30-day pull-up challenge, and none that compared pull-ups every day with pull-ups a few days a week. What exists is general evidence on how often and how hard to train. The American College of Sports Medicine (ACSM) position stand on progression in resistance training recommends two to three training days a week for novices, counting whole-body training.<sup>[1]</sup></p>\n<p>So the plan below uses that range as its backbone and labels everything else as coaching judgment. If you are not sure you can do even one rep yet, start with our <a href=\"/first-pull-up/\">first pull-up guide</a> and treat the 30 days as the first stage of it.</p>\n\n<h2>Why is doing pull-ups every day risky?</h2>\n<p>There is no evidence that daily pull-ups are needed, and there are several reasons to be careful.</p>\n<ul>\n<li><strong>Tendons work on a slower clock.</strong> In a review of tendon biology, collagen synthesis rises after exercise, peaks around 24 hours and stays elevated for about three days. The same review notes that repetitive use often leads to tendinopathy: pain during activity, tenderness and swelling.<sup>[4]</sup> It sets no rule for pull-ups, but it fits with spacing hard pulling days. Our <a href=\"/elbow-tendon-pain-pull-ups/\">elbow tendon guide</a> covers what to do when the elbow complains.</li>\n<li><strong>The lowering phase is hard on muscle.</strong> A review of delayed-onset muscle soreness suggests that athletes who train daily should reduce intensity and duration for one to two days after intense soreness-causing work, and that unfamiliar eccentric work should be introduced over one to two weeks.<sup>[5]</sup> Slow negatives are eccentric work, so build them in gradually. See <a href=\"/sore-after-pull-ups/\">sore after pull-ups</a>.</li>\n<li><strong>Failure costs recovery time.</strong> In ten resistance-trained men doing bench press and squat, sets taken to failure slowed the recovery of jump height and bar speed for up to 24 to 48 hours compared with the same volume stopped short of failure.<sup>[6]</sup> Pull-ups were not tested, but it is a good reason to leave a rep or two in reserve.</li>\n<li><strong>Frequency is not the driver.</strong> A meta-analysis of strength gains found that when weekly volume was matched, training frequency had no significant effect.<sup>[2]</sup> For muscle size, another meta-analysis found twice a week beat once a week with volume matched.<sup>[3]</sup> Both point to total weekly work, not to a daily habit.</li>\n</ul>\n<p>One caveat. Very easy daily practice, such as a few relaxed hangs or single clean reps far from failure, is a different thing from daily hard sets. We found no trial on it for pull-ups either, so read our <a href=\"/grease-the-groove-pull-ups/\">grease the groove guide</a> before you add it.</p>\n\n<h2>What does a realistic 30-day structure look like?</h2>\n<p>Use three main sessions a week, one light day and the rest as full rest. A main session means a few sets of the best version of the exercise you can control, stopped with one or two reps left. This table is an example built from the principles above, not a studied protocol.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Block</th><th>Days</th><th>Three main sessions</th><th>Light day</th><th>Aim</th></tr></thead>\n<tbody>\n<tr><td>Week 1</td><td>1-7</td><td>Day 1 baseline test, then 3 sets with 2 reps in reserve</td><td>Easy hangs or rows</td><td>Learn the movement, find your level</td></tr>\n<tr><td>Week 2</td><td>8-14</td><td>Same sets, add one rep to a set or use a lighter assist</td><td>Easy hangs or rows</td><td>Reps before anything else</td></tr>\n<tr><td>Week 3</td><td>15-21</td><td>Add one set to the first two sessions only</td><td>Easy hangs or rows</td><td>A little more volume</td></tr>\n<tr><td>Week 4</td><td>22-28</td><td>Repeat week 3, or drop one set if reps fell</td><td>Easy hangs or rows</td><td>Consolidate, do not chase</td></tr>\n<tr><td>Finish</td><td>29-30</td><td>Day 29 rest, day 30 retest</td><td>None</td><td>Compare with day 1</td></tr>\n</tbody></table></div>\n<p>A simple week: hard on Monday, Wednesday and Friday, light on Saturday, rest on Tuesday, Thursday and Sunday. If you miss a session, do not cram it into the next day. Pick the plan back up where it was. Our <a href=\"/how-often-to-do-pull-ups/\">frequency guide</a> and <a href=\"/pull-up-workout-plan/\">pull-up workout plan</a> go deeper on weekly volume.</p>\n\n<h2>How do you scale the challenge for a beginner?</h2>\n<p>Pick the row that matches your day 1 test and ignore the rest. Add reps before you add difficulty: in a trial comparing load progression with repetition progression, muscle adaptations were similar, so one more rep is a legitimate step up.<sup>[8]</sup> That trial did not use pull-ups.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Day 1 test</th><th>Main sessions</th><th>Light day</th></tr></thead>\n<tbody>\n<tr><td>Cannot do one pull-up</td><td>Dead hangs, scapular pulls, 3 to 5 slow negatives (count to five), rows</td><td>Short hangs, easy rows</td></tr>\n<tr><td>1 to 4 strict reps</td><td>2 to 3 strict reps per set plus a few band-assisted or negative reps</td><td>One easy set of strict reps, stop far from failure</td></tr>\n<tr><td>5 or more strict reps</td><td>Strict sets with 1 to 2 reps in reserve, one variation a week</td><td>Rows or hangs</td></tr>\n</tbody></table></div>\n<p>Details: our <a href=\"/dead-hang-benefits/\">dead hang guide</a>, <a href=\"/negative-pull-ups/\">negative pull-ups</a>, <a href=\"/band-assisted-pull-ups/\">band-assisted pull-ups</a> and <a href=\"/inverted-rows-pull-ups/\">inverted rows</a> pages show each step. For a total beginner the honest answer is that a first rep may not arrive in 30 days. Our <a href=\"/how-long-to-first-pull-up/\">timeline guide</a> explains why and gives rough ranges. Retesting on day 30 and seeing a longer hang, a slower negative or one more row is still progress.</p>\n\n<h2>When should you skip a session or stop?</h2>\n<p>Do not push through the signs below. Trends across several signs beat any single number, because the ACSM and European College of Sport Science consensus on overreaching found no single marker that is reliable on its own.<sup>[7]</sup></p>\n<ul>\n<li>Reps fall in two sessions in a row: take an easier week.</li>\n<li>Elbow or shoulder pain at the bar, pain sharper than muscle ache or pain still there the next day: switch to an easier variation or rest.</li>\n<li>You cannot reach a full hang or full range because of soreness: wait a day.</li>\n<li>Sleep is poor for several days: cut one set.</li>\n</ul>\n<p>Persistent pain, numbness or weakness in the arm is a reason to see a clinician. Do not train hard through it to protect a streak. A streak that ends in a tendon injury is not a win.</p>\n\n<h2>How does the PullUp Master app plan it?</h2>\n<p>A fixed 30-day script cannot react to how you feel, which is the weakest point of most challenges. The PullUp Master app plans session by session instead. It places you on a progression block and guides every set and rest. After each session you rate it Easy, OK, Hard or Failed, and the plan adjusts the next one: a sore elbow or a failed set lowers the next day's load instead of pushing it up. Its early blocks schedule hang holds and scapular pulls, and it estimates how many weeks your first rep is away from your logged sessions.</p>\n<p>That estimate is a moving forecast, not a promise, and the app is a training tool, not medical advice. You can run any 30-day challenge without it by logging every set and following the rules above.</p>\n\n<h2>What do we not know yet?</h2>\n<ul>\n<li>No study tested a 30-day pull-up challenge or measured how many reps people gain from one.</li>\n<li>No trial compared daily pull-ups with three days a week. The frequency findings above come from other exercises.<sup>[2]</sup><sup>[3]</sup></li>\n<li>The recovery data on failure come from ten trained men doing bench press and squat.<sup>[6]</sup></li>\n<li>The weekly layout and the table above are coaching judgment, not tested protocols.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Can you do pull-ups every day for 30 days?",
+          "a": "It is not necessary and carries risk. The ACSM suggests two to three training days a week for novices, and tendon recovery runs over about three days. Easy daily hangs are different, but no pull-up trial supports daily hard sets."
+        },
+        {
+          "q": "How many pull-ups should you do on day 1 of the challenge?",
+          "a": "Do a baseline test, not a max effort set: record how many strict reps you can do or how long you can hang. Then start the plan at 2 reps in reserve on every set."
+        },
+        {
+          "q": "Will I get my first pull-up in 30 days?",
+          "a": "Maybe, but no study promises it. If you can already lower slowly from the top you may be close, while a beginner who cannot hang 10 seconds usually needs longer. A longer hang or slower negative on day 30 still counts."
+        },
+        {
+          "q": "What if I miss a day of the challenge?",
+          "a": "Skip it and carry on with the next planned session. Cramming two sessions together adds fatigue without adding value."
+        },
+        {
+          "q": "What should I do on rest days?",
+          "a": "Rest. On the light day, do easy hangs or rows that leave you fresh for the next main session. Walking is fine."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American College of Sports Medicine. American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 2009.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+        },
+        {
+          "label": "Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. Sports Medicine, 2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+        },
+        {
+          "label": "Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+        },
+        {
+          "label": "Magnusson SP, Langberg H, Kjaer M. The pathogenesis of tendinopathy: balancing the response to loading. Nature Reviews Rheumatology, 2010.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20308995/"
+        },
+        {
+          "label": "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12617692/"
+        },
+        {
+          "label": "Moran-Navarro R, Perez CE, Mora-Rodriguez R, et al. Time course of recovery following resistance training leading or not to failure. European Journal of Applied Physiology, 2017.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28965198/"
+        },
+        {
+          "label": "Meeusen R, Duclos M, Foster C, et al. Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Medicine & Science in Sports & Exercise, 2013.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+        },
+        {
+          "label": "Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ, 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/first-pull-up/",
+          "title": "How to do your first pull-up"
+        },
+        {
+          "href": "/how-long-to-first-pull-up/",
+          "title": "How long does it take to do a pull-up?"
+        },
+        {
+          "href": "/how-often-to-do-pull-ups/",
+          "title": "How often should you do pull-ups? Frequency, weekly volume and recovery"
+        },
+        {
+          "href": "/pull-up-workout-plan/",
+          "title": "Pull-up workout plan: a weekly routine to add reps"
+        },
+        {
+          "href": "/negative-pull-ups/",
+          "title": "Negative pull-ups: how eccentric training builds your first pull-up"
+        },
+        {
+          "href": "/sore-after-pull-ups/",
+          "title": "Sore after pull-ups: how long it lasts, whether to train and when to worry"
+        }
+      ]
+    },
+    "de": {
+      "title": "Klimmzug-Challenge 30 Tage: realistischer Plan, nicht täglich",
+      "description": "Klimmzug-Challenge 30 Tage: warum tägliche Klimmzüge riskant sind, ein Plan mit 3 Einheiten pro Woche, Anfänger-Anpassung und wie PullUp Master steuert.",
+      "headline": "Klimmzug-Challenge 30 Tage: ein realistischer Plan statt täglich Maximum",
+      "subtitle": "Warum „jeden Tag“ nach hinten losgeht, wie du anpasst und an Tag 30 neu testest",
+      "read_time": "8 Min. Lesezeit",
+      "lede": "Eine gute 30-Tage-Klimmzug-Challenge trainiert Klimmzüge etwa dreimal pro Woche, beendet die meisten Sätze vor dem Muskelversagen und schließt mit einem Test an Tag 30. Täglich zu trainieren ist der Teil, den die meisten Challenges falsch machen: Sehnen und Muskeln erholen sich langsamer, als der Kalender vermuten lässt. Eine Studie zu einer 30-Tage-Klimmzug-Challenge haben wir nicht gefunden. Dieser Plan überträgt deshalb allgemeine Befunde zum Krafttraining und sagt, wo die Belege enden.",
+      "body_html": "<h2>Ist eine 30-Tage-Klimmzug-Challenge sinnvoll?</h2>\n<p>Sie kann es sein, wenn du die 30 Tage als Rahmen für einen vernünftigen Plan nutzt und nicht als Ergebnisgarantie. Wir haben keine Studie gefunden, die eine 30-Tage-Klimmzug-Challenge getestet hat, und keine, die tägliche Klimmzüge mit Klimmzügen an wenigen Tagen pro Woche verglich. Es gibt nur allgemeine Befunde dazu, wie oft und wie hart man trainieren sollte. Das Positionspapier des American College of Sports Medicine (ACSM) zur Progression im Krafttraining empfiehlt Einsteigern zwei bis drei Trainingstage pro Woche, gerechnet über das gesamte Training.<sup>[1]</sup></p>\n<p>Der Plan unten nutzt diesen Bereich als Gerüst und kennzeichnet alles andere als Trainererfahrung. Wenn du noch nicht sicher bist, ob du einen einzigen Klimmzug schaffst, beginne mit unserem <a href=\"/de/erster-klimmzug/\">Ratgeber zum ersten Klimmzug</a> und sieh die 30 Tage als dessen erste Stufe.</p>\n\n<h2>Warum sind tägliche Klimmzüge riskant?</h2>\n<p>Dass tägliche Klimmzüge nötig wären, ist nicht belegt, und es gibt mehrere Gründe zur Vorsicht.</p>\n<ul>\n<li><strong>Sehnen laufen langsamer.</strong> In einem Review zur Sehnenbiologie steigt die Kollagensynthese nach dem Training, erreicht nach etwa 24 Stunden ihren Höhepunkt und bleibt rund drei Tage erhöht. Derselbe Review hält fest, dass wiederholte Belastung oft zu einer Tendinopathie führt: Schmerz bei Aktivität, Druckempfindlichkeit und Schwellung.<sup>[4]</sup> Eine Regel für Klimmzüge gibt er nicht vor, aber er passt dazu, harte Zugtage zu verteilen. Unser <a href=\"/de/ellenbogen-sehnenschmerzen-klimmzug/\">Ratgeber zu Ellenbogen-Sehnenschmerzen</a> sagt, was du tun kannst, wenn der Ellenbogen meldet.</li>\n<li><strong>Die Absenkphase fordert den Muskel.</strong> Ein Review zum verzögert einsetzenden Muskelkater legt nahe, dass Sportler, die täglich trainieren, Intensität und Dauer nach intensiver, Muskelkater auslösender Arbeit ein bis zwei Tage reduzieren sollten und dass ungewohnte exzentrische Arbeit über ein bis zwei Wochen eingeführt werden sollte.<sup>[5]</sup> Langsame Negative sind exzentrische Arbeit, also baue sie schrittweise auf. Siehe <a href=\"/de/muskelkater-klimmzug/\">Muskelkater nach Klimmzügen</a>.</li>\n<li><strong>Muskelversagen kostet Erholungszeit.</strong> Bei zehn krafttrainierten Männern mit Bankdrücken und Kniebeuge verlangsamten Sätze bis zum Versagen die Erholung von Sprunghöhe und Stangengeschwindigkeit um bis zu 24 bis 48 Stunden, verglichen mit gleichem Volumen vor dem Versagen.<sup>[6]</sup> Klimmzüge wurden nicht getestet, aber es ist ein guter Grund, ein bis zwei Wiederholungen Reserve zu lassen.</li>\n<li><strong>Die Frequenz ist nicht der Treiber.</strong> Eine Metaanalyse zu Kraftzuwächsen fand, dass die Trainingshäufigkeit bei gleichem Wochenvolumen keinen signifikanten Effekt hatte.<sup>[2]</sup> Für die Muskelgröße fand eine andere Metaanalyse bei gleichem Volumen zweimal pro Woche besser als einmal.<sup>[3]</sup> Beides spricht für die gesamte Wochenarbeit, nicht für eine tägliche Gewohnheit.</li>\n</ul>\n<p>Eine Einschränkung: Sehr leichte tägliche Übung, etwa ein paar entspannte Hangs oder einzelne saubere Wiederholungen weit vom Versagen entfernt, ist etwas anderes als tägliche harte Sätze. Auch dazu haben wir keine Studie für Klimmzüge gefunden. Lies deshalb unseren <a href=\"/de/grease-the-groove-klimmzuege/\">Ratgeber zu Grease the Groove</a>, bevor du es ergänzt.</p>\n\n<h2>Wie sieht eine realistische 30-Tage-Struktur aus?</h2>\n<p>Plane drei Haupteinheiten pro Woche, einen leichten Tag und sonst volle Ruhe. Eine Haupteinheit sind wenige Sätze der besten Variante, die du kontrollieren kannst, mit ein oder zwei Wiederholungen Reserve. Diese Tabelle ist ein Beispiel aus den Prinzipien oben, kein geprüftes Protokoll.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Block</th><th>Tage</th><th>Drei Haupteinheiten</th><th>Leichter Tag</th><th>Ziel</th></tr></thead>\n<tbody>\n<tr><td>Woche 1</td><td>1-7</td><td>Tag 1 Basistest, danach 3 Sätze mit 2 Wiederholungen Reserve</td><td>Leichte Hangs oder Rudern</td><td>Bewegung lernen, Niveau finden</td></tr>\n<tr><td>Woche 2</td><td>8-14</td><td>Gleiche Sätze, eine Wiederholung mehr pro Satz oder weniger Hilfe</td><td>Leichte Hangs oder Rudern</td><td>Erst Wiederholungen</td></tr>\n<tr><td>Woche 3</td><td>15-21</td><td>Nur in den ersten zwei Einheiten einen Satz mehr</td><td>Leichte Hangs oder Rudern</td><td>Etwas mehr Volumen</td></tr>\n<tr><td>Woche 4</td><td>22-28</td><td>Woche 3 wiederholen oder einen Satz streichen, wenn die Wiederholungen sanken</td><td>Leichte Hangs oder Rudern</td><td>Festigen, nicht jagen</td></tr>\n<tr><td>Abschluss</td><td>29-30</td><td>Tag 29 Ruhe, Tag 30 Test</td><td>Keiner</td><td>Mit Tag 1 vergleichen</td></tr>\n</tbody></table></div>\n<p>Eine einfache Woche: hart am Montag, Mittwoch und Freitag, leicht am Samstag, Ruhe am Dienstag, Donnerstag und Sonntag. Verpasst du eine Einheit, quetsche sie nicht in den nächsten Tag. Nimm den Plan dort wieder auf, wo er stand. Unser <a href=\"/de/klimmzuege-wie-oft-trainieren/\">Ratgeber zur Trainingshäufigkeit</a> und der <a href=\"/de/klimmzug-trainingsplan/\">Klimmzug-Trainingsplan</a> gehen tiefer auf das Wochenvolumen ein.</p>\n\n<h2>Wie passt du die Challenge als Anfänger an?</h2>\n<p>Wähle die Zeile, die zu deinem Test an Tag 1 passt, und ignoriere den Rest. Steigere zuerst die Wiederholungen, dann die Schwierigkeit: In einer Studie, die Lastprogression mit Wiederholungsprogression verglich, waren die Muskelanpassungen ähnlich. Eine Wiederholung mehr ist also ein legitimer Schritt nach oben.<sup>[8]</sup> Diese Studie nutzte keine Klimmzüge.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Test an Tag 1</th><th>Haupteinheiten</th><th>Leichter Tag</th></tr></thead>\n<tbody>\n<tr><td>Kein Klimmzug möglich</td><td>Dead Hangs, Scapula Pulls, 3 bis 5 langsame Negative (bis fünf zählen), Rudern</td><td>Kurze Hangs, leichtes Rudern</td></tr>\n<tr><td>1 bis 4 saubere Wiederholungen</td><td>2 bis 3 saubere Wiederholungen pro Satz plus einige Wiederholungen mit Band oder Negative</td><td>Ein leichter Satz sauberer Wiederholungen, weit vom Versagen</td></tr>\n<tr><td>5 oder mehr saubere Wiederholungen</td><td>Strikte Sätze mit 1 bis 2 Wiederholungen Reserve, eine Variante pro Woche</td><td>Rudern oder Hangs</td></tr>\n</tbody></table></div>\n<p>Details: Unsere Seiten zum <a href=\"/de/dead-hang-vorteile/\">Dead Hang</a>, zu <a href=\"/de/negative-klimmzuege/\">negativen Klimmzügen</a>, <a href=\"/de/klimmzug-mit-widerstandsband/\">Klimmzügen mit Band</a> und <a href=\"/de/umgekehrtes-rudern-klimmzug/\">umgekehrtem Rudern</a> zeigen jeden Schritt. Für absolute Anfänger lautet die ehrliche Antwort, dass der erste Klimmzug in 30 Tagen vielleicht nicht kommt. Unser <a href=\"/de/wie-lange-bis-zum-ersten-klimmzug/\">Zeitplan-Ratgeber</a> erklärt, warum, und nennt grobe Bereiche. Ein längerer Hang, ein langsameres Negativ oder eine Rudern-Wiederholung mehr bei der Wiederholung an Tag 30 ist trotzdem Fortschritt.</p>\n\n<h2>Wann solltest du aussetzen oder aufhören?</h2>\n<p>Drücke nicht durch die folgenden Zeichen. Trends über mehrere Zeichen sind besser als eine einzelne Zahl, denn der Konsens von European College of Sport Science und ACSM zum Übertraining fand keinen einzelnen Marker, der allein verlässlich ist.<sup>[7]</sup></p>\n<ul>\n<li>Die Wiederholungen sinken in zwei Einheiten hintereinander: Nimm eine leichtere Woche.</li>\n<li>Ellenbogen- oder Schulterschmerz an der Stange, Schmerz schärfer als Muskelkater oder noch am nächsten Tag da: Wechsle auf eine leichtere Variante oder ruhe.</li>\n<li>Du erreichst wegen Muskelkater keinen vollen Hang oder keine volle Bewegungsweite: Warte einen Tag.</li>\n<li>Der Schlaf ist mehrere Tage schlecht: Streiche einen Satz.</li>\n</ul>\n<p>Anhaltender Schmerz, Taubheit oder Schwäche im Arm sind ein Grund, ärztlichen Rat zu holen. Trainiere nicht hart weiter, um eine Serie zu retten. Eine Serie, die in einer Sehnenverletzung endet, ist kein Sieg.</p>\n\n<h2>Wie plant die PullUp-Master-App das?</h2>\n<p>Ein starres 30-Tage-Skript kann nicht auf dein Befinden reagieren, und das ist die größte Schwäche der meisten Challenges. Die PullUp-Master-App plant stattdessen Einheit für Einheit. Sie ordnet dich einem Progressionsblock zu und führt dich durch jeden Satz und jede Pause. Nach jeder Einheit bewertest du sie mit Easy, OK, Hard oder Failed, und der Plan passt die nächste an: Ein schmerzender Ellenbogen oder ein gescheiterter Satz senkt die Last des nächsten Tages, statt sie zu erhöhen. In den frühen Blöcken stehen Hang-Holds und Scapula Pulls, und aus deinen geloggten Einheiten schätzt sie, wie viele Wochen dein erster Klimmzug entfernt ist.</p>\n<p>Diese Schätzung ist eine Prognose im Fluss, kein Versprechen, und die App ist ein Trainingswerkzeug, keine medizinische Beratung. Jede 30-Tage-Challenge funktioniert auch ohne sie, wenn du jeden Satz protokollierst und die Regeln oben befolgst.</p>\n\n<h2>Was wissen wir noch nicht?</h2>\n<ul>\n<li>Keine Studie hat eine 30-Tage-Klimmzug-Challenge getestet oder gemessen, wie viele Wiederholungen man dabei gewinnt.</li>\n<li>Kein Versuch hat tägliche Klimmzüge mit drei Tagen pro Woche verglichen. Die Frequenzbefunde oben stammen von anderen Übungen.<sup>[2]</sup><sup>[3]</sup></li>\n<li>Die Erholungsdaten zum Muskelversagen stammen von zehn trainierten Männern mit Bankdrücken und Kniebeuge.<sup>[6]</sup></li>\n<li>Das Wochenmuster und die Tabelle oben sind Trainererfahrung, keine geprüften Protokolle.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Kannst du 30 Tage lang jeden Tag Klimmzüge machen?",
+          "a": "Nötig ist es nicht, und es birgt Risiken. Das ACSM empfiehlt Einsteigern zwei bis drei Trainingstage pro Woche, und die Sehnenerholung läuft über etwa drei Tage. Leichte tägliche Hangs sind etwas anderes, aber keine Klimmzug-Studie stützt tägliche harte Sätze."
+        },
+        {
+          "q": "Wie viele Klimmzüge solltest du an Tag 1 machen?",
+          "a": "Mache einen Basistest, keinen Maximalsatz: Notiere, wie viele saubere Wiederholungen du schaffst oder wie lange du hängst. Starte dann den Plan mit 2 Wiederholungen Reserve in jedem Satz."
+        },
+        {
+          "q": "Schaffe ich in 30 Tagen meinen ersten Klimmzug?",
+          "a": "Vielleicht, aber keine Studie verspricht es. Wenn du dich oben schon langsam ablassen kannst, bist du womöglich nah dran. Wer keine 10 Sekunden hängen kann, braucht meist länger. Ein längerer Hang oder ein langsameres Negativ an Tag 30 zählt trotzdem."
+        },
+        {
+          "q": "Was tun, wenn ich einen Tag der Challenge verpasse?",
+          "a": "Lass ihn aus und mach mit der nächsten geplanten Einheit weiter. Zwei Einheiten zusammenzudrängen erhöht die Ermüdung, ohne etwas zu bringen."
+        },
+        {
+          "q": "Was mache ich an Ruhetagen?",
+          "a": "Ruhe. Am leichten Tag mach leichte Hangs oder Rudern, nach denen du für die nächste Haupteinheit frisch bleibst. Spazierengehen ist in Ordnung."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American College of Sports Medicine. American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 2009.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+        },
+        {
+          "label": "Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. Sports Medicine, 2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+        },
+        {
+          "label": "Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+        },
+        {
+          "label": "Magnusson SP, Langberg H, Kjaer M. The pathogenesis of tendinopathy: balancing the response to loading. Nature Reviews Rheumatology, 2010.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20308995/"
+        },
+        {
+          "label": "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12617692/"
+        },
+        {
+          "label": "Moran-Navarro R, Perez CE, Mora-Rodriguez R, et al. Time course of recovery following resistance training leading or not to failure. European Journal of Applied Physiology, 2017.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28965198/"
+        },
+        {
+          "label": "Meeusen R, Duclos M, Foster C, et al. Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Medicine & Science in Sports & Exercise, 2013.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+        },
+        {
+          "label": "Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ, 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/erster-klimmzug/",
+          "title": "So schaffst du deinen ersten Klimmzug"
+        },
+        {
+          "href": "/de/wie-lange-bis-zum-ersten-klimmzug/",
+          "title": "Wie lange dauert es bis zum ersten Klimmzug?"
+        },
+        {
+          "href": "/de/klimmzuege-wie-oft-trainieren/",
+          "title": "Wie oft solltest du Klimmzüge trainieren? Frequenz, Wochenvolumen und Erholung"
+        },
+        {
+          "href": "/de/klimmzug-trainingsplan/",
+          "title": "Klimmzug Trainingsplan: So steigerst du deine Wiederholungen"
+        },
+        {
+          "href": "/de/negative-klimmzuege/",
+          "title": "Negative Klimmzüge: So baut exzentrisches Training deinen ersten Klimmzug auf"
+        },
+        {
+          "href": "/de/muskelkater-klimmzug/",
+          "title": "Muskelkater nach Klimmzügen: wie lange er dauert, ob du trainieren darfst und wann du aufpassen solltest"
+        }
+      ]
+    },
+    "tr": {
+      "title": "30 Günlük Barfiks Challenge: Gerçekçi Plan, Her Gün Değil",
+      "description": "30 günlük barfiks challenge: her gün barfiksin neden riskli olduğu, haftada 3 seanslık 30 günlük plan, başlangıç uyarlaması ve PullUp Master'ın planlaması.",
+      "headline": "30 günlük barfiks challenge: her gün maksimum değil, gerçekçi bir plan",
+      "subtitle": "Neden \"her gün\" ters teper, nasıl ölçeklenir ve 30. günde nasıl yeniden test edilir",
+      "read_time": "8 dk okuma",
+      "lede": "İyi bir 30 günlük barfiks challenge haftada yaklaşık üç gün barfiks çalışır, setlerin çoğunu tükenmeden bitirir ve 30. günde bir yeniden testle kapanır. Her gün yapmak, çoğu challenge'ın yanlış yaptığı kısım: tendonlar ve kaslar takvimin ima ettiğinden daha yavaş toparlanır. 30 günlük bir barfiks challenge'ını inceleyen bir çalışma bulamadık; bu plan genel direnç antrenmanı bulgularını uyguluyor ve kanıtın nerede bittiğini söylüyor.",
+      "body_html": "<h2>30 günlük barfiks challenge iyi bir fikir mi?</h2>\n<p>Olabilir; 30 günü bir sonuç sözü olarak değil, mantıklı bir planın çerçevesi olarak görürsen. 30 günlük bir barfiks challenge'ını test eden bir çalışma bulamadık, her gün barfiksi haftada birkaç günle karşılaştıran bir çalışma da yok. Elimizde yalnızca ne sıklıkta ve ne kadar sert çalışılacağına dair genel bulgular var. Amerikan Spor Hekimliği Koleji'nin (ACSM) direnç antrenmanında ilerleme üzerine görüş bildirisi, acemiler için tüm vücut antrenmanı dahil haftada iki ila üç antrenman günü öneriyor.<sup>[1]</sup></p>\n<p>Aşağıdaki plan bu aralığı iskelet olarak kullanıyor ve geri kalan her şeyi antrenörlük yargısı olarak etiketliyor. Henüz tek bir tekrar yapıp yapamayacağından emin değilsen, önce <a href=\"/tr/ilk-barfiks/\">ilk barfiks rehberimizle</a> başla ve 30 günü onun ilk aşaması say.</p>\n\n<h2>Her gün barfiks yapmak neden riskli?</h2>\n<p>Günlük barfiksin gerekli olduğuna dair kanıt yok ve dikkatli olmak için birkaç neden var.</p>\n<ul>\n<li><strong>Tendonlar daha yavaş bir saatte çalışır.</strong> Tendon biyolojisi üzerine bir derlemede kolajen sentezi egzersizden sonra artıyor, yaklaşık 24 saatte zirve yapıyor ve yaklaşık üç gün yüksek kalıyor. Aynı derleme, tekrarlayan kullanımın sık sık tendinopatiye yol açtığını belirtiyor: hareket sırasında ağrı, hassasiyet ve şişlik.<sup>[4]</sup> Barfiks için bir kural koymuyor, ama sert çekme günlerini aralamakla uyumlu. <a href=\"/tr/barfiks-dirsek-agrisi-tendon/\">Dirsek tendon rehberimiz</a>, dirsek şikâyet ettiğinde ne yapacağını anlatıyor.</li>\n<li><strong>İniş fazı kas için zordur.</strong> Gecikmiş kas ağrısı üzerine bir derleme, her gün antrenman yapan sporcuların yoğun, kas ağrısı yapan çalışmadan sonra bir ila iki gün şiddeti ve süreyi azaltmasını, alışılmadık eksantrik çalışmanın ise bir ila iki hafta içinde kademeli tanıtılmasını öneriyor.<sup>[5]</sup> Yavaş negatifler eksantrik çalışmadır; bu yüzden onları kademeli ekle. Bkz. <a href=\"/tr/barfiks-sonrasi-kas-agrisi/\">barfiks sonrası kas ağrısı</a>.</li>\n<li><strong>Tükenme toparlanma süresine mal olur.</strong> Bench press ve squat yapan on kuvvet antrenmanlı erkekte, tükenmeye kadar giden setler, aynı hacmin tükenmeden bitirilmesine kıyasla sıçrama yüksekliği ve bar hızının toparlanmasını 24 ila 48 saate kadar yavaşlattı.<sup>[6]</sup> Barfiks test edilmedi, ama bir iki tekrar rezerv bırakmak için iyi bir neden.</li>\n<li><strong>Sıklık belirleyici değil.</strong> Kuvvet kazanımları üzerine bir meta-analiz, haftalık hacim eşitlendiğinde antrenman sıklığının anlamlı bir etkisi olmadığını buldu.<sup>[2]</sup> Kas boyutu için başka bir meta-analiz, hacim eşitken haftada iki kez çalışmanın bir kezden iyi olduğunu buldu.<sup>[3]</sup> İkisi de günlük bir alışkanlığı değil, toplam haftalık işi işaret ediyor.</li>\n</ul>\n<p>Bir not: Birkaç rahat asılma ya da tükenmeden çok uzak tek temiz tekrar gibi çok kolay günlük pratik, her gün sert set yapmaktan farklı bir şey. Barfiks için bunu da test eden bir çalışma bulamadık; eklemeden önce <a href=\"/tr/grease-the-groove-barfiks/\">grease the groove rehberimizi</a> oku.</p>\n\n<h2>Gerçekçi bir 30 günlük yapı nasıl görünür?</h2>\n<p>Haftada üç ana seans, bir hafif gün ve geri kalanında tam dinlenme kullan. Ana seans, kontrol edebildiğin en iyi egzersiz versiyonunun birkaç seti; bir iki tekrar rezervle bitirilir. Bu tablo yukarıdaki ilkelerden türetilmiş bir örnek, test edilmiş bir protokol değil.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Blok</th><th>Günler</th><th>Üç ana seans</th><th>Hafif gün</th><th>Amaç</th></tr></thead>\n<tbody>\n<tr><td>1. hafta</td><td>1-7</td><td>1. gün başlangıç testi, sonra 2 tekrar rezervli 3 set</td><td>Kolay asılma ya da kürek</td><td>Hareketi öğren, seviyeni bul</td></tr>\n<tr><td>2. hafta</td><td>8-14</td><td>Aynı setler, bir sete bir tekrar ekle ya da daha az yardım kullan</td><td>Kolay asılma ya da kürek</td><td>Önce tekrar</td></tr>\n<tr><td>3. hafta</td><td>15-21</td><td>Yalnızca ilk iki seansa bir set ekle</td><td>Kolay asılma ya da kürek</td><td>Biraz daha hacim</td></tr>\n<tr><td>4. hafta</td><td>22-28</td><td>3. haftayı tekrarla, tekrarlar düştüyse bir set çıkar</td><td>Kolay asılma ya da kürek</td><td>Pekiştir, kovalama</td></tr>\n<tr><td>Bitiş</td><td>29-30</td><td>29. gün dinlenme, 30. gün yeniden test</td><td>Yok</td><td>1. günle karşılaştır</td></tr>\n</tbody></table></div>\n<p>Hafif günün amacı yorulmak değil, hareketi taze tutmaktır; bir sonraki ana seansa kollar dinlenmiş girmelisin. Her seanstan sonra tekrar sayını, setleri ve nasıl hissettirdiğini yaz; planı ayarlamak için elindeki tek gerçek veri bu kayıt olacak. Sayılar 30. günde yeniden test sırasında anlam kazanır.</p>\n<p>Basit bir hafta: pazartesi, çarşamba ve cuma sert; cumartesi hafif; salı, perşembe ve pazar dinlenme. Bir seansı kaçırırsan ertesi güne sıkıştırma. Planı kaldığı yerden sürdür. <a href=\"/tr/haftada-kac-gun-barfiks/\">Sıklık rehberimiz</a> ve <a href=\"/tr/barfiks-antrenman-programi/\">barfiks antrenman programı</a> haftalık hacmi daha derin anlatıyor.</p>\n\n<h2>Challenge'ı başlangıç seviyesi için nasıl ölçeklersin?</h2>\n<p>1. gün testine uyan satırı seç, gerisini boşver. Zorluktan önce tekrar ekle: yük artırmayı tekrar artırmayla karşılaştıran bir çalışmada kas uyumları benzerdi; yani bir tekrar fazlası meşru bir basamak.<sup>[8]</sup> O çalışmada barfiks kullanılmadı.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>1. gün testi</th><th>Ana seanslar</th><th>Hafif gün</th></tr></thead>\n<tbody>\n<tr><td>Tek barfiks yapamıyorsun</td><td>Dead hang, skapular çekişler, 3 ila 5 yavaş negatif (beşe kadar say), kürek</td><td>Kısa asılmalar, kolay kürek</td></tr>\n<tr><td>1 ila 4 temiz tekrar</td><td>Sette 2 ila 3 temiz tekrar ve birkaç bantlı ya da negatif tekrar</td><td>Tükenmeden çok uzak bir kolay temiz tekrar seti</td></tr>\n<tr><td>5 ve üzeri temiz tekrar</td><td>1 ila 2 tekrar rezervli katı setler, haftada bir varyasyon</td><td>Kürek ya da asılma</td></tr>\n</tbody></table></div>\n<p>Ayrıntılar için <a href=\"/tr/dead-hang-faydalari/\">dead hang rehberi</a>, <a href=\"/tr/negatif-barfiks/\">negatif barfiks</a>, <a href=\"/tr/bantli-barfiks/\">bantlı barfiks</a> ve <a href=\"/tr/australian-pull-up-barfiks/\">australian pull-up</a> sayfaları her adımı gösteriyor. Tam başlangıçtaki biri için dürüst cevap şu: ilk tekrar 30 günde gelmeyebilir. <a href=\"/tr/ilk-barfiks-ne-kadar-surer/\">Zaman çizelgesi rehberimiz</a> nedenini açıklıyor ve kaba aralıklar veriyor. 30. günde yeniden test edip daha uzun bir asılma, daha yavaş bir negatif ya da bir kürek tekrarı fazlası görmek yine ilerlemedir.</p>\n\n<h2>Ne zaman seans atlamalı ya da durmalısın?</h2>\n<p>Aşağıdaki işaretlerin üstüne basma. Tek bir sayıdan çok, birkaç işaretteki eğilim önemli; çünkü Avrupa Spor Bilimi Koleji ile ACSM'nin aşırı antrenman uzlaşı metni, tek başına güvenilir tek bir belirteç bulamadı.<sup>[7]</sup></p>\n<ul>\n<li>Tekrarlar üst üste iki seansta düşüyor: daha hafif bir hafta yap.</li>\n<li>Barda dirsek ya da omuz ağrısı, kas ağrısından keskin ya da ertesi gün de süren ağrı: daha kolay bir varyasyona geç ya da dinlen.</li>\n<li>Ağrı yüzünden tam asılma ya da tam hareket açıklığına ulaşamıyorsun: bir gün bekle.</li>\n<li>Uyku birkaç gün kötü: bir set çıkar.</li>\n</ul>\n<p>Tek bir kötü seans bir sorun değildir; bir sonrakini hafif tut ve nasıl gittiğine bak. Sorun, aynı işaretlerin birkaç seans boyunca birikmesidir. Kolda süren ağrı, uyuşma ya da güçsüzlük bir sağlık uzmanına görünmek için yeterli neden. Seriyi korumak için sert antrenmanı sürdürme. Tendon yaralanmasıyla biten bir seri kazanç değildir.</p>\n\n<h2>PullUp Master uygulaması bunu nasıl planlar?</h2>\n<p>Sabit bir 30 günlük senaryo nasıl hissettiğine tepki veremez; çoğu challenge'ın en zayıf noktası bu. PullUp Master uygulaması bunun yerine seans seans planlar. Seni bir ilerleme bloğuna yerleştirir ve her seti ve dinlenmeyi yönlendirir. Her seanstan sonra Easy, OK, Hard ya da Failed olarak puanlarsın ve plan bir sonrakini buna göre ayarlar: ağrıyan bir dirsek ya da başarısız bir set, ertesi günün yükünü artırmak yerine düşürür. İlk bloklarda asılma tutuşları ve skapular çekişler yer alır ve kayıtlı seanslarından ilk tekrarının kaç hafta uzakta olduğunu tahmin eder.</p>\n<p>Bu tahmin hareketli bir öngörüdür, söz değil; uygulama da bir antrenman aracıdır, tıbbi tavsiye değil. Her seti kaydedip yukarıdaki kuralları izlersen herhangi bir 30 günlük challenge'ı onsuz da yürütebilirsin.</p>\n\n<h2>Henüz ne bilmiyoruz?</h2>\n<ul>\n<li>Hiçbir çalışma 30 günlük bir barfiks challenge'ını test etmedi ya da insanların bundan kaç tekrar kazandığını ölçmedi.</li>\n<li>Hiçbir deneme günlük barfiksi haftada üç günle karşılaştırmadı. Yukarıdaki sıklık bulguları başka egzersizlerden geliyor.<sup>[2]</sup><sup>[3]</sup></li>\n<li>Tükenmeyle ilgili toparlanma verileri, bench press ve squat yapan on antrenmanlı erkekten geliyor.<sup>[6]</sup></li>\n<li>Haftalık düzen ve yukarıdaki tablo antrenörlük yargısıdır, test edilmiş protokol değil.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "30 gün boyunca her gün barfiks yapılır mı?",
+          "a": "Gerekli değil ve risk taşıyor. ACSM acemiler için haftada iki ila üç antrenman günü öneriyor; tendon toparlanması yaklaşık üç güne yayılıyor. Kolay günlük asılmalar farklı, ama hiçbir barfiks çalışması günlük sert setleri desteklemiyor."
+        },
+        {
+          "q": "Challenge'ın 1. gününde kaç barfiks yapmalısın?",
+          "a": "Maksimum set değil, başlangıç testi yap: kaç temiz tekrar yapabildiğini ya da ne kadar asılabildiğini kaydet. Sonra plana her sette 2 tekrar rezervle başla."
+        },
+        {
+          "q": "30 günde ilk barfiksimi çekebilir miyim?",
+          "a": "Belki, ama hiçbir çalışma bunu vaat etmiyor. Üstten yavaşça inebiliyorsan yakın olabilirsin; 10 saniye asılamayan biri genelde daha uzun süreye ihtiyaç duyar. 30. günde daha uzun bir asılma ya da daha yavaş bir negatif yine sayılır."
+        },
+        {
+          "q": "Challenge'da bir günü kaçırırsam ne olur?",
+          "a": "Atla ve sıradaki planlı seansla devam et. İki seansı birleştirmek değer katmadan yorgunluk ekler."
+        },
+        {
+          "q": "Dinlenme günlerinde ne yapmalıyım?",
+          "a": "Dinlen. Hafif günde, bir sonraki ana seansa taze gireceğin kolay asılma ya da kürek yap. Yürüyüş sorun değil."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American College of Sports Medicine. American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 2009.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+        },
+        {
+          "label": "Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. Sports Medicine, 2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+        },
+        {
+          "label": "Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+        },
+        {
+          "label": "Magnusson SP, Langberg H, Kjaer M. The pathogenesis of tendinopathy: balancing the response to loading. Nature Reviews Rheumatology, 2010.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20308995/"
+        },
+        {
+          "label": "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12617692/"
+        },
+        {
+          "label": "Moran-Navarro R, Perez CE, Mora-Rodriguez R, et al. Time course of recovery following resistance training leading or not to failure. European Journal of Applied Physiology, 2017.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28965198/"
+        },
+        {
+          "label": "Meeusen R, Duclos M, Foster C, et al. Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Medicine & Science in Sports & Exercise, 2013.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+        },
+        {
+          "label": "Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ, 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/ilk-barfiks/",
+          "title": "İlk barfiks nasıl çekilir"
+        },
+        {
+          "href": "/tr/ilk-barfiks-ne-kadar-surer/",
+          "title": "İlk barfiks ne kadar sürer?"
+        },
+        {
+          "href": "/tr/haftada-kac-gun-barfiks/",
+          "title": "Haftada kaç gün barfiks yapmalısın? Sıklık, haftalık hacim ve toparlanma"
+        },
+        {
+          "href": "/tr/barfiks-antrenman-programi/",
+          "title": "Barfiks antrenman programı: tekrar sayını artıran haftalık plan"
+        },
+        {
+          "href": "/tr/negatif-barfiks/",
+          "title": "Negatif barfiks: eksantrik antrenman ilk barfiksini nasıl kurar"
+        },
+        {
+          "href": "/tr/barfiks-sonrasi-kas-agrisi/",
+          "title": "Barfiks sonrası kas ağrısı: ne kadar sürer, antrenman yapmalı mısın, ne zaman endişelenmeli"
+        }
+      ]
+    },
+    "es": {
+      "title": "Reto de dominadas en 30 días: plan realista, no a diario",
+      "description": "Reto de dominadas en 30 días: por qué hacerlas a diario es arriesgado, un plan de 3 sesiones por semana, adaptación para principiantes y cómo lo planifica PullUp Master.",
+      "headline": "Reto de dominadas en 30 días: un plan realista, no máximos diarios",
+      "subtitle": "Por qué \"todos los días\" sale mal, cómo escalarlo y cómo repetir el test el día 30",
+      "read_time": "8 min de lectura",
+      "lede": "Un buen reto de dominadas en 30 días entrena dominadas unos tres días por semana, deja la mayoría de las series lejos del fallo y termina con un nuevo test el día 30. Hacerlas todos los días es lo que la mayoría de los retos hace mal: los tendones y los músculos se recuperan más despacio de lo que sugiere el calendario. No encontramos ningún estudio de un reto de dominadas de 30 días, así que este plan aplica evidencia general de entrenamiento de fuerza y dice dónde se acaba.",
+      "body_html": "<h2>¿Es buena idea un reto de dominadas en 30 días?</h2>\n<p>Puede serlo, si tomas los 30 días como el marco de un plan sensato y no como la promesa de un resultado. No encontramos ningún ensayo que probara un reto de dominadas de 30 días, ni uno que comparara dominadas diarias con dominadas unos pocos días por semana. Lo que existe es evidencia general sobre con qué frecuencia y con qué dureza entrenar. La declaración de posición del American College of Sports Medicine (ACSM) sobre la progresión en el entrenamiento de resistencia recomienda dos a tres días de entrenamiento por semana para principiantes, contando el entrenamiento de cuerpo entero.<sup>[1]</sup></p>\n<p>El plan de abajo usa ese rango como columna vertebral y etiqueta todo lo demás como criterio de entrenador. Si no estás seguro de poder hacer ni una repetición, empieza por nuestra <a href=\"/es/primera-dominada/\">guía de la primera dominada</a> y toma los 30 días como su primera etapa.</p>\n\n<h2>¿Por qué es arriesgado hacer dominadas todos los días?</h2>\n<p>No hay evidencia de que las dominadas diarias sean necesarias, y hay varios motivos para tener cuidado.</p>\n<ul>\n<li><strong>Los tendones van con un reloj más lento.</strong> En una revisión sobre biología del tendón, la síntesis de colágeno aumenta tras el ejercicio, alcanza su máximo hacia las 24 horas y permanece elevada unos tres días. La misma revisión señala que el uso repetitivo suele llevar a una tendinopatía: dolor durante la actividad, sensibilidad e hinchazón.<sup>[4]</sup> No fija una regla para las dominadas, pero encaja con espaciar los días duros de tirón. Nuestra <a href=\"/es/dolor-codo-tendones-dominadas/\">guía de tendones del codo</a> explica qué hacer cuando el codo protesta.</li>\n<li><strong>La fase de bajada exige al músculo.</strong> Una revisión sobre las agujetas sugiere que los deportistas que entrenan a diario reduzcan la intensidad y la duración durante uno o dos días tras un trabajo intenso que provoque agujetas, y que el trabajo excéntrico poco habitual se introduzca a lo largo de una o dos semanas.<sup>[5]</sup> Las negativas lentas son trabajo excéntrico, así que añádelas poco a poco. Mira las <a href=\"/es/agujetas-dominadas/\">agujetas tras las dominadas</a>.</li>\n<li><strong>El fallo cuesta tiempo de recuperación.</strong> En diez hombres entrenados en fuerza que hacían press de banca y sentadilla, las series llevadas al fallo ralentizaron la recuperación de la altura de salto y la velocidad de la barra hasta 24 a 48 horas, frente al mismo volumen detenido antes del fallo.<sup>[6]</sup> No se probaron dominadas, pero es un buen motivo para dejar una o dos repeticiones en reserva.</li>\n<li><strong>La frecuencia no es el motor.</strong> Un metaanálisis sobre ganancias de fuerza halló que, con el volumen semanal igualado, la frecuencia de entrenamiento no tuvo un efecto significativo.<sup>[2]</sup> Para el tamaño muscular, otro metaanálisis halló que entrenar dos veces por semana superaba a una con el volumen igualado.<sup>[3]</sup> Ambos apuntan al trabajo semanal total, no a un hábito diario.</li>\n</ul>\n<p>Una salvedad: la práctica diaria muy fácil, como unos cuantos colgados relajados o repeticiones limpias sueltas muy lejos del fallo, es distinta de las series duras diarias. Tampoco encontramos ningún ensayo sobre eso con dominadas, así que lee nuestra <a href=\"/es/grease-the-groove-dominadas/\">guía de grease the groove</a> antes de añadirlo.</p>\n\n<h2>¿Cómo es una estructura realista de 30 días?</h2>\n<p>Usa tres sesiones principales por semana, un día ligero y el resto de descanso completo. Una sesión principal son unas pocas series de la mejor versión del ejercicio que puedas controlar, terminadas con una o dos repeticiones en reserva. Esta tabla es un ejemplo construido con los principios de arriba, no un protocolo estudiado.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Bloque</th><th>Días</th><th>Tres sesiones principales</th><th>Día ligero</th><th>Objetivo</th></tr></thead>\n<tbody>\n<tr><td>Semana 1</td><td>1-7</td><td>Día 1 test inicial, luego 3 series con 2 repeticiones en reserva</td><td>Colgados fáciles o remos</td><td>Aprender el movimiento, hallar tu nivel</td></tr>\n<tr><td>Semana 2</td><td>8-14</td><td>Mismas series, una repetición más en una serie o menos ayuda</td><td>Colgados fáciles o remos</td><td>Primero repeticiones</td></tr>\n<tr><td>Semana 3</td><td>15-21</td><td>Una serie más solo en las dos primeras sesiones</td><td>Colgados fáciles o remos</td><td>Un poco más de volumen</td></tr>\n<tr><td>Semana 4</td><td>22-28</td><td>Repite la semana 3, o quita una serie si bajaron las repeticiones</td><td>Colgados fáciles o remos</td><td>Consolidar, no perseguir</td></tr>\n<tr><td>Final</td><td>29-30</td><td>Día 29 descanso, día 30 nuevo test</td><td>Ninguno</td><td>Comparar con el día 1</td></tr>\n</tbody></table></div>\n<p>Una semana sencilla: duro el lunes, miércoles y viernes, ligero el sábado, descanso martes, jueves y domingo. Si fallas una sesión, no la amontones al día siguiente. Retoma el plan donde estaba. Nuestra <a href=\"/es/cuantas-veces-entrenar-dominadas/\">guía de frecuencia</a> y la <a href=\"/es/rutina-dominadas/\">rutina de dominadas</a> profundizan en el volumen semanal.</p>\n\n<h2>¿Cómo escalas el reto si eres principiante?</h2>\n<p>Elige la fila que corresponda a tu test del día 1 e ignora el resto. Añade repeticiones antes que dificultad: en un ensayo que comparó la progresión de carga con la de repeticiones, las adaptaciones musculares fueron similares, así que una repetición más es un paso legítimo.<sup>[8]</sup> Ese ensayo no usó dominadas.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Test del día 1</th><th>Sesiones principales</th><th>Día ligero</th></tr></thead>\n<tbody>\n<tr><td>No haces ni una dominada</td><td>Dead hangs, dominadas escapulares, 3 a 5 negativas lentas (cuenta hasta cinco), remos</td><td>Colgados cortos, remos fáciles</td></tr>\n<tr><td>1 a 4 repeticiones estrictas</td><td>2 a 3 repeticiones estrictas por serie más unas cuantas con banda o negativas</td><td>Una serie fácil de repeticiones estrictas, lejos del fallo</td></tr>\n<tr><td>5 o más repeticiones estrictas</td><td>Series estrictas con 1 a 2 repeticiones en reserva, una variante por semana</td><td>Remos o colgados</td></tr>\n</tbody></table></div>\n<p>Detalles: nuestras páginas del <a href=\"/es/beneficios-dead-hang/\">dead hang</a>, las <a href=\"/es/dominadas-negativas/\">dominadas negativas</a>, las <a href=\"/es/dominadas-con-banda/\">dominadas con banda</a> y el <a href=\"/es/remo-invertido-dominadas/\">remo invertido</a> muestran cada paso. Para un principiante total la respuesta honesta es que la primera repetición puede no llegar en 30 días. Nuestra <a href=\"/es/cuanto-tarda-primera-dominada/\">guía de plazos</a> explica por qué y da rangos aproximados. Repetir el test el día 30 y ver un colgado más largo, una negativa más lenta o un remo más sigue siendo progreso.</p>\n\n<h2>¿Cuándo debes saltarte una sesión o parar?</h2>\n<p>No fuerces las señales de abajo. Las tendencias en varias señales valen más que un solo número, porque el consenso del European College of Sport Science y el ACSM sobre el sobreentrenamiento no halló ningún marcador fiable por sí solo.<sup>[7]</sup></p>\n<ul>\n<li>Las repeticiones bajan en dos sesiones seguidas: haz una semana más suave.</li>\n<li>Dolor de codo u hombro en la barra, dolor más agudo que una molestia muscular o que sigue al día siguiente: pasa a una variante más fácil o descansa.</li>\n<li>No llegas a un colgado completo ni al rango completo por las agujetas: espera un día.</li>\n<li>El sueño es malo durante varios días: quita una serie.</li>\n</ul>\n<p>El dolor persistente, el entumecimiento o la debilidad en el brazo son motivo para ver a un profesional sanitario. No sigas entrenando duro para proteger una racha. Una racha que acaba en una lesión de tendón no es una victoria.</p>\n\n<h2>¿Cómo lo planifica la app PullUp Master?</h2>\n<p>Un guion fijo de 30 días no puede reaccionar a cómo te sientes, y ese es el punto más débil de la mayoría de los retos. La app PullUp Master planifica sesión a sesión. Te coloca en un bloque de progresión y guía cada serie y cada descanso. Tras cada sesión la valoras como Easy, OK, Hard o Failed, y el plan ajusta la siguiente: un codo dolorido o una serie fallida baja la carga del día siguiente en lugar de subirla. Sus primeros bloques programan colgados isométricos y dominadas escapulares, y estima cuántas semanas te faltan para tu primera repetición a partir de tus sesiones registradas.</p>\n<p>Esa estimación es un pronóstico que se mueve, no una promesa, y la app es una herramienta de entrenamiento, no consejo médico. Puedes hacer cualquier reto de 30 días sin ella si registras cada serie y sigues las reglas de arriba.</p>\n\n<h2>¿Qué todavía no sabemos?</h2>\n<ul>\n<li>Ningún estudio probó un reto de dominadas de 30 días ni midió cuántas repeticiones se ganan con él.</li>\n<li>Ningún ensayo comparó dominadas diarias con tres días por semana. Los hallazgos de frecuencia de arriba vienen de otros ejercicios.<sup>[2]</sup><sup>[3]</sup></li>\n<li>Los datos de recuperación sobre el fallo proceden de diez hombres entrenados con press de banca y sentadilla.<sup>[6]</sup></li>\n<li>La estructura semanal y la tabla de arriba son criterio de entrenador, no protocolos probados.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "¿Se pueden hacer dominadas todos los días durante 30 días?",
+          "a": "No es necesario y conlleva riesgo. El ACSM sugiere dos a tres días de entrenamiento por semana para principiantes, y la recuperación del tendón se extiende unos tres días. Los colgados fáciles diarios son otra cosa, pero ningún ensayo con dominadas respalda las series duras diarias."
+        },
+        {
+          "q": "¿Cuántas dominadas debes hacer el día 1 del reto?",
+          "a": "Haz un test inicial, no una serie máxima: anota cuántas repeticiones estrictas haces o cuánto aguantas colgado. Luego empieza el plan con 2 repeticiones en reserva en cada serie."
+        },
+        {
+          "q": "¿Conseguiré mi primera dominada en 30 días?",
+          "a": "Quizá, pero ningún estudio lo promete. Si ya puedes bajar despacio desde arriba, puede que estés cerca; quien no aguanta 10 segundos colgado suele necesitar más tiempo. Un colgado más largo o una negativa más lenta el día 30 también cuenta."
+        },
+        {
+          "q": "¿Qué hago si me salto un día del reto?",
+          "a": "Sáltalo y sigue con la siguiente sesión prevista. Juntar dos sesiones añade fatiga sin añadir valor."
+        },
+        {
+          "q": "¿Qué debo hacer en los días de descanso?",
+          "a": "Descansar. El día ligero haz colgados fáciles o remos que te dejen fresco para la siguiente sesión principal. Caminar está bien."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American College of Sports Medicine. American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 2009.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+        },
+        {
+          "label": "Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. Sports Medicine, 2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+        },
+        {
+          "label": "Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+        },
+        {
+          "label": "Magnusson SP, Langberg H, Kjaer M. The pathogenesis of tendinopathy: balancing the response to loading. Nature Reviews Rheumatology, 2010.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20308995/"
+        },
+        {
+          "label": "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12617692/"
+        },
+        {
+          "label": "Moran-Navarro R, Perez CE, Mora-Rodriguez R, et al. Time course of recovery following resistance training leading or not to failure. European Journal of Applied Physiology, 2017.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28965198/"
+        },
+        {
+          "label": "Meeusen R, Duclos M, Foster C, et al. Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Medicine & Science in Sports & Exercise, 2013.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+        },
+        {
+          "label": "Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ, 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/primera-dominada/",
+          "title": "Cómo hacer tu primera dominada"
+        },
+        {
+          "href": "/es/cuanto-tarda-primera-dominada/",
+          "title": "¿Cuánto se tarda en hacer la primera dominada?"
+        },
+        {
+          "href": "/es/cuantas-veces-entrenar-dominadas/",
+          "title": "¿Cuántas veces a la semana entrenar dominadas? Frecuencia, volumen semanal y recuperación"
+        },
+        {
+          "href": "/es/rutina-dominadas/",
+          "title": "Rutina de dominadas para ganar repeticiones"
+        },
+        {
+          "href": "/es/dominadas-negativas/",
+          "title": "Dominadas negativas: cómo el trabajo excéntrico construye tu primera dominada"
+        },
+        {
+          "href": "/es/agujetas-dominadas/",
+          "title": "Agujetas tras las dominadas: cuánto duran, si debes entrenar y cuándo preocuparte"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Défi tractions 30 jours : un plan réaliste, pas de max",
+      "description": "Défi tractions 30 jours : pourquoi en faire tous les jours est risqué, un plan à 3 séances par semaine, adaptation débutant et planification par PullUp Master.",
+      "headline": "Défi tractions 30 jours : un plan réaliste, pas des max quotidiens",
+      "subtitle": "Pourquoi « tous les jours » se retourne contre toi, comment l'adapter et refaire le test au jour 30",
+      "read_time": "8 min de lecture",
+      "lede": "Un bon défi tractions de 30 jours entraîne les tractions environ trois jours par semaine, garde la plupart des séries loin de l'échec et se termine par un nouveau test au jour 30. Les faire tous les jours est ce que la plupart des défis font de travers : tendons et muscles récupèrent plus lentement que le calendrier ne le laisse croire. Nous n'avons trouvé aucune étude sur un défi tractions de 30 jours ; ce plan applique donc des données générales sur la musculation et dit où elles s'arrêtent.",
+      "body_html": "<h2>Un défi tractions de 30 jours est-il une bonne idée ?</h2>\n<p>Il peut l'être, si tu prends les 30 jours comme le cadre d'un plan sensé et non comme la promesse d'un résultat. Nous n'avons trouvé aucun essai testant un défi tractions de 30 jours, ni aucun comparant des tractions quotidiennes à des tractions quelques jours par semaine. Il existe seulement des données générales sur la fréquence et l'intensité de l'entraînement. La prise de position de l'American College of Sports Medicine (ACSM) sur la progression en musculation recommande deux à trois jours d'entraînement par semaine pour les débutants, en comptant l'entraînement du corps entier.<sup>[1]</sup></p>\n<p>Le plan ci-dessous prend cette fourchette comme colonne vertébrale et présente tout le reste comme du jugement d'entraîneur. Si tu n'es pas sûr de pouvoir faire une seule répétition, commence par notre <a href=\"/fr/premiere-traction/\">guide de la première traction</a> et vois les 30 jours comme sa première étape.</p>\n\n<h2>Pourquoi faire des tractions tous les jours est-il risqué ?</h2>\n<p>Rien ne prouve que des tractions quotidiennes soient nécessaires, et plusieurs raisons invitent à la prudence.</p>\n<ul>\n<li><strong>Les tendons suivent une horloge plus lente.</strong> Dans une revue sur la biologie du tendon, la synthèse de collagène augmente après l'exercice, atteint son pic vers 24 heures et reste élevée environ trois jours. La même revue note que l'usage répétitif mène souvent à une tendinopathie : douleur pendant l'activité, sensibilité et gonflement.<sup>[4]</sup> Elle ne fixe pas de règle pour les tractions, mais elle va dans le sens d'espacer les jours de tirage intenses. Notre <a href=\"/fr/douleur-coude-tendons-tractions/\">guide des tendons du coude</a> explique quoi faire quand le coude proteste.</li>\n<li><strong>La phase de descente sollicite le muscle.</strong> Une revue sur les courbatures suggère que les sportifs qui s'entraînent tous les jours réduisent l'intensité et la durée pendant un à deux jours après un travail intense provoquant des courbatures, et que le travail excentrique inhabituel soit introduit sur une à deux semaines.<sup>[5]</sup> Les négatives lentes sont du travail excentrique : ajoute-les progressivement. Voir les <a href=\"/fr/courbatures-tractions/\">courbatures après les tractions</a>.</li>\n<li><strong>L'échec coûte du temps de récupération.</strong> Chez dix hommes entraînés en force faisant développé couché et squat, les séries menées à l'échec ont ralenti la récupération de la hauteur de saut et de la vitesse de barre jusqu'à 24 à 48 heures, par rapport au même volume arrêté avant l'échec.<sup>[6]</sup> Les tractions n'ont pas été testées, mais c'est une bonne raison de garder une ou deux répétitions en réserve.</li>\n<li><strong>La fréquence n'est pas le moteur.</strong> Une méta-analyse sur les gains de force a trouvé qu'à volume hebdomadaire égal, la fréquence d'entraînement n'avait pas d'effet significatif.<sup>[2]</sup> Pour la taille musculaire, une autre méta-analyse a trouvé que s'entraîner deux fois par semaine valait mieux qu'une fois à volume égal.<sup>[3]</sup> Les deux désignent le travail hebdomadaire total, pas une habitude quotidienne.</li>\n</ul>\n<p>Une réserve : une pratique quotidienne très facile, comme quelques suspensions détendues ou des répétitions propres isolées loin de l'échec, est autre chose que des séries dures chaque jour. Nous n'avons pas non plus trouvé d'essai sur cela avec des tractions ; lis donc notre <a href=\"/fr/grease-the-groove-tractions/\">guide du grease the groove</a> avant de l'ajouter.</p>\n\n<h2>À quoi ressemble une structure réaliste de 30 jours ?</h2>\n<p>Prévois trois séances principales par semaine, une journée légère et le reste en repos complet. Une séance principale, ce sont quelques séries de la meilleure version de l'exercice que tu contrôles, arrêtées avec une ou deux répétitions de réserve. Ce tableau est un exemple construit à partir des principes ci-dessus, pas un protocole étudié.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Bloc</th><th>Jours</th><th>Trois séances principales</th><th>Jour léger</th><th>Objectif</th></tr></thead>\n<tbody>\n<tr><td>Semaine 1</td><td>1-7</td><td>Jour 1 test de départ, puis 3 séries avec 2 répétitions de réserve</td><td>Suspensions faciles ou rowings</td><td>Apprendre le mouvement, trouver ton niveau</td></tr>\n<tr><td>Semaine 2</td><td>8-14</td><td>Mêmes séries, une répétition de plus sur une série ou moins d'aide</td><td>Suspensions faciles ou rowings</td><td>Les répétitions d'abord</td></tr>\n<tr><td>Semaine 3</td><td>15-21</td><td>Une série en plus seulement sur les deux premières séances</td><td>Suspensions faciles ou rowings</td><td>Un peu plus de volume</td></tr>\n<tr><td>Semaine 4</td><td>22-28</td><td>Refais la semaine 3, ou retire une série si les répétitions ont baissé</td><td>Suspensions faciles ou rowings</td><td>Consolider, ne pas courir après</td></tr>\n<tr><td>Fin</td><td>29-30</td><td>Jour 29 repos, jour 30 nouveau test</td><td>Aucun</td><td>Comparer au jour 1</td></tr>\n</tbody></table></div>\n<p>Une semaine simple : dur le lundi, le mercredi et le vendredi, léger le samedi, repos le mardi, le jeudi et le dimanche. Si tu rates une séance, ne la tasse pas dans le lendemain. Reprends le plan là où il en était. Notre <a href=\"/fr/tractions-frequence-entrainement/\">guide de la fréquence</a> et le <a href=\"/fr/programme-tractions/\">programme de tractions</a> détaillent le volume hebdomadaire.</p>\n\n<h2>Comment adapter le défi quand on débute ?</h2>\n<p>Choisis la ligne qui correspond à ton test du jour 1 et ignore le reste. Ajoute des répétitions avant d'ajouter de la difficulté : dans un essai comparant la progression de charge à la progression en répétitions, les adaptations musculaires étaient similaires ; une répétition de plus est donc un échelon légitime.<sup>[8]</sup> Cet essai n'utilisait pas de tractions.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Test du jour 1</th><th>Séances principales</th><th>Jour léger</th></tr></thead>\n<tbody>\n<tr><td>Aucune traction possible</td><td>Dead hangs, tractions scapulaires, 3 à 5 négatives lentes (compte jusqu'à cinq), rowings</td><td>Suspensions courtes, rowings faciles</td></tr>\n<tr><td>1 à 4 répétitions strictes</td><td>2 à 3 répétitions strictes par série plus quelques répétitions avec élastique ou négatives</td><td>Une série facile de répétitions strictes, loin de l'échec</td></tr>\n<tr><td>5 répétitions strictes ou plus</td><td>Séries strictes avec 1 à 2 répétitions de réserve, une variante par semaine</td><td>Rowings ou suspensions</td></tr>\n</tbody></table></div>\n<p>Détails : nos pages sur le <a href=\"/fr/bienfaits-dead-hang/\">dead hang</a>, les <a href=\"/fr/tractions-negatives/\">tractions négatives</a>, les <a href=\"/fr/tractions-avec-elastique/\">tractions avec élastique</a> et le <a href=\"/fr/rowing-inverse-tractions/\">rowing inversé</a> montrent chaque étape. Pour un vrai débutant, la réponse honnête est que la première répétition peut ne pas venir en 30 jours. Notre <a href=\"/fr/combien-de-temps-premiere-traction/\">guide des délais</a> explique pourquoi et donne des fourchettes approximatives. Refaire le test au jour 30 et voir une suspension plus longue, une négative plus lente ou un rowing de plus reste un progrès.</p>\n\n<h2>Quand faut-il sauter une séance ou s'arrêter ?</h2>\n<p>Ne force pas sur les signes ci-dessous. Les tendances sur plusieurs signes valent mieux qu'un seul chiffre, car le consensus de l'European College of Sport Science et de l'ACSM sur le surentraînement n'a trouvé aucun marqueur fiable à lui seul.<sup>[7]</sup></p>\n<ul>\n<li>Les répétitions baissent sur deux séances de suite : fais une semaine plus légère.</li>\n<li>Douleur au coude ou à l'épaule à la barre, douleur plus vive qu'une gêne musculaire ou encore là le lendemain : passe à une variante plus facile ou repose-toi.</li>\n<li>Tu n'atteins pas une suspension complète ou l'amplitude complète à cause des courbatures : attends un jour.</li>\n<li>Le sommeil est mauvais plusieurs jours : retire une série.</li>\n</ul>\n<p>Une douleur persistante, un engourdissement ou une faiblesse du bras justifient de voir un professionnel de santé. Ne continue pas à t'entraîner dur pour sauver une série de jours. Une série qui finit en blessure du tendon n'est pas une victoire.</p>\n\n<h2>Comment l'appli PullUp Master planifie-t-elle cela ?</h2>\n<p>Un script fixe de 30 jours ne peut pas réagir à ton état, ce qui est le point faible de la plupart des défis. L'appli PullUp Master planifie séance par séance. Elle te place dans un bloc de progression et guide chaque série et chaque repos. Après chaque séance, tu la notes Easy, OK, Hard ou Failed, et le plan ajuste la suivante : un coude douloureux ou une série ratée baisse la charge du lendemain au lieu de la monter. Ses premiers blocs programment des suspensions maintenues et des tractions scapulaires, et elle estime à partir de tes séances enregistrées combien de semaines te séparent de ta première répétition.</p>\n<p>Cette estimation est une prévision mouvante, pas une promesse, et l'appli est un outil d'entraînement, pas un avis médical. Tu peux suivre n'importe quel défi de 30 jours sans elle en notant chaque série et en suivant les règles ci-dessus.</p>\n\n<h2>Que ne sait-on pas encore ?</h2>\n<ul>\n<li>Aucune étude n'a testé un défi tractions de 30 jours ni mesuré combien de répétitions on y gagne.</li>\n<li>Aucun essai n'a comparé des tractions quotidiennes à trois jours par semaine. Les résultats sur la fréquence ci-dessus viennent d'autres exercices.<sup>[2]</sup><sup>[3]</sup></li>\n<li>Les données de récupération sur l'échec viennent de dix hommes entraînés faisant développé couché et squat.<sup>[6]</sup></li>\n<li>La semaine type et le tableau ci-dessus relèvent du jugement d'entraîneur, pas de protocoles testés.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Peut-on faire des tractions tous les jours pendant 30 jours ?",
+          "a": "Ce n'est pas nécessaire et cela comporte un risque. L'ACSM suggère deux à trois jours d'entraînement par semaine pour les débutants, et la récupération du tendon s'étale sur environ trois jours. Des suspensions faciles quotidiennes sont autre chose, mais aucun essai sur les tractions ne soutient des séries dures chaque jour."
+        },
+        {
+          "q": "Combien de tractions faire le jour 1 du défi ?",
+          "a": "Fais un test de départ, pas une série maximale : note combien de répétitions strictes tu fais ou combien de temps tu tiens suspendu. Commence ensuite le plan avec 2 répétitions de réserve à chaque série."
+        },
+        {
+          "q": "Aurai-je ma première traction en 30 jours ?",
+          "a": "Peut-être, mais aucune étude ne le promet. Si tu sais déjà redescendre lentement depuis le haut, tu es peut-être proche ; qui ne tient pas 10 secondes suspendu a généralement besoin de plus de temps. Une suspension plus longue ou une négative plus lente au jour 30 compte aussi."
+        },
+        {
+          "q": "Que faire si je rate un jour du défi ?",
+          "a": "Saute-le et reprends à la prochaine séance prévue. Regrouper deux séances ajoute de la fatigue sans apporter de valeur."
+        },
+        {
+          "q": "Que faire les jours de repos ?",
+          "a": "Te reposer. Le jour léger, fais des suspensions faciles ou des rowings qui te laissent frais pour la prochaine séance principale. Marcher convient."
+        }
+      ],
+      "sources": [
+        {
+          "label": "American College of Sports Medicine. American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. Medicine & Science in Sports & Exercise, 2009.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+        },
+        {
+          "label": "Grgic J, Schoenfeld BJ, Davies TB, et al. Effect of resistance training frequency on gains in muscular strength: a systematic review and meta-analysis. Sports Medicine, 2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29470825/"
+        },
+        {
+          "label": "Schoenfeld BJ, Ogborn D, Krieger JW. Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis. Sports Medicine, 2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+        },
+        {
+          "label": "Magnusson SP, Langberg H, Kjaer M. The pathogenesis of tendinopathy: balancing the response to loading. Nature Reviews Rheumatology, 2010.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20308995/"
+        },
+        {
+          "label": "Cheung K, Hume P, Maxwell L. Delayed onset muscle soreness: treatment strategies and performance factors. Sports Medicine, 2003.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12617692/"
+        },
+        {
+          "label": "Moran-Navarro R, Perez CE, Mora-Rodriguez R, et al. Time course of recovery following resistance training leading or not to failure. European Journal of Applied Physiology, 2017.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28965198/"
+        },
+        {
+          "label": "Meeusen R, Duclos M, Foster C, et al. Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the European College of Sport Science and the American College of Sports Medicine. Medicine & Science in Sports & Exercise, 2013.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23247672/"
+        },
+        {
+          "label": "Plotkin D, Coleman M, Van Every D, et al. Progressive overload without progressing load? The effects of load or repetition progression on muscular adaptations. PeerJ, 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36199287/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/premiere-traction/",
+          "title": "Comment faire ta première traction"
+        },
+        {
+          "href": "/fr/combien-de-temps-premiere-traction/",
+          "title": "Combien de temps faut-il pour réussir une première traction ?"
+        },
+        {
+          "href": "/fr/tractions-frequence-entrainement/",
+          "title": "Combien de fois par semaine faire des tractions ? Fréquence, volume hebdomadaire et récupération"
+        },
+        {
+          "href": "/fr/programme-tractions/",
+          "title": "Programme de tractions : un plan de la semaine pour progresser"
+        },
+        {
+          "href": "/fr/tractions-negatives/",
+          "title": "Tractions négatives : comment le travail excentrique construit ta première traction"
+        },
+        {
+          "href": "/fr/courbatures-tractions/",
+          "title": "Courbatures après les tractions : combien de temps, faut-il s&#x27;entraîner et quand s&#x27;inquiéter"
+        }
+      ]
+    }
+  }
+}
