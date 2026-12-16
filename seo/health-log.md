@@ -17,3 +17,6 @@
 - GSC: skipped, gcloud impersonation token failed (401). Third run without page-2/CTR data.
 - Fixed: nothing needed.
 - Left: add agent-ops-ga service account (Restricted) to the Search Console property for getpullupmaster.app (owner-only UI step).
+
+## 2026-12-16 (MEN-1795)
+- GSC: access OK — sc-domain:getpullupmaster.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
