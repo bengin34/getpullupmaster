@@ -307,6 +307,9 @@ def render(lang, data, slugs, today):
               <li><a href="{t["home"]}#pricing">{nav[3]}</a></li>
               <li><a href="{APP_STORE}" rel="noopener">App Store</a></li>
               <li><a href="{PLAY}" rel="noopener">Google Play</a></li>
+              <li><a href="https://www.instagram.com/pullupmaster.app/" rel="noopener noreferrer" target="_blank">Instagram</a></li>
+              <li><a href="https://www.youtube.com/@pullupmasterapp" rel="noopener noreferrer" target="_blank">YouTube</a></li>
+              <li><a href="https://www.tiktok.com/@pullupmaster0" rel="noopener noreferrer" target="_blank">TikTok</a></li>
             </ul>
           </div>
           <div>
