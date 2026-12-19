@@ -38,6 +38,9 @@ SITE = "https://getpullupmaster.app"
 LANGS = ["en", "de", "tr", "es", "fr"]
 APP_STORE = "https://apps.apple.com/app/id6799707900"
 PLAY = "https://play.google.com/store/apps/details?id=com.pullup.master"
+# Links people tap carry the campaign (agent-ops bin/mklink pullupmaster web site); schema.org keeps the clean URLs.
+APP_STORE_LINK = APP_STORE + "?ct=web-site&mt=8"
+PLAY_LINK = PLAY + "&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site"
 APPLE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>'
 PLAY_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg>'
 STORE_LABELS = {
@@ -205,7 +208,7 @@ def render(lang, data, slugs, today):
     <link rel="canonical" href="{url}" />
 {hreflang}
     <meta name="theme-color" content="#0a0b0d" />
-    <meta name="apple-itunes-app" content="app-id=6799707900" />
+    <meta name="apple-itunes-app" content="app-id=6799707900, affiliate-data=ct=web-site" />
 
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="PullUp Master" />
@@ -253,8 +256,8 @@ def render(lang, data, slugs, today):
             <summary aria-label="{t["lang_aria"]}">{lang.upper()}</summary>
             <div class="lang-menu">{lang_menu}</div>
           </details>
-          <a class="store-btn store-btn-sm" href="{APP_STORE}" rel="noopener" aria-label="App Store">{APPLE_ICON}<strong>App Store</strong></a>
-          <a class="store-btn store-btn-sm" href="{PLAY}" rel="noopener" aria-label="Google Play">{PLAY_ICON}<strong>Google Play</strong></a>
+          <a class="store-btn store-btn-sm" href="{APP_STORE_LINK}" rel="noopener" aria-label="App Store">{APPLE_ICON}<strong>App Store</strong></a>
+          <a class="store-btn store-btn-sm" href="{PLAY_LINK}" rel="noopener" aria-label="Google Play">{PLAY_ICON}<strong>Google Play</strong></a>
           <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="{t["menu_aria"]}"><span></span></button>
         </div>
       </div>
@@ -281,8 +284,8 @@ def render(lang, data, slugs, today):
             <h2>{t["cta_h"]}</h2>
             <p>{t["cta_p"]}</p>
             <div class="cta-row" style="margin-top: 24px">
-              <a class="store-btn" href="{APP_STORE}" rel="noopener">{APPLE_ICON}<span><small>{STORE_LABELS[lang][0]}</small><strong>App Store</strong></span></a>
-              <a class="store-btn" href="{PLAY}" rel="noopener">{PLAY_ICON}<span><small>{STORE_LABELS[lang][1]}</small><strong>Google Play</strong></span></a>
+              <a class="store-btn" href="{APP_STORE_LINK}" rel="noopener">{APPLE_ICON}<span><small>{STORE_LABELS[lang][0]}</small><strong>App Store</strong></span></a>
+              <a class="store-btn" href="{PLAY_LINK}" rel="noopener">{PLAY_ICON}<span><small>{STORE_LABELS[lang][1]}</small><strong>Google Play</strong></span></a>
             </div>
           </div>
 
@@ -305,8 +308,8 @@ def render(lang, data, slugs, today):
               <li><a href="{t["home"]}#climb">{nav[0]}</a></li>
               <li><a href="{t["home"]}#watch">{nav[2]}</a></li>
               <li><a href="{t["home"]}#pricing">{nav[3]}</a></li>
-              <li><a href="{APP_STORE}" rel="noopener">App Store</a></li>
-              <li><a href="{PLAY}" rel="noopener">Google Play</a></li>
+              <li><a href="{APP_STORE_LINK}" rel="noopener">App Store</a></li>
+              <li><a href="{PLAY_LINK}" rel="noopener">Google Play</a></li>
               <li><a href="https://www.instagram.com/pullupmaster.app/" rel="noopener noreferrer" target="_blank">Instagram</a></li>
               <li><a href="https://www.youtube.com/@pullupmasterapp" rel="noopener noreferrer" target="_blank">YouTube</a></li>
               <li><a href="https://www.tiktok.com/@pullupmaster0" rel="noopener noreferrer" target="_blank">TikTok</a></li>
