@@ -20,3 +20,9 @@
 
 ## 2026-12-16 (MEN-1795)
 - GSC: access OK — sc-domain:getpullupmaster.app, siteRestrictedUser for agent-ops-ga SA (verified 2026-12-16 from main Mac, MEN-1729 plan).
+
+## 2026-12-19 (MEN-4412)
+- Crawl: 289 URLs (+10 from MEN-1793). FATAL 0, REVENUE 0, FLUFF 0. No regressions.
+- GSC: skipped, worker Mac gcloud has no credentialed account (token empty, API 401). Fix tracked in MEN-4421.
+- Fixed: nothing needed.
+- Left: page-2/low-CTR analysis (needs MEN-4421).
