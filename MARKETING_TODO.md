@@ -44,7 +44,7 @@
 ## Initial audit findings (2026-10-25, proposals only)
 | # | Finding | Evidence | Impact | Confidence | Effort |
 |---|---|---|---|---|---|
-| 1 | Trial-length claim mismatch: site says "3-day free trial" (all 5 langs, pricing cards), App Store 2.4.0 release notes say a free **week** of Pro | `index.html` pricing; apps.apple.com id6799707900 What's New | High (trust, refund risk) | High that they differ; owner must say which is right | Low |
+| 1 | DONE 2026-12-23 (trial claim removed, no trials since 2026-12-19): Trial-length claim mismatch: site says "3-day free trial" (all 5 langs, pricing cards), App Store 2.4.0 release notes say a free **week** of Pro | `index.html` pricing; apps.apple.com id6799707900 What's New | High (trust, refund risk) | High that they differ; owner must say which is right | Low |
 | 2 | No analytics and no store-link attribution: every store link is the bare URL, so website-driven installs cannot be measured | `index.html`, `assets/js/site.js`, article CTAs | High (no baseline possible) | High | Low (App Store campaign `pt`/`ct` params + Play `referrer` need no on-site tracking; still needs approval) |
 | 3 | Primary CTA below the fold on a 1440x778 laptop viewport: hero store buttons start at y=756, "2 sessions free" note at y=832 | measured in Chrome on `/` | Medium | High (one viewport measured) | Low-Medium |
 | 4 | `first-pull-up` family (5 langs) predates the generator: no FAQ/FAQPage schema, descriptions 181-233 chars, DE/ES/FR titles 64-70 chars | audit script over `*/index.html` | Medium (highest-priority article) | High | Medium (migrate to `content/first-pull-up.json`) |
