@@ -29,9 +29,12 @@
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/img/hang-wide.webp" as="image" media="(min-width: 901px)" />
+    <link rel="preload" href="/assets/img/hang-tall.webp" as="image" media="(max-width: 900px)" />
     <link rel="preload" href="/assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/assets/css/home.css" />
     <script>document.documentElement.classList.remove("no-js");</script>
     <script type="application/ld+json">
 {
@@ -170,336 +173,170 @@
     </header>
 
     <main id="main">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow reveal">Adaptive pull-up coach</p>
-            <h1 class="display h-xl reveal" style="--d: 0.05s; --chars: 11">
-              <span class="line">Your first</span>
-              <span class="line">pull-up</span>
-              <span class="line accent">has a date.</span>
-            </h1>
-            <p class="lede reveal" style="--d: 0.12s">Start at zero. PullUp Master builds a plan around what you can do <strong>today</strong> — dead hangs, negatives, band-assisted reps — and rewrites it after every session until the bar stops winning.</p>
-            <div class="cta-row reveal" style="--d: 0.18s">
-              <a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>
-                <span><small>Download on the</small><strong>App Store</strong></span>
-              </a>
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg>
-                <span><small>Get it on</small><strong>Google Play</strong></span>
-              </a>
-              <div class="cta-note">
-                <span>2 full sessions free</span>
-                <span>No account needed to start</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-visual reveal" style="--d: 0.2s">
-            <div class="phone">
-              <img
-                src="/assets/img/screen-today-780.webp"
-                srcset="/assets/img/screen-today-390.webp 390w, /assets/img/screen-today-780.webp 780w"
-                sizes="(max-width: 900px) 78vw, 340px"
-                width="780" height="1695"
-                alt="PullUp Master Today screen: the Foundation block session with dead hangs, scapular pulls, negatives, Australian rows and band-assisted pull-ups."
-                fetchpriority="high"
-              />
-            </div>
-            <div class="float-card float-eta" aria-hidden="true">
-              <div class="k">7 wks</div>
-              <div class="l">to your first pull-up</div>
-            </div>
-            <div class="float-card float-feel" aria-hidden="true">
-              <div class="l" style="margin: 0">How did it feel?</div>
-              <div class="feel-chips"><span>Easy</span><span class="on">OK</span><span>Hard</span></div>
-            </div>
-          </div>
-        </div>
-
+      <section class="hang">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/assets/img/hang-tall.webp" width="860" height="717" />
+          <img src="/assets/img/hang-wide.webp" width="2560" height="1200" alt="Person hanging from a pull-up bar, seen from behind" fetchpriority="high" />
+        </picture>
         <div class="wrap">
-          <div class="stats reveal">
-            <div class="stat"><div class="n">0 → 20<span class="accent">+</span></div><div class="t">From your first rep to real volume</div></div>
-            <div class="stat"><div class="n">6</div><div class="t">Training blocks, one clear path</div></div>
-            <div class="stat"><div class="n">Every</div><div class="t">session rewrites the next one</div></div>
-            <div class="stat"><div class="n">Watch</div><div class="t">Train set-by-set from your wrist</div></div>
+          <h1 class="display fit"><span style="--chars: 18">Your first pull-up <br />has a date.</span></h1>
+          <form class="picker" data-picker>
+            <fieldset><legend>How many days a week?</legend><div class="seg"><label><input type="radio" name="days" value="2" /><span>2</span></label><label><input type="radio" name="days" value="3" checked /><span>3</span></label><label><input type="radio" name="days" value="4" /><span>4</span></label><label><input type="radio" name="days" value="5" /><span>5</span></label></div></fieldset>
+            <fieldset><legend>What do you have?</legend><div class="seg"><label><input type="radio" name="kit" value="Band" checked /><span>Resistance band</span></label><label><input type="radio" name="kit" value="Machine" /><span>Assisted machine</span></label><label><input type="radio" name="kit" value="None" /><span>Nothing</span></label></div></fieldset>
+          </form>
+          <div class="answer" role="status">
+            <p class="date display" data-date data-weeks="{w} weeks">9 weeks</p>
+            <p data-out="About {w} weeks away if you start today. It is the app's own starting estimate, not a guarantee.">About 9 weeks away if you start today. It is the app's own starting estimate, not a guarantee.</p>
           </div>
+          <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div>
+          <p class="free">2 full sessions free. No account needed to start.</p>
         </div>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Dead hang</span><span>Scapular pull</span><span>Negative pull-up</span><span>Australian row</span><span>Band-assisted pull-up</span><span>EMOM pull-ups</span><span>Ladder sets</span><span>Weighted pull-up</span><span>Explosive pull-up</span><span>Muscle-up prep</span>
-          <span>Dead hang</span><span>Scapular pull</span><span>Negative pull-up</span><span>Australian row</span><span>Band-assisted pull-up</span><span>EMOM pull-ups</span><span>Ladder sets</span><span>Weighted pull-up</span><span>Explosive pull-up</span><span>Muscle-up prep</span>
-        </div>
-      </div>
-
-      <!-- THE CLIMB -->
-      <section class="section" id="climb">
-        <div class="wrap climb">
-          <div class="climb-intro">
-            <p class="eyebrow reveal">The climb</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">One rung<br />at a time.</h2>
-            <p class="lede reveal" style="--d: 0.1s">A short onboarding places you on the right rung. From there it's six blocks, each with a single job — and a retest decides when you've earned the next one.</p>
-            <div class="cta-row reveal" style="--d: 0.15s">
-              <a class="btn btn-ghost" href="/first-pull-up/">Read: how to get your first pull-up →</a>
-            </div>
+      <section class="until">
+        <div class="wrap">
+          <div>
+            <h2 class="display fit"><span style="--chars: 11"><b data-sessions>27</b> sessions <br />until then.</span></h2>
+            <p class="lede">Start at zero. PullUp Master builds a plan around what you can do today: dead hangs, negatives, band-assisted reps. After every session it rewrites that plan.</p>
+            <p>Your estimate updates as you train, and the Sunday recap tells you whether the work moved the date.</p>
+            <p><a href="/first-pull-up/">Read: how to get your first pull-up</a></p>
           </div>
+          <figure class="sheet" data-sheet hidden>
+            <div class="days" data-days aria-hidden="true"></div>
+            <figcaption>Filled squares are training days, spread as an example.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-          <ol class="ladder" reversed>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Muscle-up path</h3><span class="reps">Over the bar</span></div>
-              <p>Transition strength and skill for the muscle-up.</p>
-              <ul class="tags"><li>High pull to sternum</li><li>Bar transition drill</li><li>False-grip hang</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Weighted</h3><span class="reps">Add load</span></div>
-              <p>Progressive overload with external weight.</p>
-              <ul class="tags"><li>Heavy weighted pull-up</li><li>Back-off sets</li><li>Explosive pull-up</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Advanced</h3><span class="reps">Strength &amp; power</span></div>
-              <p>Strength, power, and the first steps toward the muscle-up.</p>
-              <ul class="tags"><li>Weighted pull-up</li><li>Explosive pull-up</li><li>High pull</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Volume</h3><span class="reps">Toward 10+ reps</span></div>
-              <p>Stacking reps toward double digits.</p>
-              <ul class="tags"><li>Volume progression</li><li>EMOM (10 min)</li><li>Ladder 1-2-3-4</li><li>Density AMRAP</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>First reps</h3><span class="reps">1–3 clean reps</span></div>
-              <p>Turning your first clean reps into real volume.</p>
-              <ul class="tags"><li>Pull-up clusters</li><li>Negative finisher</li><li>Chin-over-bar hold</li><li>Assisted volume</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Foundation</h3><span class="reps">Start at zero</span></div>
+      <section class="climb" id="climb">
+        <div class="wrap">
+          <div class="climb-head">
+            <h2 class="display fit"><span style="--chars: 10">One rung <br />at a time.</span></h2>
+            <p>A short onboarding places you on the right rung. From there it's six blocks, each with a single job, and a retest decides when you've earned the next one.</p>
+          </div>
+          <ol>
+            <li>
+              <h3>Foundation</h3>
+              <p class="goal">Start at zero</p>
               <p>Building the pull before your first rep.</p>
-              <ul class="tags"><li>Dead hang</li><li>Scapular pull</li><li>Negative pull-up</li><li>Australian row</li><li>Band-assisted pull-up</li></ul>
+              <p class="moves">Dead hang, Scapular pull, Negative pull-up, Australian row, Band-assisted pull-up</p>
+            </li>
+            <li>
+              <h3>First reps</h3>
+              <p class="goal">1–3 clean reps</p>
+              <p>Turning your first clean reps into real volume.</p>
+              <p class="moves">Pull-up clusters, Negative finisher, Chin-over-bar hold, Assisted volume</p>
+            </li>
+            <li>
+              <h3>Volume</h3>
+              <p class="goal">Toward 10+ reps</p>
+              <p>Stacking reps toward double digits.</p>
+              <p class="moves">Volume progression, EMOM (10 min), Ladder 1-2-3-4, Density AMRAP</p>
+            </li>
+            <li>
+              <h3>Advanced</h3>
+              <p class="goal">Strength &amp; power</p>
+              <p>Strength, power, and the first steps toward the muscle-up.</p>
+              <p class="moves">Weighted pull-up, Explosive pull-up, High pull</p>
+            </li>
+            <li>
+              <h3>Weighted</h3>
+              <p class="goal">Add load</p>
+              <p>Progressive overload with external weight.</p>
+              <p class="moves">Heavy weighted pull-up, Back-off sets, Explosive pull-up</p>
+            </li>
+            <li>
+              <h3>Muscle-up path</h3>
+              <p class="goal">Over the bar</p>
+              <p>Transition strength and skill for the muscle-up.</p>
+              <p class="moves">High pull to sternum, Bar transition drill, False-grip hang</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <!-- ADAPTIVE -->
-      <section class="section" id="adaptive" style="padding-top: 0">
-        <div class="wrap adaptive">
+      <section class="rate" id="adaptive">
+        <div class="wrap">
           <div>
-            <p class="eyebrow reveal">A plan that listens</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Rate it.<br /><span class="accent">It rewrites.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">After each exercise you tap how it felt. That's all the plan needs to decide your next session — so it gets harder exactly when you're ready, and backs off before you stall.</p>
-            <ul class="points">
-              <li class="reveal" style="--d: 0.12s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8" /><path d="M14 7h7v7" /></svg></span>
-                <div><h3>Progresses on a streak, not a whim</h3><p>Back-to-back easy sessions add volume. Back-to-back hard ones take it away.</p></div>
-              </li>
-              <li class="reveal" style="--d: 0.16s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4" /><path d="M12 17h.01" /><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" /></svg></span>
-                <div><h3>Pain is a stop sign</h3><p>Flag shoulder or elbow pain and that movement is swapped for a friendlier one while the session lightens.</p></div>
-              </li>
-              <li class="reveal" style="--d: 0.2s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>
-                <div><h3>Retests move you up</h3><p>Test days measure your true max and place you on the right block — no guessing when to level up.</p></div>
-              </li>
-            </ul>
+            <h2 class="display fit"><span style="--chars: 12">Rate it. <br />It rewrites.</span></h2>
+            <p class="lede">After each exercise you tap how it felt. That's all the plan needs to decide your next session. So it gets harder exactly when you're ready, and backs off before you stall.</p>
           </div>
+          <dl>
+            <div><dt>Easy</dt><dd>Two easy sessions in a row and this movement gets more volume.</dd></div>
+            <div><dt>OK</dt><dd>The plan holds steady and keeps building.</dd></div>
+            <div><dt>Hard</dt><dd>Two hard sessions in a row and the volume comes down a notch.</dd></div>
+            <div><dt>Failed</dt><dd>Miss it twice and the plan deloads, so you rebuild instead of grinding.</dd></div>
+            <div class="pain"><dt>Shoulder / elbow pain</dt><dd>This movement is swapped for a friendlier alternative and the session gets lighter.</dd></div>
+          </dl>
+        </div>
+      </section>
 
-          <div class="feedback-board reveal" style="--d: 0.1s" data-feedback>
-            <div class="fb-label">Exercise 3 / 5 · Set 4 done</div>
-            <div class="fb-ex">Negative pull-up</div>
-            <div class="fb-label" style="margin-bottom: 12px">How did it feel?</div>
-            <div class="fb-grid" role="group" aria-label="Rate the exercise">
-              <button class="fb-btn" type="button" data-rate="easy" data-arrow="↑" data-msg="<strong>Felt easy.</strong> Two easy sessions in a row and this movement gets more volume." aria-pressed="false">Easy</button>
-              <button class="fb-btn" type="button" data-rate="ok" data-arrow="=" data-msg="<strong>Right on target.</strong> The plan holds steady and keeps building." aria-pressed="true">OK</button>
-              <button class="fb-btn" type="button" data-rate="hard" data-arrow="↓" data-msg="<strong>Felt hard.</strong> Two hard sessions in a row and the volume comes down a notch." aria-pressed="false">Hard</button>
-              <button class="fb-btn" type="button" data-rate="failed" data-arrow="↺" data-msg="<strong>Missed the target.</strong> Miss it twice and the plan deloads, so you rebuild instead of grinding." aria-pressed="false">Failed</button>
-            </div>
-            <div class="fb-pain">
-              <span>Shoulder / elbow pain</span>
-              <button class="toggle" type="button" data-pain data-arrow="⇄" data-msg="<strong>Pain flagged.</strong> This movement is swapped for a friendlier alternative and the session gets lighter." aria-pressed="false" aria-label="Flag shoulder or elbow pain"></button>
-            </div>
-            <div class="fb-result" aria-live="polite">
-              <span class="arrow" data-arrow>=</span>
-              <p data-result><strong>Right on target.</strong> The plan holds steady and keeps building.</p>
-            </div>
+      <section class="wrist" id="watch">
+        <div class="wrap">
+          <div class="faces">
+            <img src="/assets/img/watch-set.webp" width="422" height="514" loading="lazy" alt="Watch screen: five reps planned, button to complete the set" />
+            <img src="/assets/img/watch-rest.webp" width="422" height="514" loading="lazy" alt="Watch screen: rest timer ring at 87 seconds" />
+            <img src="/assets/img/watch-feel.webp" width="422" height="514" loading="lazy" alt="Watch screen: rate the exercise easy, OK, hard or failed" />
+          </div>
+          <div>
+            <h2 class="display fit"><span style="--chars: 15">Leave the phone <br />on the floor.</span></h2>
+            <p class="lede">Run today's whole session from your wrist: log reps with the Digital Crown, rest on a haptic ring, rate each exercise. All saved to Apple Health.</p>
+            <div class="facts"><div><h3>Digital Crown reps</h3><p>Dial in your reps between sets without unlocking anything.</p></div><div><h3>Haptic rest</h3><p>A tap at 10 seconds, another when it's time to go.</p></div><div><h3>Apple Health</h3><p>Heart rate and active calories recorded as a strength workout.</p></div><div><h3>Works on its own</h3><p>Phone out of reach? Train anyway. It syncs when you're back.</p></div></div>
           </div>
         </div>
       </section>
 
-      <!-- FEATURES -->
-      <section class="section" id="features" style="padding-top: 0">
+      <section class="bag" id="features">
         <div class="wrap">
-          <div class="section-head">
-            <p class="eyebrow reveal">Everything in the bag</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Built for the bar.<br />Nothing else.</h2>
+          <div class="phones" id="screens">
+            <img src="/assets/img/screen-workout-780.webp" width="780" height="1695" loading="lazy" alt="Dead hang set in the app: exercise picture, cue and set counter" />
+            <img src="/assets/img/screen-progress-780.webp" width="780" height="1695" loading="lazy" alt="Progress screen: max pull-ups, best dead hang, negatives done and estimated weeks" />
           </div>
+          <div class="bag-copy">
+            <h2 class="display fit"><span style="--chars: 18">Built for the bar. <br />Nothing else.</span></h2>
+            <div><h3>Progress you can actually see</h3><p>Max pull-ups, best dead hang, negatives done, reps per session, and a live estimate of how many weeks your next goal is away. Your Sunday recap tells you whether the work moved the date.</p></div>
+            <div><h3>Demo clips &amp; form cues</h3><p>Every movement comes with a clip and a coaching cue. The Coach tab opens on the block you're in.</p></div>
+            <div><h3>Rest timer, built in</h3><p>Sets and rests flow on their own, with sound cues so you can keep your eyes off the screen.</p></div>
+            <div><h3>Milestones worth sharing</h3><p>Rewards at 2, 4, 8, 12, 24 and 52 training weeks, with a share card for the moments that matter.</p></div>
+            <div><h3>Streaks that forgive real life</h3><p>Weekly streaks with a streak freeze for the week life gets in the way, plus retest and streak-guard reminders so you never drift.</p></div>
+          </div>
+        </div>
+      </section>
 
-          <div class="bento">
-            <article class="tile hero-tile reveal">
+      <section class="price" id="pricing">
+        <div class="wrap">
+          <div class="slip">
+            <h2 class="display fit"><span style="--chars: 17">Try two sessions. <br />Then decide.</span></h2>
+            <p class="lede">Watch the plan rewrite itself twice before anything asks for a card.</p>
+            <div class="terms">
               <div>
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5" /><path d="M4 19h16" /><path d="M8 15l3-4 3 2 5-6" /></svg></span>
-                <h3>Progress you can actually see</h3>
-                <p>Max pull-ups, best dead hang, negatives done, reps per session — and a live estimate of how many weeks your next goal is away. Your Sunday recap tells you whether the work moved the date.</p>
+                <h3>Free</h3>
+                <p class="big">2 sessions</p>
+                <p>Full onboarding, your personal plan and two complete workouts.</p>
+                <ul><li>Placement + first-rep estimate</li><li>Two full guided sessions</li><li>See the plan adapt to you</li><li>No account required</li></ul>
               </div>
-              <div class="phone phone-sm">
-                <img src="/assets/img/screen-progress-390.webp" srcset="/assets/img/screen-progress-390.webp 390w, /assets/img/screen-progress-780.webp 780w" sizes="300px" width="390" height="847" loading="lazy" alt="Progress screen with max pull-ups, week streak, reps this week and first-rep ETA." />
+              <div>
+                <h3>Pro</h3>
+                <p class="big">Annual</p>
+                <p>Best value. Billed once a year.</p>
+                <p class="big">Monthly</p>
+                <p>Same features, billed month to month.</p>
+                <ul><li>Full program: all six blocks</li><li>Personalized daily workouts</li><li>Progress tracking &amp; full history</li><li>Training reminders &amp; recaps</li><li>Apple Watch app</li></ul>
               </div>
-            </article>
-
-            <article class="tile reveal" style="--d: 0.05s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" /></svg></span>
-              <h3>Demo clips &amp; form cues</h3>
-              <p>Every movement comes with a clip and a coaching cue. The Coach tab opens on the block you're in.</p>
-            </article>
-
-            <article class="tile reveal" style="--d: 0.1s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2 2" /><path d="M9 2h6" /></svg></span>
-              <h3>Rest timer, built in</h3>
-              <p>Sets and rests flow on their own, with sound cues so you can keep your eyes off the screen.</p>
-              <div class="ring" aria-hidden="true">
-                <svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46" fill="none" stroke-width="7" /><circle class="bar" cx="50" cy="50" r="46" fill="none" stroke-width="7" /></svg>
-                <b>90</b>
-              </div>
-            </article>
-
-            <article class="tile wide reveal" style="--d: 0.05s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" /></svg></span>
-              <h3>Milestones worth sharing</h3>
-              <p>Rewards at 2, 4, 8, 12, 24 and 52 training weeks — with a share card for the moments that matter.</p>
-              <div class="milestones" aria-hidden="true">
-<span>2<small>WK</small></span><span>4<small>WK</small></span><span>8<small>WK</small></span><span>12<small>WK</small></span><span>24<small>WK</small></span><span>52<small>WK</small></span>
-              </div>
-            </article>
-
-            <article class="tile wide reveal" style="--d: 0.1s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 4 5 4 9a4 4 0 01-8 0c0-2 1-3 1-3s-3 1-3 5a6 6 0 0012 0c0-6-6-8-6-11z" /></svg></span>
-              <h3>Streaks that forgive real life</h3>
-              <p>Weekly streaks with a streak freeze for the week life gets in the way, plus retest and streak-guard reminders so you never drift.</p>
-            </article>
+            </div>
+            <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div>
+            <p class="fine">Prices are shown in your local currency in the App Store and Google Play. Subscriptions renew automatically unless turned off at least 24 hours before the end of the current period, and can be managed in your App Store or Google Play account settings.</p>
           </div>
         </div>
       </section>
 
-      <!-- APPLE WATCH -->
-      <section class="section watch-section" id="watch">
+      <section class="ask" id="faq">
         <div class="wrap">
-          <div class="section-head center">
-            <p class="eyebrow reveal">Apple Watch</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Leave the phone<br /><span class="accent">on the floor.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">Run today's whole session from your wrist: log reps with the Digital Crown, rest on a haptic ring, rate each exercise — all saved to Apple Health.</p>
-          </div>
-
-          <div class="watch-row">
-            <div class="watch reveal" style="--d: 0.05s"><img src="/assets/img/watch-set.webp" width="422" height="514" loading="lazy" alt="Watch set screen: log 5 reps with the Digital Crown and tap Complete set." /></div>
-            <div class="watch reveal"><img src="/assets/img/watch-rest.webp" width="422" height="514" loading="lazy" alt="Watch rest ring counting down 87 seconds before the next set." /></div>
-            <div class="watch reveal" style="--d: 0.1s"><img src="/assets/img/watch-feel.webp" width="422" height="514" loading="lazy" alt="Watch feedback screen: rate the exercise Easy, OK, Hard or Failed and flag pain." /></div>
-            <div class="watch reveal" style="--d: 0.05s"><img src="/assets/img/watch-today.webp" width="422" height="514" loading="lazy" alt="Watch Today screen: Week 5 volume session with 5x5, EMOM and ladder sets." /></div>
-            <div class="watch reveal"><img src="/assets/img/watch-test.webp" width="422" height="514" loading="lazy" alt="Watch test day screen: max effort set with a Start test button." /></div>
-            <div class="watch reveal" style="--d: 0.1s"><img src="/assets/img/watch-live.webp" width="422" height="514" loading="lazy" alt="Watch live metrics: elapsed time, heart rate, active calories and reps so far." /></div>
-          </div>
-
-          <div class="watch-feats">
-            <div class="reveal"><h3>Digital Crown reps</h3><p>Dial in your reps between sets without unlocking anything.</p></div>
-            <div class="reveal" style="--d: 0.05s"><h3>Haptic rest</h3><p>A tap at 10 seconds, another when it's time to go.</p></div>
-            <div class="reveal" style="--d: 0.1s"><h3>Apple Health</h3><p>Heart rate and active calories recorded as a strength workout.</p></div>
-            <div class="reveal" style="--d: 0.15s"><h3>Works on its own</h3><p>Phone out of reach? Train anyway — it syncs when you're back.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- GALLERY -->
-      <section class="section" id="screens" style="padding-top: 0">
-        <div class="wrap gallery-head">
-          <div class="section-head" style="margin-bottom: 40px">
-            <p class="eyebrow reveal">Inside the app</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Quiet. Focused.<br />Built for 6am.</h2>
-          </div>
-          <div class="gallery-nav reveal" style="margin-bottom: 48px">
-            <button type="button" data-gallery="-1" aria-label="Previous screens">←</button>
-            <button type="button" data-gallery="1" aria-label="Next screens">→</button>
-          </div>
-        </div>
-        <div class="gallery" data-gallery-track tabindex="0" aria-label="App screenshots">
-          <figure class="reveal" style="--d: 0.00s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-plan-390.webp" width="390" height="847" loading="lazy" alt="Your plan is ready: Foundation block, 7 weeks to your first pull-up." /></div>
-            <figcaption><b>Your plan, in weeks</b><span>A real date for your first rep.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.05s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-today-390.webp" width="390" height="847" loading="lazy" alt="Today screen with the day's session." /></div>
-            <figcaption><b>Today</b><span>Open the app, press start.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.10s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-workout-390.webp" width="390" height="847" loading="lazy" alt="Workout screen for the dead hang with an exercise illustration and set counter." /></div>
-            <figcaption><b>Guided sets</b><span>Clip, cue, counter, timer.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.15s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-session-390.webp" width="390" height="847" loading="lazy" alt="Session plan listing the five Foundation exercises with sets and reps." /></div>
-            <figcaption><b>Session plan</b><span>Know what's next before you hang.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.20s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-progress-390.webp" width="390" height="847" loading="lazy" alt="Progress screen with stats and goal progress." /></div>
-            <figcaption><b>Progress</b><span>Every rep counted, every trend shown.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.25s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-coach-390.webp" width="390" height="847" loading="lazy" alt="Coach tab with short technique reads." /></div>
-            <figcaption><b>Coach</b><span>Short reads that fix your form.</span></figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- PRICING -->
-      <section class="section" id="pricing" style="padding-top: 0">
-        <div class="wrap">
-          <div class="section-head center">
-            <p class="eyebrow reveal">Pricing</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Try two sessions.<br /><span class="accent">Then decide.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">Watch the plan rewrite itself twice before anything asks for a card.</p>
-          </div>
-
-          <div class="plans">
-            <article class="plan reveal">
-              <div class="name">Free</div>
-              <div class="price">2 sessions</div>
-              <p class="sub">Full onboarding, your personal plan and two complete workouts.</p>
-              <ul><li>Placement + first-rep estimate</li><li>Two full guided sessions</li><li>See the plan adapt to you</li><li>No account required</li></ul>
-              <a class="btn btn-ghost" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Download free</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-
-            <article class="plan featured reveal" style="--d: 0.05s">
-              <div class="name">Pro · Annual</div>
-              <div class="price">Best value</div>
-              <p class="sub">Billed once a year.</p>
-              <ul><li>Full program — all six blocks</li><li>Personalized daily workouts</li><li>Progress tracking &amp; full history</li><li>Training reminders &amp; recaps</li><li>Apple Watch app</li></ul>
-              <a class="btn btn-primary" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Go annual</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-
-            <article class="plan reveal" style="--d: 0.1s">
-              <div class="name">Pro · Monthly</div>
-              <div class="price">Flexible</div>
-              <p class="sub">Same features, billed month to month.</p>
-              <ul><li>Full program — all six blocks</li><li>Personalized daily workouts</li><li>Progress tracking &amp; full history</li><li>Training reminders &amp; recaps</li><li>Apple Watch app</li></ul>
-              <a class="btn btn-ghost" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Go monthly</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-          </div>
-
-          <p class="fine">Prices are shown in your local currency in the App Store and Google Play. Subscriptions renew automatically unless turned off at least 24 hours before the end of the current period, and can be managed in your App Store or Google Play account settings.</p>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="section" id="faq" style="padding-top: 0">
-        <div class="wrap faq-grid">
           <div>
-            <p class="eyebrow reveal">FAQ</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Before you<br />hang.</h2>
-            <p class="lede reveal" style="--d: 0.1s">Something else? <a href="/support/" style="color: var(--flame)">Ask us</a>.</p>
+            <h2 class="display fit"><span style="--chars: 10">Before you <br />hang.</span></h2>
+            <p class="lede">Something else? <a href="/support/" style="color: var(--flame)">Ask us</a>.</p>
           </div>
-          <div class="faq reveal">
+          <div class="faq">
             <details open>
               <summary>Can I start if I can't do a single pull-up?</summary>
               <p>Yes — that's exactly who the Foundation block is for. You start with dead hangs, scapular pulls, slow negatives, Australian rows and band-assisted reps, which build the specific strength your first pull-up needs.</p>
@@ -536,22 +373,15 @@
         </div>
       </section>
 
-      <!-- FINAL CTA -->
-      <section class="wrap">
-        <div class="final reveal">
-          <img class="mark" src="/assets/img/icon-180.png" width="84" height="84" alt="" loading="lazy" />
-          <h2 class="display h-lg">Start at zero.<br /><span class="accent">Finish over the bar.</span></h2>
-          <p class="lede" style="margin-left: auto; margin-right: auto">Your plan is waiting. It takes about a minute to build.</p>
-          <div class="cta-row">
-              <a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>
-                <span><small>Download on the</small><strong>App Store</strong></span>
-              </a>
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg>
-                <span><small>Get it on</small><strong>Google Play</strong></span>
-              </a>
-          </div>
+      <section class="over">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/assets/img/over-tall.webp" width="860" height="749" />
+          <img src="/assets/img/over-wide.webp" width="1920" height="1080" loading="lazy" alt="The same movement finished: chin over the bar" />
+        </picture>
+        <div class="wrap">
+          <h2 class="display fit"><span style="--chars: 20">Start at zero. <br />Finish over the bar.</span></h2>
+          <p class="lede">Your plan is waiting. It takes about a minute to build.</p>
+          <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Get it on</small><strong>Google Play</strong></span></a></div>
         </div>
       </section>
     </main>
@@ -603,5 +433,6 @@
     </footer>
 
     <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/home.js" defer></script>
   </body>
 </html>
