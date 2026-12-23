@@ -1,0 +1,347 @@
+{
+  "slugs": {
+    "en": "max-pull-up-test",
+    "de": "klimmzug-maximaltest",
+    "tr": "maksimum-barfiks-testi",
+    "es": "test-maximo-dominadas",
+    "fr": "test-max-tractions"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "Max Pull-Up Test: How to Test Your Reps Reliably",
+      "description": "How to test your max pull-up reps: a repeatable protocol, what counts as a rep, how often to retest, and how much day-to-day wobble to expect in the result.",
+      "headline": "Max pull-up test: how to test your reps reliably",
+      "subtitle": "One clean protocol, so a change in your number means something",
+      "read_time": "6 min read",
+      "lede": "To test your max pull-ups, warm up, then do one set to technical failure with a strict, written-down rep standard, and repeat the same setup every time. Strength tests of this kind are generally repeatable, but your number will still wobble a little, so judge progress over several tests rather than one. Retest every few weeks, not every session.",
+      "body_html": "<h2>Why test your max at all?</h2>\n<p>A max test turns \"I feel stronger\" into a number you can compare. It tells you whether your plan is working, which block of training suits you, and when a <a href=\"/pull-up-plateau/\">plateau</a> is real rather than a bad day. It also gives you a target to read against our guide to <a href=\"/how-many-pull-ups-is-good/\">how many pull-ups is good</a>.</p>\n<p>It is only useful if conditions match from test to test. Different bars, grips, rest or rep standards will move your number more than a month of training.</p>\n\n<h2>How reliable is a strength test?</h2>\n<p>A systematic review of 32 studies on the one-repetition maximum (1RM) test found that it generally has good to excellent test-retest reliability, with a median intraclass correlation of 0.97 and a median coefficient of variation of 4.2%. That held for upper and lower body, men and women, and people with and without training experience.<sup>[1]</sup></p>\n<p>Be careful with what that does and does not show. It covers 1RM tests, which test the heaviest single rep, not how many pull-ups you can do in one set, and the review did not look at bodyweight rep tests.<sup>[1]</sup> Still, it supports the general idea that a well-run test repeats well. A coefficient of variation of about 4% on a 10-rep max is less than half a rep, but on a small number like 4 reps, a single rep is 25%, so expect noise to matter more at low counts. That arithmetic is an illustration, not a finding from the review.</p>\n\n<h2>What counts as a rep?</h2>\n<p>Write your standard down before you test and use it every time. A simple strict standard:</p>\n<ul>\n<li>Start from a dead hang with arms fully straight and shoulders relaxed down.</li>\n<li>Pull until your chin is clearly over the bar.</li>\n<li>Lower under control back to straight arms. No bouncing out of the bottom.</li>\n<li>No kipping, no leg swing, no jumping off the floor.</li>\n</ul>\n<p>A rep that misses the standard does not count, and the set ends at the first miss. If you use a different grip in training, test with the one you want to compare, and keep the same grip each time. Our page on <a href=\"/training-to-failure-pull-ups/\">training to failure</a> explains what technical failure looks like.</p>\n\n<h2>A repeatable protocol</h2>\n<ol>\n<li><strong>Pick the day.</strong> Test fresh, after at least a day or two without hard pulling, and not on a day when you slept badly or something hurts.</li>\n<li><strong>Warm up.</strong> Use the routine in our <a href=\"/shoulder-warm-up-pull-ups/\">shoulder warm-up</a> guide, then do two or three easy reps to feel the bar.</li>\n<li><strong>Rest.</strong> Two to three minutes before the test set.</li>\n<li><strong>One set to technical failure.</strong> Go until the standard breaks, not until you give up early.</li>\n<li><strong>Record it.</strong> Reps, grip, bar, time of day and how you felt. Same bar and same time of day when possible.</li>\n</ol>\n<p>Do one set, not several. Repeating the test inside a session mostly measures fatigue and rest time, not your starting strength.</p>\n\n<h2>Why test to failure instead of guessing?</h2>\n<p>Because stopping when it feels hard is a poor measure. In a lab study of 25 trained men doing a squat set at 70% of 1RM, lifters asked to say when they had five, three or one rep left were off by about 5.2, 3.7 and 2.1 reps on average. Their predictions were more accurate closer to failure and in sets with fewer total reps.<sup>[2]</sup> That was a squat study, not pull-ups, but it shows that \"I had two left\" is often optimistic.</p>\n<p>So for a test, take the set to failure by your written standard. For normal training, a review of regulation methods found that rating sets by repetitions in reserve is a practical and reliable tool, especially when sets are short.<sup>[3]</sup> That is why a set of 5 to 8 pull-ups is easier to judge than a set of 20.</p>\n\n<h2>How often should you retest?</h2>\n<p>Every three to four weeks is a sensible default: long enough for a real change, short enough to adjust the plan. Testing every session turns your workout into a performance and hides the slow trend. Avoid testing right after a hard week or after a <a href=\"/pull-up-rest-time-between-sets/\">short rest</a> day, since it understates your level.</p>\n\n<h2>What if you cannot do one pull-up yet?</h2>\n<p>Then your number is zero and you need another yardstick. Track the seconds of a dead hang or of a slow negative, and retest the same way. The progress shows up there first, and our guide on <a href=\"/how-long-to-first-pull-up/\">how long a first pull-up takes</a> sets realistic expectations.</p>\n\n<h2>How to read the result</h2>\n<p>Look at the trend of your last three tests, not one. A change of a rep up or down between two tests can be noise, while a steady rise across three is real progress. If your number drops once, repeat the test under the same conditions a week later before you change anything. If it drops across two tests, check sleep, food and soreness, then see our <a href=\"/pull-up-workout-plan/\">pull-up workout plan</a> for how to restructure.</p>\n<p>Finally, keep the safety rules simple. Stop the test if you feel sharp pain, pinching in the shoulder or elbow, or tingling in the hands, and do not chase a number with sloppy reps. A clean 6 beats a sloppy 9 for tracking, and for your joints.</p>",
+      "faq": [
+        {
+          "q": "How do I test my max pull-ups?",
+          "a": "Warm up, rest two to three minutes, then do one strict set to technical failure from a dead hang with chin over the bar. Record reps, grip and bar so you can repeat it."
+        },
+        {
+          "q": "How often should I retest my max pull-ups?",
+          "a": "Every three to four weeks is a reasonable default. Testing every session mostly measures fatigue and hides the slow trend."
+        },
+        {
+          "q": "Are strength tests reliable?",
+          "a": "A review of 32 studies found 1RM tests generally have good to excellent test-retest reliability. That covers 1RM, not pull-up rep tests, so expect some wobble in your rep count."
+        },
+        {
+          "q": "Can I judge my max by feel?",
+          "a": "Not well. In a squat study, lifters misjudged how many reps they had left by about two reps near failure and more when further away. Test to technical failure instead."
+        },
+        {
+          "q": "What if I cannot do a pull-up yet?",
+          "a": "Track the seconds of a dead hang or a slow negative and retest the same way. Those numbers rise before the first rep appears."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z. Test-retest reliability of the one-repetition maximum (1RM) strength assessment: a systematic review. Sports Medicine - Open, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+        },
+        {
+          "label": "Zourdos MC, Goldsmith JA, Helms ER, et al. Proximity to failure and total repetitions performed in a set influences accuracy of intraset repetitions in reserve-based rating of perceived exertion. Journal of Strength and Conditioning Research, 2021.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30747900/"
+        },
+        {
+          "label": "Helms ER, Kwan K, Sousa CA, Cronin JB, Storey AG, Zourdos MC. Methods for regulating and monitoring resistance training. Journal of Human Kinetics, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33312273/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/how-many-pull-ups-is-good/",
+          "title": "How many pull-ups is good?"
+        },
+        {
+          "href": "/pull-up-workout-plan/",
+          "title": "Pull-up workout plan"
+        },
+        {
+          "href": "/training-to-failure-pull-ups/",
+          "title": "Training to failure on pull-ups: when it helps and when it hurts"
+        },
+        {
+          "href": "/shoulder-warm-up-pull-ups/",
+          "title": "Shoulder warm-up for pull-ups"
+        },
+        {
+          "href": "/pull-up-plateau/",
+          "title": "Pull-up plateau: why progress stalls and how to restart it"
+        }
+      ]
+    },
+    "de": {
+      "title": "Klimmzug-Maximaltest: Wiederholungen zuverlässig testen",
+      "description": "So testest du deine maximalen Klimmzüge: ein wiederholbares Protokoll, was als Wiederholung zählt, wie oft du nachtestest und wie viel Tagesschwankung normal ist.",
+      "headline": "Klimmzug-Maximaltest: So testest du deine Wiederholungen zuverlässig",
+      "subtitle": "Ein sauberes Protokoll, damit eine Veränderung deiner Zahl etwas bedeutet",
+      "read_time": "6 Min. Lesezeit",
+      "lede": "Für den Klimmzug-Maximaltest wärmst du dich auf, machst einen Satz bis zum technischen Versagen nach einem schriftlich festgelegten, strengen Standard und wiederholst jedes Mal denselben Ablauf. Krafttests dieser Art sind im Allgemeinen gut wiederholbar, deine Zahl schwankt trotzdem etwas, bewerte Fortschritt also über mehrere Tests. Teste alle paar Wochen, nicht jede Einheit.",
+      "body_html": "<h2>Wozu überhaupt ein Maximaltest?</h2>\n<p>Ein Maximaltest macht aus „ich fühle mich stärker“ eine Zahl, die du vergleichen kannst. Er zeigt, ob dein Plan wirkt, welcher Trainingsblock zu dir passt und ob ein <a href=\"/de/klimmzug-plateau/\">Plateau</a> echt ist oder nur ein schlechter Tag. Außerdem gibt er dir einen Wert zum Abgleich mit dem Ratgeber <a href=\"/de/wie-viele-klimmzuege-sind-gut/\">Wie viele Klimmzüge sind gut?</a></p>\n<p>Nützlich ist er nur, wenn die Bedingungen von Test zu Test gleich sind. Andere Stange, anderer Griff, andere Pause oder anderer Standard verschieben deine Zahl stärker als ein Monat Training.</p>\n\n<h2>Wie verlässlich ist ein Krafttest?</h2>\n<p>Ein systematischer Review von 32 Studien zum Ein-Wiederholungs-Maximum-Test (1RM) fand im Allgemeinen gute bis ausgezeichnete Test-Retest-Reliabilität, mit einem medianen Intraklassen-Korrelationskoeffizienten von 0,97 und einem medianen Variationskoeffizienten von 4,2 %. Das galt für Ober- und Unterkörper, Männer und Frauen sowie Trainierte und Untrainierte.<sup>[1]</sup></p>\n<p>Achte darauf, was das zeigt und was nicht. Es betrifft 1RM-Tests, also die schwerste einzelne Wiederholung, nicht die Zahl der Klimmzüge in einem Satz, und der Review untersuchte keine Wiederholungstests mit dem Körpergewicht.<sup>[1]</sup> Er stützt aber die Grundidee, dass ein sauber durchgeführter Test gut wiederholbar ist. Vier Prozent Schwankung bei 10 Wiederholungen sind weniger als eine halbe Wiederholung, bei nur 4 Wiederholungen ist eine einzelne schon 25 %, also zählt Rauschen bei kleinen Zahlen mehr. Diese Rechnung ist ein Beispiel, kein Ergebnis des Reviews.</p>\n\n<h2>Was zählt als Wiederholung?</h2>\n<p>Schreibe deinen Standard vor dem Test auf und nutze ihn jedes Mal. Ein einfacher strenger Standard:</p>\n<ul>\n<li>Start im Hang mit gestreckten Armen und entspannt nach unten gezogenen Schultern.</li>\n<li>Ziehe, bis das Kinn deutlich über der Stange ist.</li>\n<li>Senke kontrolliert bis zu gestreckten Armen ab. Kein Abfedern unten.</li>\n<li>Kein Kippen, kein Beinschwung, kein Abspringen vom Boden.</li>\n</ul>\n<p>Eine Wiederholung unter dem Standard zählt nicht, und der Satz endet beim ersten Fehler. Wenn du im Training einen anderen Griff nutzt, teste mit dem, den du vergleichen willst, und bleibe dabei. Wie technisches Versagen aussieht, erklärt <a href=\"/de/klimmzuege-bis-zum-muskelversagen/\">Klimmzüge bis zum Muskelversagen</a>.</p>\n\n<h2>Ein wiederholbares Protokoll</h2>\n<ol>\n<li><strong>Tag wählen.</strong> Teste ausgeruht, nach mindestens ein bis zwei Tagen ohne hartes Ziehen und nicht nach schlechtem Schlaf oder bei Schmerzen.</li>\n<li><strong>Aufwärmen.</strong> Nutze die Routine aus <a href=\"/de/klimmzug-aufwaermen/\">Aufwärmen für Klimmzüge</a> und mache zwei bis drei leichte Wiederholungen.</li>\n<li><strong>Pause.</strong> Zwei bis drei Minuten vor dem Testsatz.</li>\n<li><strong>Ein Satz bis zum technischen Versagen.</strong> Mache weiter, bis der Standard bricht, nicht bis du früh aufgibst.</li>\n<li><strong>Notieren.</strong> Wiederholungen, Griff, Stange, Tageszeit und Befinden. Möglichst gleiche Stange und gleiche Tageszeit.</li>\n</ol>\n<p>Mache einen Satz, nicht mehrere. Wiederholst du den Test in einer Einheit, misst du vor allem Ermüdung und Pausenzeit, nicht deine Ausgangskraft.</p>\n\n<h2>Warum bis zum Versagen testen statt schätzen?</h2>\n<p>Weil Aufhören, wenn es schwer wird, ein schlechtes Maß ist. In einer Laborstudie mit 25 trainierten Männern, die einen Kniebeugensatz mit 70 % des 1RM machten, lagen die Teilnehmer beim Ansagen von fünf, drei oder einer verbleibenden Wiederholung im Mittel um etwa 5,2, 3,7 und 2,1 Wiederholungen daneben. Die Schätzungen waren näher am Versagen und bei Sätzen mit weniger Wiederholungen genauer.<sup>[2]</sup> Das war eine Kniebeugenstudie, keine zu Klimmzügen, zeigt aber: „Ich hätte noch zwei geschafft“ ist oft zu optimistisch.</p>\n<p>Für den Test gehst du daher nach deinem Standard bis zum Versagen. Im normalen Training fand ein Review zu Steuerungsmethoden, dass das Bewerten von Sätzen nach Wiederholungen in Reserve ein praktisches und verlässliches Werkzeug ist, besonders bei kurzen Sätzen.<sup>[3]</sup> Darum ist ein Satz mit 5 bis 8 Klimmzügen leichter einzuschätzen als einer mit 20.</p>\n\n<h2>Wie oft solltest du nachtesten?</h2>\n<p>Alle drei bis vier Wochen ist ein sinnvoller Standard: lang genug für echte Veränderung, kurz genug, um den Plan anzupassen. Wer jede Einheit testet, macht das Training zur Prüfung und verdeckt den langsamen Trend. Teste nicht direkt nach einer harten Woche oder nach einem <a href=\"/de/klimmzug-pause-zwischen-saetzen/\">kurzen Ruhetag</a>, denn das drückt dein Niveau.</p>\n\n<h2>Und wenn du noch keinen Klimmzug schaffst?</h2>\n<p>Dann ist deine Zahl null, und du brauchst ein anderes Maß. Miss die Sekunden eines Hangs oder einer langsamen negativen Wiederholung und teste genauso nach. Dort zeigt sich der Fortschritt zuerst, und <a href=\"/de/wie-lange-bis-zum-ersten-klimmzug/\">Wie lange bis zum ersten Klimmzug?</a> gibt dir realistische Erwartungen.</p>\n\n<h2>Wie du das Ergebnis liest</h2>\n<p>Schau auf den Trend der letzten drei Tests, nicht auf einen. Eine Wiederholung mehr oder weniger zwischen zwei Tests kann Rauschen sein, ein stetiger Anstieg über drei ist echter Fortschritt. Fällt die Zahl einmal, wiederhole den Test eine Woche später unter denselben Bedingungen, bevor du etwas änderst. Fällt sie in zwei Tests, prüfe Schlaf, Essen und Muskelkater und schau in den <a href=\"/de/klimmzug-trainingsplan/\">Klimmzug-Trainingsplan</a>.</p>\n<p>Zuletzt die Sicherheit: Brich den Test bei stechendem Schmerz, Einklemmen in Schulter oder Ellenbogen oder Kribbeln in den Händen ab und jage keiner Zahl mit schlampigen Wiederholungen hinterher. Eine saubere 6 ist fürs Tracking und für die Gelenke besser als eine schlampige 9.</p>",
+      "faq": [
+        {
+          "q": "Wie teste ich meine maximalen Klimmzüge?",
+          "a": "Aufwärmen, zwei bis drei Minuten Pause, dann ein strenger Satz bis zum technischen Versagen aus dem Hang mit Kinn über der Stange. Notiere Wiederholungen, Griff und Stange, um es zu wiederholen."
+        },
+        {
+          "q": "Wie oft sollte ich nachtesten?",
+          "a": "Alle drei bis vier Wochen ist ein vernünftiger Standard. Wer jede Einheit testet, misst vor allem Ermüdung und verdeckt den langsamen Trend."
+        },
+        {
+          "q": "Sind Krafttests verlässlich?",
+          "a": "Ein Review von 32 Studien fand für 1RM-Tests im Allgemeinen gute bis ausgezeichnete Test-Retest-Reliabilität. Das gilt für 1RM, nicht für Klimmzug-Wiederholungstests, also rechne mit etwas Schwankung."
+        },
+        {
+          "q": "Kann ich mein Maximum nach Gefühl bestimmen?",
+          "a": "Schlecht. In einer Kniebeugenstudie lagen Trainierte nahe dem Versagen um etwa zwei Wiederholungen daneben, weiter entfernt mehr. Teste lieber bis zum technischen Versagen."
+        },
+        {
+          "q": "Was, wenn ich noch keinen Klimmzug schaffe?",
+          "a": "Miss die Sekunden eines Hangs oder einer langsamen negativen Wiederholung und teste genauso nach. Diese Werte steigen vor der ersten Wiederholung."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z. Test-retest reliability of the one-repetition maximum (1RM) strength assessment: a systematic review. Sports Medicine - Open, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+        },
+        {
+          "label": "Zourdos MC, Goldsmith JA, Helms ER, et al. Proximity to failure and total repetitions performed in a set influences accuracy of intraset repetitions in reserve-based rating of perceived exertion. Journal of Strength and Conditioning Research, 2021.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30747900/"
+        },
+        {
+          "label": "Helms ER, Kwan K, Sousa CA, Cronin JB, Storey AG, Zourdos MC. Methods for regulating and monitoring resistance training. Journal of Human Kinetics, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33312273/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/wie-viele-klimmzuege-sind-gut/",
+          "title": "Wie viele Klimmzüge sind gut?"
+        },
+        {
+          "href": "/de/klimmzug-trainingsplan/",
+          "title": "Klimmzug-Trainingsplan"
+        },
+        {
+          "href": "/de/klimmzuege-bis-zum-muskelversagen/",
+          "title": "Klimmzüge bis zum Muskelversagen: Wann es hilft und wann es schadet"
+        },
+        {
+          "href": "/de/klimmzug-aufwaermen/",
+          "title": "Aufwärmen für Klimmzüge"
+        },
+        {
+          "href": "/de/klimmzug-plateau/",
+          "title": "Klimmzug-Plateau: Warum der Fortschritt stockt und wie es weitergeht"
+        }
+      ]
+    },
+    "tr": {
+      "title": "Maksimum Barfiks Testi: Tekrarlarını Güvenilir Ölçmek",
+      "description": "Maksimum barfiks tekrarını nasıl test edersin: tekrarlanabilir protokol, neyin tekrar sayıldığı, ne sıklıkla yenileneceği ve sonuçtaki günlük dalgalanma.",
+      "headline": "Maksimum barfiks testi: Tekrarlarını güvenilir ölç",
+      "subtitle": "Tek temiz protokol, böylece sayındaki değişim bir şey ifade eder",
+      "read_time": "6 dk okuma",
+      "lede": "Maksimum barfiksi test etmek için ısın, yazılı ve katı bir tekrar standardıyla teknik tükenmeye kadar tek set yap ve her seferinde aynı düzeni tekrarla. Bu tür kuvvet testleri genelde tekrarlanabilirdir ama sayın yine de biraz dalgalanır; ilerlemeyi tek testle değil birkaç testle değerlendir. Birkaç haftada bir yenile, her seansta değil.",
+      "body_html": "<h2>Neden maksimum test edilir?</h2>\n<p>Maksimum testi \"daha güçlü hissediyorum\" cümlesini karşılaştırabileceğin bir sayıya çevirir. Planın işe yarayıp yaramadığını, hangi antrenman bloğunun sana uyduğunu ve bir <a href=\"/tr/barfiks-plato/\">platonun</a> kötü bir günden mi gerçek mi olduğunu gösterir. Ayrıca <a href=\"/tr/kac-barfiks-iyi/\">kaç barfiks iyidir</a> rehberiyle kıyaslayacağın bir hedef verir.</p>\n<p>Ancak testten teste koşullar aynıysa işe yarar. Farklı bar, tutuş, dinlenme ya da tekrar standardı sayını bir aylık antrenmandan fazla oynatır.</p>\n\n<h2>Bir kuvvet testi ne kadar güvenilir?</h2>\n<p>Tek tekrar maksimum (1RM) testi üzerine 32 çalışmayı inceleyen sistematik bir derleme, testin genel olarak iyi ile mükemmel arası test-tekrar test güvenilirliği olduğunu buldu: ortanca sınıf içi korelasyon 0,97, ortanca varyasyon katsayısı %4,2. Bu üst ve alt vücut, kadın ve erkek, antrenman deneyimi olan ve olmayanlar için geçerliydi.<sup>[1]</sup></p>\n<p>Bunun neyi gösterip neyi göstermediğine dikkat et. 1RM testlerini, yani en ağır tek tekrarı kapsar; tek sette kaç barfiks yaptığını değil, ve derleme vücut ağırlığıyla tekrar testlerine bakmadı.<sup>[1]</sup> Yine de düzgün yapılan bir testin iyi tekrarlandığı fikrini destekler. 10 tekrarda yaklaşık %4 dalgalanma yarım tekrardan azdır, ama 4 tekrarda tek bir tekrar %25'tir; yani düşük sayılarda gürültü daha çok önemlidir. Bu hesap bir örnektir, derlemenin bulgusu değil.</p>\n\n<h2>Neyi tekrar sayarsın?</h2>\n<p>Standardını testten önce yaz ve her seferinde kullan. Basit ve katı bir standart:</p>\n<ul>\n<li>Kollar tam açık, omuzlar rahat aşağıda, ölü asılma pozisyonundan başla.</li>\n<li>Çenen barın belirgin şekilde üstüne çıkana kadar çek.</li>\n<li>Kontrollü şekilde kollar tam açılana kadar in. Aşağıda sekme yok.</li>\n<li>Kipping yok, bacak sallama yok, yerden zıplama yok.</li>\n</ul>\n<p>Standardı tutmayan tekrar sayılmaz ve set ilk hatada biter. Antrenmanda farklı tutuş kullanıyorsan karşılaştırmak istediğin tutuşla test et ve hep aynısını kullan. Teknik tükenmenin nasıl göründüğünü <a href=\"/tr/barfiks-tukenmeye-kadar/\">tükenene kadar barfiks</a> yazısı anlatır.</p>\n\n<h2>Tekrarlanabilir bir protokol</h2>\n<ol>\n<li><strong>Günü seç.</strong> Dinlenmiş test et; en az bir iki gün ağır çekiş olmasın, kötü uykudan sonra veya bir yerin ağrırken test etme.</li>\n<li><strong>Isın.</strong> <a href=\"/tr/barfiks-isinma-hareketleri/\">barfiks ısınma</a> rehberindeki rutini yap, sonra barı hissetmek için iki üç kolay tekrar ekle.</li>\n<li><strong>Dinlen.</strong> Test setinden önce iki üç dakika.</li>\n<li><strong>Teknik tükenmeye kadar tek set.</strong> Standart bozulana kadar devam et, erken bırakana kadar değil.</li>\n<li><strong>Kaydet.</strong> Tekrar, tutuş, bar, günün saati ve nasıl hissettiğin. Mümkünse aynı bar ve aynı saat.</li>\n</ol>\n<p>Bir set yap, birkaç değil. Testi seans içinde tekrarlarsan başlangıç gücünü değil yorgunluğu ve dinlenme süresini ölçersin.</p>\n\n<h2>Tahmin yerine neden tükenmeye kadar test?</h2>\n<p>Çünkü zorlaşınca bırakmak kötü bir ölçüdür. 1RM'in %70'inde çömelme seti yapan 25 antrenmanlı erkekle yapılan laboratuvar çalışmasında, beş, üç veya bir tekrarı kaldığını söylemeleri istenen sporcular ortalama yaklaşık 5,2, 3,7 ve 2,1 tekrar yanıldı. Tahminler tükenmeye yaklaştıkça ve toplam tekrarı az setlerde daha doğruydu.<sup>[2]</sup> Bu bir çömelme çalışmasıydı, barfiks değil; ama \"iki tekrarım daha vardı\" cümlesinin çoğu zaman iyimser olduğunu gösterir.</p>\n<p>Bu yüzden testte yazılı standardına göre tükenmeye git. Normal antrenmanda ise düzenleme yöntemlerini inceleyen bir derleme, setleri yedek tekrar sayısına göre derecelendirmenin, özellikle kısa setlerde, pratik ve güvenilir olduğunu buldu.<sup>[3]</sup> Bu yüzden 5-8 barfiksli bir set 20'lik setten daha kolay değerlendirilir.</p>\n\n<h2>Ne sıklıkla yenilemeli?</h2>\n<p>Üç dört haftada bir makul bir varsayılandır: gerçek değişim için yeterince uzun, planı ayarlamak için yeterince kısa. Her seansta test etmek antrenmanı sınava çevirir ve yavaş trendi gizler. Zor bir haftanın hemen ardından ya da <a href=\"/tr/barfiks-set-arasi-dinlenme/\">kısa dinlenmeli</a> bir günden sonra test etme; seviyeni düşük gösterir.</p>\n\n<h2>Henüz bir barfiks yapamıyorsan?</h2>\n<p>O zaman sayın sıfırdır ve başka bir ölçüye ihtiyacın var. Ölü asılma veya yavaş negatifin saniyesini takip et ve aynı şekilde yenile. İlerleme önce orada görünür; <a href=\"/tr/ilk-barfiks-ne-kadar-surer/\">ilk barfiks ne kadar sürer</a> yazısı gerçekçi beklenti verir.</p>\n\n<h2>Sonucu nasıl okursun?</h2>\n<p>Tek teste değil son üç testin trendine bak. İki test arasında bir tekrar artış veya düşüş gürültü olabilir; üç testte sürekli artış gerçek ilerlemedir. Sayın bir kez düşerse bir şey değiştirmeden önce bir hafta sonra aynı koşullarda testi tekrarla. İki testte düşerse uykuna, yemene ve kas ağrına bak, sonra <a href=\"/tr/barfiks-antrenman-programi/\">barfiks antrenman programı</a> yazısına göz at.</p>\n<p>Son olarak güvenlik kuralları basit kalsın. Keskin ağrı, omuz veya dirsekte sıkışma ya da ellerde karıncalanma olursa testi bırak ve dağınık tekrarlarla bir sayının peşinden koşma. Takip için de eklemler için de temiz bir 6, dağınık bir 9'dan iyidir.</p>",
+      "faq": [
+        {
+          "q": "Maksimum barfiksimi nasıl test ederim?",
+          "a": "Isın, iki üç dakika dinlen, sonra ölü asılmadan çene bar üstünde olacak şekilde teknik tükenmeye kadar tek katı set yap. Tekrar, tutuş ve barı kaydet ki yeniden yapabilesin."
+        },
+        {
+          "q": "Maksimum testini ne sıklıkla yenilemeliyim?",
+          "a": "Üç dört haftada bir makul bir varsayılandır. Her seansta test etmek çoğunlukla yorgunluğu ölçer ve yavaş trendi gizler."
+        },
+        {
+          "q": "Kuvvet testleri güvenilir mi?",
+          "a": "32 çalışmalık bir derleme 1RM testlerinin genelde iyi ile mükemmel arası güvenilirlik taşıdığını buldu. Bu 1RM için geçerli, barfiks tekrar testleri için değil; tekrar sayında biraz dalgalanma bekle."
+        },
+        {
+          "q": "Maksimumumu hisle tahmin edebilir miyim?",
+          "a": "İyi edemezsin. Bir çömelme çalışmasında sporcular tükenmeye yakınken yaklaşık iki, uzakken daha fazla tekrar yanıldı. Bunun yerine teknik tükenmeye kadar test et."
+        },
+        {
+          "q": "Henüz barfiks yapamıyorsam?",
+          "a": "Ölü asılma veya yavaş negatifin saniyesini takip et ve aynı şekilde yenile. Bu değerler ilk tekrardan önce artar."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z. Test-retest reliability of the one-repetition maximum (1RM) strength assessment: a systematic review. Sports Medicine - Open, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+        },
+        {
+          "label": "Zourdos MC, Goldsmith JA, Helms ER, et al. Proximity to failure and total repetitions performed in a set influences accuracy of intraset repetitions in reserve-based rating of perceived exertion. Journal of Strength and Conditioning Research, 2021.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30747900/"
+        },
+        {
+          "label": "Helms ER, Kwan K, Sousa CA, Cronin JB, Storey AG, Zourdos MC. Methods for regulating and monitoring resistance training. Journal of Human Kinetics, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33312273/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/kac-barfiks-iyi/",
+          "title": "Kaç barfiks iyidir?"
+        },
+        {
+          "href": "/tr/barfiks-antrenman-programi/",
+          "title": "Barfiks antrenman programı"
+        },
+        {
+          "href": "/tr/barfiks-tukenmeye-kadar/",
+          "title": "Tükenene kadar barfiks: Ne zaman yardım eder, ne zaman zarar verir?"
+        },
+        {
+          "href": "/tr/barfiks-isinma-hareketleri/",
+          "title": "Barfiks için ısınma"
+        },
+        {
+          "href": "/tr/barfiks-plato/",
+          "title": "Barfiks platosu: İlerleme neden durur, nasıl yeniden başlar?"
+        }
+      ]
+    },
+    "es": {
+      "title": "Test de máximo de dominadas: cómo medir tus repeticiones",
+      "description": "Cómo medir tus dominadas máximas: un protocolo repetible, qué cuenta como repetición, cada cuánto repetir el test y cuánta variación diaria esperar.",
+      "headline": "Test de máximo de dominadas: cómo medir tus repeticiones con fiabilidad",
+      "subtitle": "Un protocolo limpio, para que un cambio en tu número signifique algo",
+      "read_time": "6 min de lectura",
+      "lede": "Para medir tu máximo de dominadas, calienta, haz una serie hasta el fallo técnico con un estándar de repetición estricto y escrito, y repite el mismo montaje siempre. Los tests de fuerza de este tipo suelen ser repetibles, pero tu número variará un poco, así que juzga el progreso con varios tests y no con uno. Repite cada pocas semanas, no cada sesión.",
+      "body_html": "<h2>¿Para qué medir tu máximo?</h2>\n<p>Un test de máximo convierte \"me siento más fuerte\" en un número comparable. Te dice si el plan funciona, qué bloque de entrenamiento te conviene y si un <a href=\"/es/estancamiento-dominadas/\">estancamiento</a> es real o solo un mal día. También te da una cifra para contrastar con la guía de <a href=\"/es/cuantas-dominadas-son-buenas/\">cuántas dominadas son buenas</a>.</p>\n<p>Solo sirve si las condiciones son iguales de un test a otro. Otra barra, otro agarre, otro descanso u otro estándar moverán tu número más que un mes de entrenamiento.</p>\n\n<h2>¿Qué fiabilidad tiene un test de fuerza?</h2>\n<p>Una revisión sistemática de 32 estudios sobre el test de una repetición máxima (1RM) halló que, en general, tiene una fiabilidad test-retest de buena a excelente, con una correlación intraclase mediana de 0,97 y un coeficiente de variación mediano del 4,2 %. Se cumplió en tren superior e inferior, hombres y mujeres, con y sin experiencia de entrenamiento.<sup>[1]</sup></p>\n<p>Cuidado con lo que muestra y lo que no. Trata de tests 1RM, la repetición única más pesada, no del número de dominadas en una serie, y la revisión no analizó tests de repeticiones con el peso corporal.<sup>[1]</sup> Aun así apoya la idea de que un test bien hecho se repite bien. Un 4 % de variación sobre 10 repeticiones es menos de media repetición, pero con solo 4 repeticiones una sola es un 25 %, así que el ruido pesa más con cifras bajas. Ese cálculo es un ejemplo, no un hallazgo de la revisión.</p>\n\n<h2>¿Qué cuenta como repetición?</h2>\n<p>Escribe tu estándar antes del test y úsalo siempre. Un estándar estricto sencillo:</p>\n<ul>\n<li>Empieza colgado con los brazos totalmente estirados y los hombros relajados hacia abajo.</li>\n<li>Sube hasta que la barbilla quede claramente por encima de la barra.</li>\n<li>Baja controlado hasta tener los brazos estirados. Sin rebotar abajo.</li>\n<li>Sin kipping, sin balanceo de piernas, sin saltar desde el suelo.</li>\n</ul>\n<p>Una repetición que no cumple el estándar no cuenta, y la serie termina en el primer fallo. Si en el entrenamiento usas otro agarre, haz el test con el que quieras comparar y mantenlo. Cómo se ve el fallo técnico lo explica <a href=\"/es/dominadas-al-fallo/\">dominadas al fallo</a>.</p>\n\n<h2>Un protocolo repetible</h2>\n<ol>\n<li><strong>Elige el día.</strong> Con frescura, tras al menos uno o dos días sin tirones duros y no después de dormir mal ni con dolor.</li>\n<li><strong>Calienta.</strong> Usa la rutina de <a href=\"/es/calentamiento-dominadas/\">calentamiento para dominadas</a> y añade dos o tres repeticiones fáciles para sentir la barra.</li>\n<li><strong>Descansa.</strong> Dos o tres minutos antes de la serie del test.</li>\n<li><strong>Una serie hasta el fallo técnico.</strong> Sigue hasta que se rompa el estándar, no hasta rendirte pronto.</li>\n<li><strong>Anótalo.</strong> Repeticiones, agarre, barra, hora del día y cómo te sentías. Misma barra y misma hora si es posible.</li>\n</ol>\n<p>Haz una serie, no varias. Repetir el test dentro de la sesión mide sobre todo fatiga y tiempo de descanso, no tu fuerza inicial.</p>\n\n<h2>¿Por qué llegar al fallo en vez de adivinar?</h2>\n<p>Porque parar cuando cuesta es una mala medida. En un estudio de laboratorio con 25 hombres entrenados haciendo una serie de sentadilla al 70 % del 1RM, al decir cuándo les quedaban cinco, tres o una repetición, se equivocaron de media unas 5,2, 3,7 y 2,1 repeticiones. Las predicciones fueron más exactas cerca del fallo y en series con menos repeticiones.<sup>[2]</sup> Era un estudio de sentadilla, no de dominadas, pero muestra que \"me quedaban dos\" suele ser optimista.</p>\n<p>Por eso, en el test llega al fallo según tu estándar escrito. En el entrenamiento normal, una revisión de métodos de regulación halló que valorar las series por repeticiones en reserva es una herramienta práctica y fiable, sobre todo con series cortas.<sup>[3]</sup> De ahí que una serie de 5 a 8 dominadas sea más fácil de juzgar que una de 20.</p>\n\n<h2>¿Cada cuánto repetirlo?</h2>\n<p>Cada tres o cuatro semanas es un valor razonable: suficiente para un cambio real y lo bastante corto para ajustar el plan. Medir en cada sesión convierte el entrenamiento en examen y oculta la tendencia lenta. Evita hacerlo justo tras una semana dura o tras un <a href=\"/es/descanso-entre-series-dominadas/\">descanso corto</a>, porque subestima tu nivel.</p>\n\n<h2>¿Y si aún no haces ni una dominada?</h2>\n<p>Entonces tu número es cero y necesitas otra vara de medir. Controla los segundos de un colgado o de una negativa lenta y repítelo igual. El progreso se ve ahí primero, y <a href=\"/es/cuanto-tarda-primera-dominada/\">cuánto tarda la primera dominada</a> da expectativas realistas.</p>\n\n<h2>Cómo leer el resultado</h2>\n<p>Mira la tendencia de tus últimos tres tests, no uno. Una repetición arriba o abajo entre dos tests puede ser ruido, mientras que una subida constante en tres es progreso real. Si el número baja una vez, repite el test en las mismas condiciones una semana después antes de cambiar nada. Si baja en dos tests, revisa sueño, comida y agujetas y consulta la <a href=\"/es/rutina-dominadas/\">rutina de dominadas</a>.</p>\n<p>Y las normas de seguridad, simples: para el test si sientes dolor agudo, pinzamiento en el hombro o el codo u hormigueo en las manos, y no persigas un número con repeticiones sucias. Un 6 limpio vale más que un 9 sucio, para el seguimiento y para tus articulaciones.</p>",
+      "faq": [
+        {
+          "q": "¿Cómo mido mis dominadas máximas?",
+          "a": "Calienta, descansa dos o tres minutos y haz una serie estricta hasta el fallo técnico, desde colgado y con la barbilla sobre la barra. Anota repeticiones, agarre y barra para poder repetirlo."
+        },
+        {
+          "q": "¿Cada cuánto debo repetir el test?",
+          "a": "Cada tres o cuatro semanas es un valor razonable. Medir en cada sesión mide sobre todo fatiga y oculta la tendencia lenta."
+        },
+        {
+          "q": "¿Son fiables los tests de fuerza?",
+          "a": "Una revisión de 32 estudios halló que los tests de 1RM suelen tener fiabilidad de buena a excelente. Eso es para 1RM, no para tests de repeticiones de dominada, así que espera algo de variación."
+        },
+        {
+          "q": "¿Puedo estimar mi máximo por sensaciones?",
+          "a": "No bien. En un estudio de sentadilla, los deportistas se equivocaron unas dos repeticiones cerca del fallo y más lejos de él. Mejor mide hasta el fallo técnico."
+        },
+        {
+          "q": "¿Y si aún no puedo hacer una dominada?",
+          "a": "Controla los segundos de un colgado o de una negativa lenta y repítelo igual. Esos valores suben antes de la primera repetición."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z. Test-retest reliability of the one-repetition maximum (1RM) strength assessment: a systematic review. Sports Medicine - Open, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+        },
+        {
+          "label": "Zourdos MC, Goldsmith JA, Helms ER, et al. Proximity to failure and total repetitions performed in a set influences accuracy of intraset repetitions in reserve-based rating of perceived exertion. Journal of Strength and Conditioning Research, 2021.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30747900/"
+        },
+        {
+          "label": "Helms ER, Kwan K, Sousa CA, Cronin JB, Storey AG, Zourdos MC. Methods for regulating and monitoring resistance training. Journal of Human Kinetics, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33312273/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/cuantas-dominadas-son-buenas/",
+          "title": "¿Cuántas dominadas son buenas?"
+        },
+        {
+          "href": "/es/rutina-dominadas/",
+          "title": "Rutina de dominadas"
+        },
+        {
+          "href": "/es/dominadas-al-fallo/",
+          "title": "Dominadas al fallo: cuándo ayuda y cuándo perjudica"
+        },
+        {
+          "href": "/es/calentamiento-dominadas/",
+          "title": "Calentamiento para dominadas"
+        },
+        {
+          "href": "/es/estancamiento-dominadas/",
+          "title": "Estancamiento en dominadas: por qué se frena el progreso y cómo retomarlo"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Test max de tractions : mesurer tes répétitions",
+      "description": "Comment tester ton max de tractions : un protocole reproductible, ce qui compte comme répétition, la fréquence des tests et la variation normale d’un jour à l’autre.",
+      "headline": "Test max de tractions : mesurer tes répétitions de façon fiable",
+      "subtitle": "Un protocole propre, pour que le changement de ton chiffre ait un sens",
+      "read_time": "6 min de lecture",
+      "lede": "Pour tester ton max de tractions, échauffe-toi, fais une série jusqu’à l’échec technique avec une norme de répétition stricte et écrite, et refais exactement la même mise en place à chaque fois. Les tests de force de ce type sont en général reproductibles, mais ton chiffre variera un peu : juge le progrès sur plusieurs tests, pas sur un seul. Reteste toutes les quelques semaines, pas à chaque séance.",
+      "body_html": "<h2>Pourquoi tester son max ?</h2>\n<p>Un test max transforme « je me sens plus fort » en chiffre comparable. Il montre si ton plan marche, quel bloc d’entraînement te convient et si un <a href=\"/fr/plateau-tractions/\">plateau</a> est réel ou juste une mauvaise journée. Il te donne aussi un repère à confronter au guide <a href=\"/fr/combien-de-tractions-est-bon/\">combien de tractions, c’est bien</a>.</p>\n<p>Il n’a de valeur que si les conditions sont identiques d’un test à l’autre. Une autre barre, une autre prise, un autre repos ou une autre norme déplaceront ton chiffre plus qu’un mois d’entraînement.</p>\n\n<h2>Un test de force est-il fiable ?</h2>\n<p>Une revue systématique de 32 études sur le test d’une répétition maximale (1RM) a trouvé qu’il a en général une fiabilité test-retest bonne à excellente, avec une corrélation intraclasse médiane de 0,97 et un coefficient de variation médian de 4,2 %. C’était vrai pour le haut et le bas du corps, hommes et femmes, avec ou sans expérience d’entraînement.<sup>[1]</sup></p>\n<p>Attention à ce que cela montre ou non. Cela concerne les tests 1RM, la répétition unique la plus lourde, pas le nombre de tractions dans une série, et la revue n’a pas examiné les tests de répétitions au poids du corps.<sup>[1]</sup> Cela appuie néanmoins l’idée qu’un test bien mené se reproduit bien. Une variation de 4 % sur 10 répétitions fait moins d’une demi-répétition, mais sur seulement 4 répétitions une seule pèse 25 % : le bruit compte plus sur les petits nombres. Ce calcul est un exemple, pas un résultat de la revue.</p>\n\n<h2>Qu’est-ce qui compte comme répétition ?</h2>\n<p>Écris ta norme avant le test et applique-la à chaque fois. Une norme stricte simple :</p>\n<ul>\n<li>Pars en suspension, bras totalement tendus, épaules relâchées vers le bas.</li>\n<li>Tire jusqu’à ce que le menton passe nettement au-dessus de la barre.</li>\n<li>Redescends en contrôle jusqu’aux bras tendus. Pas de rebond en bas.</li>\n<li>Pas de kipping, pas d’élan des jambes, pas de saut depuis le sol.</li>\n</ul>\n<p>Une répétition qui ne respecte pas la norme ne compte pas, et la série s’arrête au premier raté. Si tu t’entraînes avec une autre prise, teste avec celle que tu veux comparer et garde-la. À quoi ressemble l’échec technique, c’est expliqué dans <a href=\"/fr/tractions-jusqu-a-l-echec/\">tractions jusqu’à l’échec</a>.</p>\n\n<h2>Un protocole reproductible</h2>\n<ol>\n<li><strong>Choisis le jour.</strong> Frais, après au moins un ou deux jours sans tirage dur, et pas après une mauvaise nuit ni avec une douleur.</li>\n<li><strong>Échauffe-toi.</strong> Utilise la routine de <a href=\"/fr/echauffement-tractions/\">échauffement pour les tractions</a> puis fais deux ou trois répétitions faciles pour sentir la barre.</li>\n<li><strong>Repose-toi.</strong> Deux à trois minutes avant la série test.</li>\n<li><strong>Une série jusqu’à l’échec technique.</strong> Continue jusqu’à ce que la norme casse, pas jusqu’à abandonner trop tôt.</li>\n<li><strong>Note-le.</strong> Répétitions, prise, barre, heure et ressenti. Même barre et même heure si possible.</li>\n</ol>\n<p>Fais une série, pas plusieurs. Répéter le test dans la séance mesure surtout la fatigue et le temps de repos, pas ta force de départ.</p>\n\n<h2>Pourquoi tester jusqu’à l’échec plutôt que deviner ?</h2>\n<p>Parce qu’arrêter quand c’est dur est une mauvaise mesure. Dans une étude de laboratoire avec 25 hommes entraînés faisant une série de squat à 70 % du 1RM, quand on leur demandait d’annoncer cinq, trois ou une répétition restante, ils se trompaient en moyenne d’environ 5,2, 3,7 et 2,1 répétitions. Les prédictions étaient plus justes près de l’échec et sur les séries comptant moins de répétitions.<sup>[2]</sup> C’était une étude de squat, pas de tractions, mais elle montre que « il m’en restait deux » est souvent optimiste.</p>\n<p>Pour le test, va donc jusqu’à l’échec selon ta norme écrite. À l’entraînement normal, une revue des méthodes de régulation a trouvé que noter les séries en répétitions en réserve est un outil pratique et fiable, surtout sur des séries courtes.<sup>[3]</sup> C’est pourquoi une série de 5 à 8 tractions est plus facile à juger qu’une série de 20.</p>\n\n<h2>À quelle fréquence retester ?</h2>\n<p>Toutes les trois à quatre semaines est une base raisonnable : assez long pour un vrai changement, assez court pour ajuster le plan. Tester à chaque séance transforme l’entraînement en examen et masque la tendance lente. Évite de tester juste après une semaine dure ou après un <a href=\"/fr/repos-entre-series-tractions/\">repos court</a>, car cela sous-estime ton niveau.</p>\n\n<h2>Et si tu ne fais pas encore une traction ?</h2>\n<p>Alors ton chiffre est zéro et il te faut une autre mesure. Suis les secondes d’une suspension ou d’une négative lente et reteste de la même façon. Le progrès apparaît d’abord là, et <a href=\"/fr/combien-de-temps-premiere-traction/\">combien de temps pour la première traction</a> fixe des attentes réalistes.</p>\n\n<h2>Comment lire le résultat</h2>\n<p>Regarde la tendance de tes trois derniers tests, pas d’un seul. Une répétition en plus ou en moins entre deux tests peut être du bruit, alors qu’une hausse régulière sur trois est un vrai progrès. Si le chiffre baisse une fois, refais le test dans les mêmes conditions une semaine plus tard avant de rien changer. S’il baisse sur deux tests, vérifie sommeil, alimentation et courbatures, puis consulte le <a href=\"/fr/programme-tractions/\">programme de tractions</a>.</p>\n<p>Enfin, des règles de sécurité simples : arrête le test en cas de douleur vive, de pincement à l’épaule ou au coude ou de fourmillements dans les mains, et ne cours pas après un chiffre avec des répétitions bâclées. Un 6 propre vaut mieux qu’un 9 bâclé, pour le suivi comme pour tes articulations.</p>",
+      "faq": [
+        {
+          "q": "Comment tester mon max de tractions ?",
+          "a": "Échauffe-toi, repose-toi deux à trois minutes, puis fais une série stricte jusqu’à l’échec technique, depuis la suspension, menton au-dessus de la barre. Note répétitions, prise et barre pour pouvoir le refaire."
+        },
+        {
+          "q": "À quelle fréquence retester mon max ?",
+          "a": "Toutes les trois à quatre semaines est une base raisonnable. Tester à chaque séance mesure surtout la fatigue et masque la tendance lente."
+        },
+        {
+          "q": "Les tests de force sont-ils fiables ?",
+          "a": "Une revue de 32 études a trouvé que les tests 1RM ont en général une fiabilité bonne à excellente. Cela vaut pour le 1RM, pas pour les tests de répétitions aux tractions : attends-toi à une certaine variation."
+        },
+        {
+          "q": "Puis-je estimer mon max au ressenti ?",
+          "a": "Pas bien. Dans une étude de squat, les sportifs se trompaient d’environ deux répétitions près de l’échec et davantage plus loin. Teste plutôt jusqu’à l’échec technique."
+        },
+        {
+          "q": "Et si je ne peux pas encore faire une traction ?",
+          "a": "Suis les secondes d’une suspension ou d’une négative lente et reteste de la même façon. Ces valeurs montent avant la première répétition."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z. Test-retest reliability of the one-repetition maximum (1RM) strength assessment: a systematic review. Sports Medicine - Open, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681399/"
+        },
+        {
+          "label": "Zourdos MC, Goldsmith JA, Helms ER, et al. Proximity to failure and total repetitions performed in a set influences accuracy of intraset repetitions in reserve-based rating of perceived exertion. Journal of Strength and Conditioning Research, 2021.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30747900/"
+        },
+        {
+          "label": "Helms ER, Kwan K, Sousa CA, Cronin JB, Storey AG, Zourdos MC. Methods for regulating and monitoring resistance training. Journal of Human Kinetics, 2020.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33312273/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/combien-de-tractions-est-bon/",
+          "title": "Combien de tractions, c’est bien ?"
+        },
+        {
+          "href": "/fr/programme-tractions/",
+          "title": "Programme de tractions"
+        },
+        {
+          "href": "/fr/tractions-jusqu-a-l-echec/",
+          "title": "Tractions jusqu'à l'échec : quand ça aide et quand ça nuit"
+        },
+        {
+          "href": "/fr/echauffement-tractions/",
+          "title": "Échauffement pour les tractions"
+        },
+        {
+          "href": "/fr/plateau-tractions/",
+          "title": "Plateau aux tractions : pourquoi on stagne et comment repartir"
+        }
+      ]
+    }
+  }
+}
