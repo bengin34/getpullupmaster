@@ -29,9 +29,12 @@
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/img/hang-wide.webp" as="image" media="(min-width: 901px)" />
+    <link rel="preload" href="/assets/img/hang-tall.webp" as="image" media="(max-width: 900px)" />
     <link rel="preload" href="/assets/fonts/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/css/site.css" />
+    <link rel="stylesheet" href="/assets/css/home.css" />
     <script>document.documentElement.classList.remove("no-js");</script>
     <script type="application/ld+json">
 {
@@ -170,336 +173,170 @@
     </header>
 
     <main id="main">
-      <!-- HERO -->
-      <section class="hero">
-        <div class="wrap hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow reveal">Adaptif barfiks koçu</p>
-            <h1 class="display h-xl reveal" style="--d: 0.05s; --chars: 15">
-              <span class="line">İlk barfiksinin</span>
-              <span class="line">bir tarihi</span>
-              <span class="line accent">var.</span>
-            </h1>
-            <p class="lede reveal" style="--d: 0.12s">Sıfırdan başla. PullUp Master, <strong>bugün</strong> yapabildiklerine göre bir plan kurar — dead hang, negatifler, bantlı barfiks — ve bar seni yenmeyi bırakana kadar her seanstan sonra planı yeniden yazar.</p>
-            <div class="cta-row reveal" style="--d: 0.18s">
-              <a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>
-                <span><small>Hemen indir:</small><strong>App Store</strong></span>
-              </a>
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg>
-                <span><small>Şuradan indir:</small><strong>Google Play</strong></span>
-              </a>
-              <div class="cta-note">
-                <span>2 tam seans ücretsiz</span>
-                <span>Başlamak için hesap gerekmez</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-visual reveal" style="--d: 0.2s">
-            <div class="phone">
-              <img
-                src="/assets/img/screen-today-780.webp"
-                srcset="/assets/img/screen-today-390.webp 390w, /assets/img/screen-today-780.webp 780w"
-                sizes="(max-width: 900px) 78vw, 340px"
-                width="780" height="1695"
-                alt="PullUp Master Bugün ekranı: dead hang, skapular çekiş, negatifler, Avustralya rowing ve bantlı barfiks içeren Temel blok seansı."
-                fetchpriority="high"
-              />
-            </div>
-            <div class="float-card float-eta" aria-hidden="true">
-              <div class="k">7 hafta</div>
-              <div class="l">ilk barfiksine kalan</div>
-            </div>
-            <div class="float-card float-feel" aria-hidden="true">
-              <div class="l" style="margin: 0">Nasıl hissettirdi?</div>
-              <div class="feel-chips"><span>Kolay</span><span class="on">İdare eder</span><span>Zor</span></div>
-            </div>
-          </div>
-        </div>
-
+      <section class="hang">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/assets/img/hang-tall.webp" width="860" height="717" />
+          <img src="/assets/img/hang-wide.webp" width="2560" height="1200" alt="Barfiks barına asılı bir kişi, arkadan görünüm" fetchpriority="high" />
+        </picture>
         <div class="wrap">
-          <div class="stats reveal">
-            <div class="stat"><div class="n">0 → 20<span class="accent">+</span></div><div class="t">İlk tekrarından gerçek hacme</div></div>
-            <div class="stat"><div class="n">6</div><div class="t">Antrenman bloğu, tek net yol</div></div>
-            <div class="stat"><div class="n">Her</div><div class="t">seans bir sonrakini yeniden yazar</div></div>
-            <div class="stat"><div class="n">Watch</div><div class="t">Bileğinden set set antrenman</div></div>
+          <h1 class="display fit"><span style="--chars: 15">İlk barfiksinin <br />bir tarihi var.</span></h1>
+          <form class="picker" data-picker>
+            <fieldset><legend>Haftada kaç gün?</legend><div class="seg"><label><input type="radio" name="days" value="2" /><span>2</span></label><label><input type="radio" name="days" value="3" checked /><span>3</span></label><label><input type="radio" name="days" value="4" /><span>4</span></label><label><input type="radio" name="days" value="5" /><span>5</span></label></div></fieldset>
+            <fieldset><legend>Ne ekipmanın var?</legend><div class="seg"><label><input type="radio" name="kit" value="Band" checked /><span>Direnç bandı</span></label><label><input type="radio" name="kit" value="Machine" /><span>Yardımlı makine</span></label><label><input type="radio" name="kit" value="None" /><span>Hiçbir şey</span></label></div></fieldset>
+          </form>
+          <div class="answer" role="status">
+            <p class="date display" data-date data-weeks="{w} hafta">9 hafta</p>
+            <p data-out="Bugün başlarsan yaklaşık {w} hafta. Bu, uygulamanın başlangıç tahmini; garanti değil.">Bugün başlarsan yaklaşık 9 hafta. Bu, uygulamanın başlangıç tahmini; garanti değil.</p>
           </div>
+          <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Hemen indir:</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Şuradan indir:</small><strong>Google Play</strong></span></a></div>
+          <p class="free">2 tam seans ücretsiz. Başlamak için hesap gerekmez.</p>
         </div>
       </section>
 
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee-track">
-          <span>Dead hang</span><span>Skapular çekiş</span><span>Negatif barfiks</span><span>Avustralya rowing</span><span>Bantlı barfiks</span><span>EMOM barfiks</span><span>Merdiven setler</span><span>Ağırlıklı barfiks</span><span>Patlayıcı barfiks</span><span>Muscle-up hazırlığı</span>
-          <span>Dead hang</span><span>Skapular çekiş</span><span>Negatif barfiks</span><span>Avustralya rowing</span><span>Bantlı barfiks</span><span>EMOM barfiks</span><span>Merdiven setler</span><span>Ağırlıklı barfiks</span><span>Patlayıcı barfiks</span><span>Muscle-up hazırlığı</span>
-        </div>
-      </div>
-
-      <!-- THE CLIMB -->
-      <section class="section" id="climb">
-        <div class="wrap climb">
-          <div class="climb-intro">
-            <p class="eyebrow reveal">Tırmanış</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Basamak<br />basamak.</h2>
-            <p class="lede reveal" style="--d: 0.1s">Kısa bir başlangıç testi seni doğru basamağa yerleştirir. Sonrası her birinin tek bir görevi olan altı blok — bir sonrakini ne zaman hak ettiğine ise yeniden test karar verir.</p>
-            <div class="cta-row reveal" style="--d: 0.15s">
-              <a class="btn btn-ghost" href="/tr/ilk-barfiks/">Oku: ilk barfiksini nasıl çekersin →</a>
-            </div>
+      <section class="until">
+        <div class="wrap">
+          <div>
+            <h2 class="display fit"><span style="--chars: 12">O güne kadar <br /><b data-sessions>27</b> seans.</span></h2>
+            <p class="lede">Sıfırdan başla. PullUp Master bugün yapabildiklerine göre bir plan kurar: dead hang, negatifler, bantlı barfiks. Her seanstan sonra o planı yeniden yazar.</p>
+            <p>Tahmin sen çalıştıkça güncellenir. Pazar özetin, emeğinin tarihi öne çekip çekmediğini söyler.</p>
+            <p><a href="/tr/ilk-barfiks/">Oku: ilk barfiksini nasıl çekersin</a></p>
           </div>
+          <figure class="sheet" data-sheet hidden>
+            <div class="days" data-days aria-hidden="true"></div>
+            <figcaption>Dolu kareler antrenman günleri; örnek olarak dağıtıldı.</figcaption>
+          </figure>
+        </div>
+      </section>
 
-          <ol class="ladder" reversed>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Muscle-up yolu</h3><span class="reps">Barın üstüne</span></div>
-              <p>Muscle-up için geçiş gücü ve becerisi.</p>
-              <ul class="tags"><li>Göğüs kemiğine yüksek çekiş</li><li>Bar geçiş çalışması</li><li>Yalancı kavrama ile asılma</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Ağırlıklı</h3><span class="reps">Yük ekle</span></div>
-              <p>Dış yükle progresif aşırı yükleme.</p>
-              <ul class="tags"><li>Ağır ağırlıklı barfiks</li><li>Hafifletilmiş setler</li><li>Patlayıcı barfiks</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Gelişmiş</h3><span class="reps">Güç ve patlayıcılık</span></div>
-              <p>Güç, patlayıcılık ve muscle-up'a ilk adımlar.</p>
-              <ul class="tags"><li>Ağırlıklı barfiks</li><li>Patlayıcı barfiks</li><li>Yüksek çekiş</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Hacim</h3><span class="reps">10+ tekrara doğru</span></div>
-              <p>Çift hanelere doğru tekrar biriktirme.</p>
-              <ul class="tags"><li>Hacim ilerlemesi</li><li>EMOM (10 dk)</li><li>Merdiven 1-2-3-4</li><li>Yoğunluk AMRAP</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>İlk tekrarlar</h3><span class="reps">1–3 temiz tekrar</span></div>
-              <p>İlk temiz tekrarlarını gerçek hacme dönüştürme.</p>
-              <ul class="tags"><li>Barfiks kümesi</li><li>Negatif bitiriş</li><li>Çene barın üstünde tutuş</li><li>Yardımlı hacim</li></ul>
-            </li>
-            <li class="rung reveal">
-              <div class="rung-top"><h3>Temel</h3><span class="reps">Sıfırdan başla</span></div>
+      <section class="climb" id="climb">
+        <div class="wrap">
+          <div class="climb-head">
+            <h2 class="display fit"><span style="--chars: 8">Basamak <br />basamak.</span></h2>
+            <p>Kısa bir başlangıç testi seni doğru basamağa yerleştirir. Sonrası her birinin tek bir görevi olan altı blok, bir sonrakini ne zaman hak ettiğine ise yeniden test karar verir.</p>
+          </div>
+          <ol>
+            <li>
+              <h3>Temel</h3>
+              <p class="goal">Sıfırdan başla</p>
               <p>İlk tekrarından önce çekiş gücü oluşturma.</p>
-              <ul class="tags"><li>Dead hang</li><li>Skapular çekiş</li><li>Negatif barfiks</li><li>Avustralya rowing</li><li>Bantlı barfiks</li></ul>
+              <p class="moves">Dead hang, Skapular çekiş, Negatif barfiks, Avustralya rowing, Bantlı barfiks</p>
+            </li>
+            <li>
+              <h3>İlk tekrarlar</h3>
+              <p class="goal">1–3 temiz tekrar</p>
+              <p>İlk temiz tekrarlarını gerçek hacme dönüştürme.</p>
+              <p class="moves">Barfiks kümesi, Negatif bitiriş, Çene barın üstünde tutuş, Yardımlı hacim</p>
+            </li>
+            <li>
+              <h3>Hacim</h3>
+              <p class="goal">10+ tekrara doğru</p>
+              <p>Çift hanelere doğru tekrar biriktirme.</p>
+              <p class="moves">Hacim ilerlemesi, EMOM (10 dk), Merdiven 1-2-3-4, Yoğunluk AMRAP</p>
+            </li>
+            <li>
+              <h3>Gelişmiş</h3>
+              <p class="goal">Güç ve patlayıcılık</p>
+              <p>Güç, patlayıcılık ve muscle-up'a ilk adımlar.</p>
+              <p class="moves">Ağırlıklı barfiks, Patlayıcı barfiks, Yüksek çekiş</p>
+            </li>
+            <li>
+              <h3>Ağırlıklı</h3>
+              <p class="goal">Yük ekle</p>
+              <p>Dış yükle progresif aşırı yükleme.</p>
+              <p class="moves">Ağır ağırlıklı barfiks, Hafifletilmiş setler, Patlayıcı barfiks</p>
+            </li>
+            <li>
+              <h3>Muscle-up yolu</h3>
+              <p class="goal">Barın üstüne</p>
+              <p>Muscle-up için geçiş gücü ve becerisi.</p>
+              <p class="moves">Göğüs kemiğine yüksek çekiş, Bar geçiş çalışması, Yalancı kavrama ile asılma</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <!-- ADAPTIVE -->
-      <section class="section" id="adaptive" style="padding-top: 0">
-        <div class="wrap adaptive">
+      <section class="rate" id="adaptive">
+        <div class="wrap">
           <div>
-            <p class="eyebrow reveal">Seni dinleyen bir plan</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Puanla.<br /><span class="accent">Plan yeniden yazılsın.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">Her hareketten sonra nasıl hissettirdiğine dokunursun. Planın bir sonraki seansına karar vermek için ihtiyacı olan tek şey bu — hazır olduğunda zorlaşır, takılmadan önce geri çekilir.</p>
-            <ul class="points">
-              <li class="reveal" style="--d: 0.12s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8" /><path d="M14 7h7v7" /></svg></span>
-                <div><h3>Kaprisle değil, seriyle ilerler</h3><p>Art arda kolay geçen seanslar hacim ekler. Art arda zor geçenler hacmi azaltır.</p></div>
-              </li>
-              <li class="reveal" style="--d: 0.16s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4" /><path d="M12 17h.01" /><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" /></svg></span>
-                <div><h3>Ağrı bir dur işaretidir</h3><p>Omuz ya da dirsek ağrısını işaretlersen o hareket daha nazik bir alternatifle değişir ve seans hafifler.</p></div>
-              </li>
-              <li class="reveal" style="--d: 0.2s">
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg></span>
-                <div><h3>Testler seni yukarı taşır</h3><p>Test günleri gerçek maksimumunu ölçer ve seni doğru bloğa yerleştirir — seviye atlamak tahmin işi değil.</p></div>
-              </li>
-            </ul>
+            <h2 class="display fit"><span style="--chars: 22">Puanla. <br />Plan yeniden yazılsın.</span></h2>
+            <p class="lede">Her hareketten sonra nasıl hissettirdiğine dokunursun. Planın bir sonraki seansına karar vermek için ihtiyacı olan tek şey bu. Hazır olduğunda zorlaşır, takılmadan önce geri çekilir.</p>
           </div>
+          <dl>
+            <div><dt>Kolay</dt><dd>Art arda iki kolay seans ve bu harekete daha fazla hacim eklenir.</dd></div>
+            <div><dt>İdare eder</dt><dd>Plan sabit kalır ve inşa etmeye devam eder.</dd></div>
+            <div><dt>Zor</dt><dd>Art arda iki zor seans ve hacim bir kademe düşer.</dd></div>
+            <div><dt>Başarısız</dt><dd>İki kez kaçarsa plan yükü azaltır. Inatla zorlamak yerine yeniden inşa edersin.</dd></div>
+            <div class="pain"><dt>Omuz / dirsek ağrısı</dt><dd>Bu hareket daha nazik bir alternatifle değişir ve seans hafifler.</dd></div>
+          </dl>
+        </div>
+      </section>
 
-          <div class="feedback-board reveal" style="--d: 0.1s" data-feedback>
-            <div class="fb-label">Hareket 3 / 5 · Set 4 tamam</div>
-            <div class="fb-ex">Negatif barfiks</div>
-            <div class="fb-label" style="margin-bottom: 12px">Nasıl hissettirdi?</div>
-            <div class="fb-grid" role="group" aria-label="Hareketi puanla">
-              <button class="fb-btn" type="button" data-rate="easy" data-arrow="↑" data-msg="<strong>Kolay geldi.</strong> Art arda iki kolay seans ve bu harekete daha fazla hacim eklenir." aria-pressed="false">Kolay</button>
-              <button class="fb-btn" type="button" data-rate="ok" data-arrow="=" data-msg="<strong>Tam hedefte.</strong> Plan sabit kalır ve inşa etmeye devam eder." aria-pressed="true">İdare eder</button>
-              <button class="fb-btn" type="button" data-rate="hard" data-arrow="↓" data-msg="<strong>Zor geldi.</strong> Art arda iki zor seans ve hacim bir kademe düşer." aria-pressed="false">Zor</button>
-              <button class="fb-btn" type="button" data-rate="failed" data-arrow="↺" data-msg="<strong>Hedef kaçtı.</strong> İki kez kaçarsa plan yükü azaltır — inatla zorlamak yerine yeniden inşa edersin." aria-pressed="false">Başarısız</button>
-            </div>
-            <div class="fb-pain">
-              <span>Omuz / dirsek ağrısı</span>
-              <button class="toggle" type="button" data-pain data-arrow="⇄" data-msg="<strong>Ağrı işaretlendi.</strong> Bu hareket daha nazik bir alternatifle değişir ve seans hafifler." aria-pressed="false" aria-label="Omuz veya dirsek ağrısını işaretle"></button>
-            </div>
-            <div class="fb-result" aria-live="polite">
-              <span class="arrow" data-arrow>=</span>
-              <p data-result><strong>Tam hedefte.</strong> Plan sabit kalır ve inşa etmeye devam eder.</p>
-            </div>
+      <section class="wrist" id="watch">
+        <div class="wrap">
+          <div class="faces">
+            <img src="/assets/img/watch-set.webp" width="422" height="514" loading="lazy" alt="Saat ekranı: beş tekrar planlı, seti tamamlama düğmesi" />
+            <img src="/assets/img/watch-rest.webp" width="422" height="514" loading="lazy" alt="Saat ekranı: 87 saniyede dinlenme halkası" />
+            <img src="/assets/img/watch-feel.webp" width="422" height="514" loading="lazy" alt="Saat ekranı: hareketi kolay, tamam, zor veya başarısız diye puanla" />
+          </div>
+          <div>
+            <h2 class="display fit"><span style="--chars: 13">Telefon <br />yerde kalsın.</span></h2>
+            <p class="lede">Bugünün tüm seansını bileğinden yönet: tekrarları Digital Crown ile gir, dokunsal halkayla dinlen, her hareketi puanla. Hepsi Apple Sağlık'a kaydedilir.</p>
+            <div class="facts"><div><h3>Digital Crown ile tekrar</h3><p>Setler arasında hiçbir şeyin kilidini açmadan tekrarlarını gir.</p></div><div><h3>Dokunsal dinlenme</h3><p>10 saniyede bir dokunuş, başlama zamanı geldiğinde bir tane daha.</p></div><div><h3>Apple Health</h3><p>Nabız ve aktif kalori, kuvvet antrenmanı olarak kaydedilir.</p></div><div><h3>Tek başına çalışır</h3><p>Telefon uzakta mı? Yine de antrenman yap. Geri döndüğünde senkronize olur.</p></div></div>
           </div>
         </div>
       </section>
 
-      <!-- FEATURES -->
-      <section class="section" id="features" style="padding-top: 0">
+      <section class="bag" id="features">
         <div class="wrap">
-          <div class="section-head">
-            <p class="eyebrow reveal">İhtiyacın olan her şey</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Bar için yapıldı.<br />Başka hiçbir şey için değil.</h2>
+          <div class="phones" id="screens">
+            <img src="/assets/img/screen-workout-780.webp" width="780" height="1695" loading="lazy" alt="Uygulamada dead hang seti: hareket görseli, ipucu ve set sayacı" />
+            <img src="/assets/img/screen-progress-780.webp" width="780" height="1695" loading="lazy" alt="İlerleme ekranı: maksimum barfiks, en uzun dead hang, negatifler ve tahmini hafta" />
           </div>
+          <div class="bag-copy">
+            <h2 class="display fit"><span style="--chars: 28">Bar için yapıldı. <br />Başka hiçbir şey için değil.</span></h2>
+            <div><h3>Gerçekten görebildiğin ilerleme</h3><p>Maksimum barfiks, en uzun dead hang, tamamlanan negatifler, seans başına tekrar, ve bir sonraki hedefine kaç hafta kaldığına dair canlı tahmin. Pazar özetin, emeğinin tarihi öne çekip çekmediğini söyler.</p></div>
+            <div><h3>Demo videoları ve form ipuçları</h3><p>Her hareketin bir videosu ve bir koçluk ipucu var. Koç sekmesi, bulunduğun blokta açılır.</p></div>
+            <div><h3>Dahili dinlenme sayacı</h3><p>Setler ve dinlenmeler kendiliğinden akar; sesli uyarılar sayesinde gözün ekranda olmak zorunda değil.</p></div>
+            <div><h3>Paylaşmaya değer kilometre taşları</h3><p>2, 4, 8, 12, 24 ve 52 antrenman haftasında ödüller, önemli anlar için paylaşım kartıyla.</p></div>
+            <div><h3>Hayatın akışını affeden seriler</h3><p>Haftalık seriler ve hayatın araya girdiği hafta için seri dondurma, üstüne yeniden test ve seri koruma hatırlatıcıları, böylece hiç kopmazsın.</p></div>
+          </div>
+        </div>
+      </section>
 
-          <div class="bento">
-            <article class="tile hero-tile reveal">
+      <section class="price" id="pricing">
+        <div class="wrap">
+          <div class="slip">
+            <h2 class="display fit"><span style="--chars: 16">İki seans dene. <br />Sonra karar ver.</span></h2>
+            <p class="lede">Herhangi bir şey kart sormadan önce planın kendini iki kez yeniden yazdığını izle.</p>
+            <div class="terms">
               <div>
-                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5" /><path d="M4 19h16" /><path d="M8 15l3-4 3 2 5-6" /></svg></span>
-                <h3>Gerçekten görebildiğin ilerleme</h3>
-                <p>Maksimum barfiks, en uzun dead hang, tamamlanan negatifler, seans başına tekrar — ve bir sonraki hedefine kaç hafta kaldığına dair canlı tahmin. Pazar özetin, emeğinin tarihi öne çekip çekmediğini söyler.</p>
+                <h3>Ücretsiz</h3>
+                <p class="big">2 seans</p>
+                <p>Tam başlangıç testi, kişisel planın ve iki eksiksiz antrenman.</p>
+                <ul><li>Seviye tespiti + ilk tekrar tahmini</li><li>İki tam rehberli seans</li><li>Planın sana uyum sağladığını gör</li><li>Hesap gerekmez</li></ul>
               </div>
-              <div class="phone phone-sm">
-                <img src="/assets/img/screen-progress-390.webp" srcset="/assets/img/screen-progress-390.webp 390w, /assets/img/screen-progress-780.webp 780w" sizes="300px" width="390" height="847" loading="lazy" alt="Maksimum barfiks, haftalık seri, bu haftaki tekrarlar ve ilk tekrar tahmini gösteren İlerleme ekranı." />
+              <div>
+                <h3>Pro</h3>
+                <p class="big">Yıllık</p>
+                <p>En avantajlı. Yılda bir kez ücretlendirilir.</p>
+                <p class="big">Aylık</p>
+                <p>Aynı özellikler, aylık ücretlendirme.</p>
+                <ul><li>Tam program: altı bloğun tamamı</li><li>Kişiselleştirilmiş günlük antrenmanlar</li><li>İlerleme takibi ve tüm geçmiş</li><li>Antrenman hatırlatıcıları ve özetler</li><li>Apple Watch uygulaması</li></ul>
               </div>
-            </article>
-
-            <article class="tile reveal" style="--d: 0.05s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" /></svg></span>
-              <h3>Demo videoları ve form ipuçları</h3>
-              <p>Her hareketin bir videosu ve bir koçluk ipucu var. Koç sekmesi, bulunduğun blokta açılır.</p>
-            </article>
-
-            <article class="tile reveal" style="--d: 0.1s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2 2" /><path d="M9 2h6" /></svg></span>
-              <h3>Dahili dinlenme sayacı</h3>
-              <p>Setler ve dinlenmeler kendiliğinden akar; sesli uyarılar sayesinde gözün ekranda olmak zorunda değil.</p>
-              <div class="ring" aria-hidden="true">
-                <svg viewBox="0 0 100 100"><circle class="track" cx="50" cy="50" r="46" fill="none" stroke-width="7" /><circle class="bar" cx="50" cy="50" r="46" fill="none" stroke-width="7" /></svg>
-                <b>90</b>
-              </div>
-            </article>
-
-            <article class="tile wide reveal" style="--d: 0.05s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" /></svg></span>
-              <h3>Paylaşmaya değer kilometre taşları</h3>
-              <p>2, 4, 8, 12, 24 ve 52 antrenman haftasında ödüller — önemli anlar için paylaşım kartıyla.</p>
-              <div class="milestones" aria-hidden="true">
-<span>2<small>HF</small></span><span>4<small>HF</small></span><span>8<small>HF</small></span><span>12<small>HF</small></span><span>24<small>HF</small></span><span>52<small>HF</small></span>
-              </div>
-            </article>
-
-            <article class="tile wide reveal" style="--d: 0.1s">
-              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 4 5 4 9a4 4 0 01-8 0c0-2 1-3 1-3s-3 1-3 5a6 6 0 0012 0c0-6-6-8-6-11z" /></svg></span>
-              <h3>Hayatın akışını affeden seriler</h3>
-              <p>Haftalık seriler ve hayatın araya girdiği hafta için seri dondurma — üstüne yeniden test ve seri koruma hatırlatıcıları, böylece hiç kopmazsın.</p>
-            </article>
+            </div>
+            <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Hemen indir:</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Şuradan indir:</small><strong>Google Play</strong></span></a></div>
+            <p class="fine">Fiyatlar App Store ve Google Play'de yerel para biriminde gösterilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça otomatik olarak yenilenir ve App Store veya Google Play hesap ayarlarından yönetilebilir.</p>
           </div>
         </div>
       </section>
 
-      <!-- APPLE WATCH -->
-      <section class="section watch-section" id="watch">
+      <section class="ask" id="faq">
         <div class="wrap">
-          <div class="section-head center">
-            <p class="eyebrow reveal">Apple Watch</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Telefon<br /><span class="accent">yerde kalsın.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">Bugünün tüm seansını bileğinden yönet: tekrarları Digital Crown ile gir, dokunsal halkayla dinlen, her hareketi puanla — hepsi Apple Sağlık'a kaydedilir.</p>
-          </div>
-
-          <div class="watch-row">
-            <div class="watch reveal" style="--d: 0.05s"><img src="/assets/img/watch-set.webp" width="422" height="514" loading="lazy" alt="Watch set ekranı: Digital Crown ile 5 tekrar gir ve seti tamamla." /></div>
-            <div class="watch reveal"><img src="/assets/img/watch-rest.webp" width="422" height="514" loading="lazy" alt="Bir sonraki sete 87 saniye geri sayan Watch dinlenme halkası." /></div>
-            <div class="watch reveal" style="--d: 0.1s"><img src="/assets/img/watch-feel.webp" width="422" height="514" loading="lazy" alt="Watch geri bildirim ekranı: hareketi Kolay, İdare eder, Zor veya Başarısız olarak puanla ve ağrıyı işaretle." /></div>
-            <div class="watch reveal" style="--d: 0.05s"><img src="/assets/img/watch-today.webp" width="422" height="514" loading="lazy" alt="Watch Today screen: Week 5 volume session with 5x5, EMOM and ladder sets." /></div>
-            <div class="watch reveal"><img src="/assets/img/watch-test.webp" width="422" height="514" loading="lazy" alt="Watch test day screen: max effort set with a Start test button." /></div>
-            <div class="watch reveal" style="--d: 0.1s"><img src="/assets/img/watch-live.webp" width="422" height="514" loading="lazy" alt="Watch live metrics: elapsed time, heart rate, active calories and reps so far." /></div>
-          </div>
-
-          <div class="watch-feats">
-            <div class="reveal"><h3>Digital Crown ile tekrar</h3><p>Setler arasında hiçbir şeyin kilidini açmadan tekrarlarını gir.</p></div>
-            <div class="reveal" style="--d: 0.05s"><h3>Dokunsal dinlenme</h3><p>10 saniyede bir dokunuş, başlama zamanı geldiğinde bir tane daha.</p></div>
-            <div class="reveal" style="--d: 0.1s"><h3>Apple Health</h3><p>Nabız ve aktif kalori, kuvvet antrenmanı olarak kaydedilir.</p></div>
-            <div class="reveal" style="--d: 0.15s"><h3>Tek başına çalışır</h3><p>Telefon uzakta mı? Yine de antrenman yap — geri döndüğünde senkronize olur.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- GALLERY -->
-      <section class="section" id="screens" style="padding-top: 0">
-        <div class="wrap gallery-head">
-          <div class="section-head" style="margin-bottom: 40px">
-            <p class="eyebrow reveal">Uygulamanın içi</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Sakin. Odaklı.<br />Sabah 6 için yapıldı.</h2>
-          </div>
-          <div class="gallery-nav reveal" style="margin-bottom: 48px">
-            <button type="button" data-gallery="-1" aria-label="Önceki ekranlar">←</button>
-            <button type="button" data-gallery="1" aria-label="Sonraki ekranlar">→</button>
-          </div>
-        </div>
-        <div class="gallery" data-gallery-track tabindex="0" aria-label="Uygulama ekran görüntüleri">
-          <figure class="reveal" style="--d: 0.00s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-plan-390.webp" width="390" height="847" loading="lazy" alt="Planın hazır: Temel blok, ilk barfiksine 7 hafta." /></div>
-            <figcaption><b>Haftalarla planın</b><span>İlk tekrarın için gerçek bir tarih.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.05s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-today-390.webp" width="390" height="847" loading="lazy" alt="Günün seansını gösteren Bugün ekranı." /></div>
-            <figcaption><b>Bugün</b><span>Uygulamayı aç, başlat'a bas.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.10s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-workout-390.webp" width="390" height="847" loading="lazy" alt="Hareket çizimi ve set sayacıyla dead hang antrenman ekranı." /></div>
-            <figcaption><b>Rehberli setler</b><span>Video, ipucu, sayaç, zamanlayıcı.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.15s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-session-390.webp" width="390" height="847" loading="lazy" alt="Beş Temel hareketi set ve tekrarlarıyla listeleyen seans planı." /></div>
-            <figcaption><b>Seans planı</b><span>Bara asılmadan önce sırada ne olduğunu bil.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.20s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-progress-390.webp" width="390" height="847" loading="lazy" alt="İstatistikler ve hedef ilerlemesini gösteren İlerleme ekranı." /></div>
-            <figcaption><b>İlerleme</b><span>Her tekrar sayılır, her eğilim görünür.</span></figcaption>
-          </figure>
-          <figure class="reveal" style="--d: 0.25s">
-            <div class="phone phone-sm"><img src="/assets/img/screen-coach-390.webp" width="390" height="847" loading="lazy" alt="Kısa teknik okumalarıyla Koç sekmesi." /></div>
-            <figcaption><b>Koç</b><span>Formunu düzelten kısa okumalar.</span></figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <!-- PRICING -->
-      <section class="section" id="pricing" style="padding-top: 0">
-        <div class="wrap">
-          <div class="section-head center">
-            <p class="eyebrow reveal">Fiyatlar</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">İki seans dene.<br /><span class="accent">Sonra karar ver.</span></h2>
-            <p class="lede reveal" style="--d: 0.1s">Herhangi bir şey kart sormadan önce planın kendini iki kez yeniden yazdığını izle.</p>
-          </div>
-
-          <div class="plans">
-            <article class="plan reveal">
-              <div class="name">Ücretsiz</div>
-              <div class="price">2 seans</div>
-              <p class="sub">Tam başlangıç testi, kişisel planın ve iki eksiksiz antrenman.</p>
-              <ul><li>Seviye tespiti + ilk tekrar tahmini</li><li>İki tam rehberli seans</li><li>Planın sana uyum sağladığını gör</li><li>Hesap gerekmez</li></ul>
-              <a class="btn btn-ghost" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Ücretsiz indir</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-
-            <article class="plan featured reveal" style="--d: 0.05s">
-              <div class="name">Pro · Yıllık</div>
-              <div class="price">En avantajlı</div>
-              <p class="sub">Yılda bir kez ücretlendirilir.</p>
-              <ul><li>Tam program — altı bloğun tamamı</li><li>Kişiselleştirilmiş günlük antrenmanlar</li><li>İlerleme takibi ve tüm geçmiş</li><li>Antrenman hatırlatıcıları ve özetler</li><li>Apple Watch uygulaması</li></ul>
-              <a class="btn btn-primary" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Yıllık başla</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-
-            <article class="plan reveal" style="--d: 0.1s">
-              <div class="name">Pro · Aylık</div>
-              <div class="price">Esnek</div>
-              <p class="sub">Aynı özellikler, aylık ücretlendirme.</p>
-              <ul><li>Tam program — altı bloğun tamamı</li><li>Kişiselleştirilmiş günlük antrenmanlar</li><li>İlerleme takibi ve tüm geçmiş</li><li>Antrenman hatırlatıcıları ve özetler</li><li>Apple Watch uygulaması</li></ul>
-              <a class="btn btn-ghost" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">Aylık başla</a>
-              <a class="btn btn-ghost play-alt" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">Google Play</a>
-            </article>
-          </div>
-
-          <p class="fine">Fiyatlar App Store ve Google Play'de yerel para biriminde gösterilir. Abonelikler, mevcut dönemin bitiminden en az 24 saat önce kapatılmadıkça otomatik olarak yenilenir ve App Store veya Google Play hesap ayarlarından yönetilebilir.</p>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="section" id="faq" style="padding-top: 0">
-        <div class="wrap faq-grid">
           <div>
-            <p class="eyebrow reveal">FAQ</p>
-            <h2 class="display h-lg reveal" style="--d: 0.05s">Asılmadan<br />önce.</h2>
-            <p class="lede reveal" style="--d: 0.1s">Başka bir sorun mu var? <a href="/support/" style="color: var(--flame)">Bize sor</a>.</p>
+            <h2 class="display fit"><span style="--chars: 9">Asılmadan <br />önce.</span></h2>
+            <p class="lede">Başka bir sorun mu var? <a href="/support/" style="color: var(--flame)">Bize sor</a>.</p>
           </div>
-          <div class="faq reveal">
+          <div class="faq">
             <details open>
               <summary>Tek bir barfiks bile çekemiyorsam başlayabilir miyim?</summary>
               <p>Evet — Temel blok tam olarak bunun için var. Dead hang, skapular çekiş, yavaş negatifler, Avustralya rowing ve bantlı barfiksle başlarsın; bunlar ilk barfiksin için gereken kuvveti doğrudan inşa eder.</p>
@@ -536,22 +373,15 @@
         </div>
       </section>
 
-      <!-- FINAL CTA -->
-      <section class="wrap">
-        <div class="final reveal">
-          <img class="mark" src="/assets/img/icon-180.png" width="84" height="84" alt="" loading="lazy" />
-          <h2 class="display h-lg">Sıfırdan başla.<br /><span class="accent">Barın üstünde bitir.</span></h2>
-          <p class="lede" style="margin-left: auto; margin-right: auto">Planın seni bekliyor. Hazırlanması yaklaşık bir dakika sürer.</p>
-          <div class="cta-row">
-              <a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg>
-                <span><small>Hemen indir:</small><strong>App Store</strong></span>
-              </a>
-              <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg>
-                <span><small>Şuradan indir:</small><strong>Google Play</strong></span>
-              </a>
-          </div>
+      <section class="over">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/assets/img/over-tall.webp" width="860" height="749" />
+          <img src="/assets/img/over-wide.webp" width="1920" height="1080" loading="lazy" alt="Aynı hareketin sonu: çene barın üstünde" />
+        </picture>
+        <div class="wrap">
+          <h2 class="display fit"><span style="--chars: 20">Sıfırdan başla. <br />Barın üstünde bitir.</span></h2>
+          <p class="lede">Planın seni bekliyor. Hazırlanması yaklaşık bir dakika sürer.</p>
+          <div class="stores"><a class="store-btn" href="https://apps.apple.com/app/id6799707900?pt=128310148&ct=web-site&mt=8" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.77-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.41-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.09 1.76-.96 2.79 1.02.08 2.05-.52 2.68-1.27z"/></svg><span><small>Hemen indir:</small><strong>App Store</strong></span></a><a class="store-btn" href="https://play.google.com/store/apps/details?id=com.pullup.master&referrer=utm_source%3Dweb%26utm_medium%3Dweb%26utm_campaign%3Dweb-site" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.6 2.3c-.3.3-.5.8-.5 1.4v16.6c0 .6.2 1.1.5 1.4l.1.1 9.3-9.3v-.2L3.7 2.2l-.1.1zm12.4 12.5-3.1-3.1v-.2L16 8.4l.1.1 3.7 2.1c1 .6 1 1.6 0 2.2l-3.7 2.1-.1-.1zm.1.1L12.9 11.7 3.6 21c.3.4.9.4 1.5.1l11-6.2zm0-6.2L5.1 2.5c-.6-.3-1.2-.3-1.5.1l9.3 9.2 3.2-3.2z"/></svg><span><small>Şuradan indir:</small><strong>Google Play</strong></span></a></div>
         </div>
       </section>
     </main>
@@ -603,5 +433,6 @@
     </footer>
 
     <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/home.js" defer></script>
   </body>
 </html>
