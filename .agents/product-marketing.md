@@ -10,7 +10,7 @@
 **What it does:** PullUp Master builds an adaptive pull-up plan from zero (dead hangs, negatives, band-assisted reps) and rewrites it after every session based on a one-tap "how did it feel?" rating, until the user reaches 1, 10, then 20+ pull-ups.
 **Product category:** Fitness / strength-training coaching app, single-movement focus (pull-up to muscle-up).
 **Product type:** Mobile app. iPhone + Apple Watch (App Store id6799707900) and Android (Google Play `com.pullup.master`).
-**Business model:** Freemium subscription. Free: onboarding + 2 full sessions, no account needed. Pro: Annual (3-day free trial) or Monthly. Prices shown in local store currency; not stated on the site. `[NEED: actual price points per store/region if copy should mention them]`
+**Business model:** Freemium subscription. Free: onboarding + 2 full sessions, no account needed. Pro: Annual or Monthly, no free trial (owner decision 2026-12-19). Prices shown in local store currency; not stated on the site. `[NEED: actual price points per store/region if copy should mention them]`
 
 ## Target Audience
 **Target users:** Adults who cannot yet do a pull-up, or can do only a few, and want a structured path with a bar at home, a park or a gym.
@@ -115,7 +115,7 @@
 | Adaptive plan | Rating logic described on site: two easy sessions add volume, two hard ones remove it, two misses trigger a deload |
 | Zero-to-one path | Foundation block exercise list (dead hang, scapular pull, negative, Australian row, band-assisted) |
 | Apple Watch | Digital Crown reps, haptic rest, Apple Health strength workout, offline sync |
-| Risk-free start | 2 free sessions, no account, 3-day Pro trial |
+| Risk-free start | 2 free sessions, no account |
 
 ## Goals
 **Business goal:** Drive App Store and Google Play installs that convert to Pro subscriptions.

@@ -1,0 +1,33 @@
+# PullUp Master
+
+> PullUp Master is a pull-up training app for iPhone, Apple Watch and Android. It builds an adaptive plan from zero pull-ups (dead hangs, negatives, band-assisted reps) and rewrites it after every session.
+
+- For: people who cannot do a pull-up yet, and people who want more reps, weighted pull-ups or a muscle-up
+- Needs: a bar to hang from. A resistance band helps; exercises have alternatives without one
+- Blocks: Foundation, First reps, Volume, Advanced, Weighted, Muscle-up path
+- No account needed; data stays on the device unless you create an account to back it up
+- Free: onboarding, personal plan and two full sessions. Pro: annual or monthly. No free trial
+- App languages: more than 30
+- A training tool, not medical advice
+
+## Get the app
+
+- [App Store](https://apps.apple.com/app/id6799707900)
+- [Google Play](https://play.google.com/store/apps/details?id=com.pullup.master)
+
+## Guides
+
+- [How to get your first pull-up](https://getpullupmaster.app/first-pull-up/)
+- [How long until the first pull-up](https://getpullupmaster.app/how-long-to-first-pull-up/)
+- [Pull-up workout plan](https://getpullupmaster.app/pull-up-workout-plan/)
+- [Negative pull-ups](https://getpullupmaster.app/negative-pull-ups/)
+- [Band-assisted pull-ups](https://getpullupmaster.app/band-assisted-pull-ups/)
+- [How many pull-ups is good](https://getpullupmaster.app/how-many-pull-ups-is-good/)
+- [Pull-up plateau](https://getpullupmaster.app/pull-up-plateau/)
+- [Muscle-up progression](https://getpullupmaster.app/muscle-up-progression/)
+
+## About
+
+- [Support](https://getpullupmaster.app/support/)
+- [Privacy](https://getpullupmaster.app/privacy/)
+- [Terms](https://getpullupmaster.app/terms/)
