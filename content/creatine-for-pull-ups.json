@@ -1,0 +1,387 @@
+{
+  "slugs": {
+    "en": "creatine-for-pull-ups",
+    "de": "kreatin-klimmzuege",
+    "tr": "barfiks-icin-kreatin",
+    "es": "creatina-para-dominadas",
+    "fr": "creatine-pour-tractions"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "Creatine for Pull-Ups: Does It Help You Do More Reps?",
+      "description": "Does creatine help with pull-ups? What meta-analyses show for upper-body strength, how much to take, the body-weight trade-off and safety notes.",
+      "headline": "Does creatine help with pull-ups?",
+      "subtitle": "What the research supports, what nobody has tested and how to take it",
+      "read_time": "6 min read",
+      "lede": "Probably a little, but nobody has shown it for pull-ups directly in the research we found. Creatine improves short, hard upper-body efforts in trials, and it can also raise body weight, which you have to lift on every rep.",
+      "body_html": "<h2>What does creatine do?</h2>\n<p>Creatine supplementation raises the creatine stored in your muscles, which helps with repeated high-intensity exercise and can let you do a bit more quality work in training.<sup>[1]</sup> It is one of the most studied sports supplements.</p>\n\n<h2>Does creatine improve upper-body strength?</h2>\n<p>A meta-analysis of 53 randomized, placebo-controlled studies looked at upper-limb strength in efforts shorter than three minutes. Creatine had a significant but small effect (pooled effect size 0.32).<sup>[2]</sup> The clearest data come from bench and chest presses, which are pushing exercises.</p>\n<p>A 2025 meta-analysis of 69 studies found that creatine with resistance training added on average about 1.4 kg to bench or chest press strength compared with placebo. It found no clear effect on handgrip strength, and gains were more consistent in younger adults and men.<sup>[3]</sup></p>\n\n<h2>Will it add pull-up reps?</h2>\n<p>This is the gap. The reviews above did not test pull-ups, so any rep number you see promised online is a guess. A pull-up set is a short, hard effort, which is the kind of work creatine is studied for, so a small benefit over weeks of training is plausible. It will not replace the training itself.</p>\n\n<h2>The body-weight trade-off</h2>\n<p>The most consistently reported side effect of creatine is weight gain.<sup>[1]</sup> Early on, part of it is water; loading studies reported roughly 0.5 to 1 litre of short-term fluid retention.<sup>[1]</sup> On a pull-up, every extra kilogram is load.</p>\n<p>That does not mean creatine hurts your reps, and we found no pull-up trial either way. It does mean you should judge it by your own log, not by the scale or the label. Read more in <a href=\"/body-weight-and-pull-ups/\">body weight and pull-ups</a>.</p>\n\n<h2>How much creatine should you take?</h2>\n<p>Two approaches are described in the sports nutrition position stand:<sup>[1]</sup></p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Approach</th><th>Amount</th><th>Note</th></tr></thead>\n<tbody>\n<tr><td>Loading, then maintenance</td><td>About 0.3 g/kg a day, split in four doses, for 5 to 7 days, then 3 to 5 g a day</td><td>Fills muscle stores fastest</td></tr>\n<tr><td>Steady dose</td><td>3 to 5 g a day from the start</td><td>Simpler, takes longer to fill stores</td></tr>\n</tbody></table></div>\n<p>A later expert review also describes 3 to 5 g a day, or 0.1 g per kg of body mass, as well tolerated, and says loading is not required.<sup>[4]</sup> Most research uses creatine monohydrate.</p>\n\n<h2>Is creatine safe?</h2>\n<p>The position stand concludes that short and long-term use is safe and well tolerated in healthy people.<sup>[1]</sup> Many of its authors, and of the later review, report ties to supplement companies, so weigh that when you read them.<sup>[4]</sup></p>\n<p>If you have kidney disease, take medication, are pregnant or breastfeeding, or are under 18, ask a doctor first.</p>\n<p>About hair loss: a 12-week randomized trial in 45 resistance-trained men taking 5 g a day found no difference from placebo in DHT or in hair measurements.<sup>[5]</sup> It was one short study in young men.</p>\n\n<h2>Who is likely to get the most from it?</h2>\n<p>Think about what is limiting you. If you cannot yet do a single pull-up, your main problem is strength relative to body weight and practice of the movement, and a structured plan will do far more than a supplement. If you already do several reps and train hard two or three times a week, a small extra amount of training quality is more likely to be useful.</p>\n<p>Diet may matter too. Creatine comes mainly from meat and fish, so people who eat little of either tend to start with lower muscle stores. That does not guarantee a bigger pull-up gain, which again has not been tested.</p>\n<p>If you compete in a sport where body weight is counted, or you are cutting weight to make pull-ups easier, the early water gain can work against your timing.</p>\n\n<h2>How to test it on your own pull-ups</h2>\n<ul>\n<li>Record a clean <a href=\"/max-pull-up-test/\">max pull-up test</a> and your body weight before you start.</li>\n<li>Keep your plan, sleep and food as steady as you can.</li>\n<li>Test again after 8 weeks under the same conditions.</li>\n<li>Remember that you would probably have improved without creatine too, so one test cannot prove cause.</li>\n</ul>\n\n<h2>What matters more than creatine?</h2>\n<p>Regular training with progression, enough <a href=\"/protein-for-pull-ups/\">protein</a> and enough <a href=\"/sleep-and-pull-ups/\">sleep</a>. If those are missing, start there.</p>",
+      "faq": [
+        {
+          "q": "How much creatine should I take for pull-ups?",
+          "a": "Research commonly uses 3 to 5 g of creatine monohydrate a day. Loading for 5 to 7 days is optional. Ask a doctor first if you have a health condition."
+        },
+        {
+          "q": "Will creatine make me heavier?",
+          "a": "It can. Weight gain is the most consistently reported side effect, partly from water early on."
+        },
+        {
+          "q": "Should I take creatine before or after training?",
+          "a": "Daily intake is what keeps muscle stores full. We did not find good enough evidence that timing matters for pull-ups."
+        },
+        {
+          "q": "Can beginners take creatine?",
+          "a": "Healthy adults can, but a beginner gains a lot from training alone. It is optional."
+        },
+        {
+          "q": "Does creatine cause hair loss?",
+          "a": "A 12-week trial in young trained men found no effect on DHT or hair measurements. It does not cover every person or longer use."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+        },
+        {
+          "label": "Lanhers C, et al. Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis. Sports Med, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/"
+        },
+        {
+          "label": "Kazeminasab F, et al. The Effects of Creatine Supplementation on Upper- and Lower-Body Strength and Power. Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40944139/"
+        },
+        {
+          "label": "Antonio J, et al. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+        },
+        {
+          "label": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/protein-for-pull-ups/",
+          "title": "Protein for pull-ups: how much do you need to get stronger?"
+        },
+        {
+          "href": "/body-weight-and-pull-ups/",
+          "title": "Body weight and pull-ups: why relative strength decides your reps"
+        },
+        {
+          "href": "/max-pull-up-test/",
+          "title": "Max pull-up test: how to test your reps reliably"
+        },
+        {
+          "href": "/pull-ups-muscle-growth/",
+          "title": "Can pull-ups build muscle? What grows your back and arms, and how to keep it growing"
+        },
+        {
+          "href": "/best-time-to-do-pull-ups/",
+          "title": "What is the best time to do pull-ups?"
+        }
+      ]
+    },
+    "de": {
+      "title": "Kreatin für Klimmzüge: Mehr Wiederholungen?",
+      "description": "Bringt Kreatin für Klimmzüge etwas? Was Meta-Analysen zur Oberkörperkraft zeigen, wie viel du nehmen kannst, plus Körpergewicht und Sicherheitshinweise.",
+      "headline": "Hilft Kreatin bei Klimmzügen?",
+      "subtitle": "Was die Forschung stützt, was niemand getestet hat und wie du es einnimmst",
+      "read_time": "6 Min. Lesezeit",
+      "lede": "Wahrscheinlich ein bisschen, aber in der Forschung, die wir gefunden haben, hat das niemand direkt für Klimmzüge gezeigt. Kreatin verbessert in Studien kurze, harte Belastungen des Oberkörpers. Es kann aber auch dein Körpergewicht erhöhen, und das musst du bei jeder Wiederholung hochziehen.",
+      "body_html": "<h2>Was macht Kreatin?</h2>\n<p>Eine Kreatin-Supplementierung erhöht den Kreatinspeicher in deinen Muskeln. Das hilft bei wiederholten hochintensiven Belastungen und kann dir im Training etwas mehr hochwertige Arbeit ermöglichen.<sup>[1]</sup> Es ist eines der am besten untersuchten Sportsupplements.</p>\n\n<h2>Verbessert Kreatin die Kraft im Oberkörper?</h2>\n<p>Eine Meta-Analyse von 53 randomisierten, placebokontrollierten Studien untersuchte die Kraft der oberen Extremitäten bei Belastungen unter drei Minuten. Kreatin hatte einen signifikanten, aber kleinen Effekt (gepoolte Effektstärke 0,32).<sup>[2]</sup> Die klarsten Daten stammen vom Bankdrücken und von der Brustpresse, also von Druckübungen.</p>\n<p>Eine Meta-Analyse aus dem Jahr 2025 mit 69 Studien ergab, dass Kreatin plus Krafttraining die Kraft beim Bankdrücken oder an der Brustpresse im Schnitt um etwa 1,4 kg stärker steigerte als Placebo. Bei der Griffkraft fand sich kein klarer Effekt, und die Zuwächse waren bei jüngeren Erwachsenen und Männern konsistenter.<sup>[3]</sup></p>\n\n<h2>Bringt es mehr Klimmzüge?</h2>\n<p>Hier ist die Lücke. Die genannten Arbeiten haben keine Klimmzüge getestet, jede im Netz versprochene Zahl an Wiederholungen ist also geraten. Ein Klimmzugsatz ist eine kurze, harte Belastung, und genau dafür wird Kreatin untersucht. Ein kleiner Nutzen über Wochen des Trainings ist daher plausibel. Das Training selbst ersetzt es nicht.</p>\n\n<h2>Der Haken mit dem Körpergewicht</h2>\n<p>Die am einheitlichsten berichtete Nebenwirkung von Kreatin ist eine Gewichtszunahme.<sup>[1]</sup> Am Anfang ist ein Teil davon Wasser. Studien mit Ladephase berichteten kurzfristig von etwa 0,5 bis 1 Liter eingelagerter Flüssigkeit.<sup>[1]</sup> Beim Klimmzug ist jedes zusätzliche Kilo Last.</p>\n<p>Das heißt nicht, dass Kreatin deinen Wiederholungen schadet, und wir haben weder in die eine noch in die andere Richtung eine Klimmzugstudie gefunden. Es heißt aber, dass du es nach deinem eigenen Trainingstagebuch beurteilen solltest, nicht nach Waage oder Etikett. Mehr dazu unter <a href=\"/de/klimmzug-koerpergewicht/\">Körpergewicht und Klimmzüge</a>.</p>\n\n<h2>Wie viel Kreatin solltest du nehmen?</h2>\n<p>Das Positionspapier zur Sporternährung beschreibt zwei Vorgehensweisen:<sup>[1]</sup></p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Methode</th><th>Menge</th><th>Hinweis</th></tr></thead>\n<tbody>\n<tr><td>Ladephase, dann Erhaltung</td><td>Etwa 0,3 g/kg pro Tag, auf vier Portionen verteilt, 5 bis 7 Tage lang, danach 3 bis 5 g pro Tag</td><td>Füllt die Muskelspeicher am schnellsten</td></tr>\n<tr><td>Gleichbleibende Dosis</td><td>Von Anfang an 3 bis 5 g pro Tag</td><td>Einfacher, die Speicher füllen sich langsamer</td></tr>\n</tbody></table></div>\n<p>Ein späterer Expertenüberblick beschreibt 3 bis 5 g pro Tag oder 0,1 g pro kg Körpermasse ebenfalls als gut verträglich und hält eine Ladephase nicht für nötig.<sup>[4]</sup> Die meiste Forschung verwendet Kreatinmonohydrat.</p>\n\n<h2>Ist Kreatin sicher?</h2>\n<p>Das Positionspapier kommt zu dem Schluss, dass die kurz- und langfristige Einnahme bei gesunden Menschen sicher und gut verträglich ist.<sup>[1]</sup> Viele seiner Autoren und auch die des späteren Überblicks geben Verbindungen zu Supplementherstellern an. Berücksichtige das beim Lesen.<sup>[4]</sup></p>\n<p>Wenn du eine Nierenerkrankung hast, Medikamente nimmst, schwanger bist, stillst oder unter 18 bist, frag zuerst ärztlich nach.</p>\n<p>Zum Haarausfall: Eine 12-wöchige randomisierte Studie mit 45 krafttrainierten Männern, die 5 g pro Tag nahmen, fand bei DHT und bei den Haarmessungen keinen Unterschied zu Placebo.<sup>[5]</sup> Es war eine einzige kurze Studie mit jungen Männern.</p>\n\n<h2>Wer profitiert wahrscheinlich am meisten?</h2>\n<p>Überleg dir, was dich gerade bremst. Wenn du noch keinen einzigen Klimmzug schaffst, liegt es vor allem an der Kraft im Verhältnis zum Körpergewicht und an der Übung der Bewegung. Ein strukturierter Plan bringt dann weit mehr als ein Supplement. Wenn du schon mehrere Wiederholungen schaffst und zwei- bis dreimal pro Woche hart trainierst, ist ein kleines Plus an Trainingsqualität eher nützlich.</p>\n<p>Auch die Ernährung kann eine Rolle spielen. Kreatin steckt vor allem in Fleisch und Fisch, deshalb starten Menschen, die wenig davon essen, tendenziell mit niedrigeren Muskelspeichern. Das garantiert keinen größeren Klimmzug-Zuwachs, was wiederum nicht getestet wurde.</p>\n<p>Wenn du in einer Sportart antrittst, in der das Körpergewicht zählt, oder gerade abnimmst, um dir Klimmzüge leichter zu machen, kann die anfängliche Wassereinlagerung deinem Zeitplan in die Quere kommen.</p>\n\n<h2>So testest du es an deinen eigenen Klimmzügen</h2>\n<ul>\n<li>Halte vor dem Start einen sauberen <a href=\"/de/klimmzug-maximaltest/\">Klimmzug-Maximaltest</a> und dein Körpergewicht fest.</li>\n<li>Halte Plan, Schlaf und Essen so konstant wie möglich.</li>\n<li>Teste nach 8 Wochen unter denselben Bedingungen erneut.</li>\n<li>Denk daran, dass du dich wahrscheinlich auch ohne Kreatin verbessert hättest. Ein einzelner Test kann die Ursache also nicht beweisen.</li>\n</ul>\n\n<h2>Was ist wichtiger als Kreatin?</h2>\n<p>Regelmäßiges Training mit Steigerung, genug <a href=\"/de/protein-klimmzuege/\">Protein</a> und genug <a href=\"/de/schlaf-klimmzug-kraft/\">Schlaf</a>. Wenn das fehlt, fang dort an.</p>",
+      "faq": [
+        {
+          "q": "Wie viel Kreatin sollte ich für Klimmzüge nehmen?",
+          "a": "In der Forschung sind 3 bis 5 g Kreatinmonohydrat pro Tag üblich. Eine Ladephase von 5 bis 7 Tagen ist optional. Wenn du eine Erkrankung hast, frag vorher ärztlich nach."
+        },
+        {
+          "q": "Macht Kreatin mich schwerer?",
+          "a": "Das kann sein. Gewichtszunahme ist die am einheitlichsten berichtete Nebenwirkung, anfangs teilweise durch Wasser."
+        },
+        {
+          "q": "Sollte ich Kreatin vor oder nach dem Training nehmen?",
+          "a": "Die tägliche Einnahme hält die Muskelspeicher gefüllt. Wir haben keine ausreichend guten Belege gefunden, dass der Zeitpunkt für Klimmzüge eine Rolle spielt."
+        },
+        {
+          "q": "Können Anfänger Kreatin nehmen?",
+          "a": "Gesunde Erwachsene können das, aber als Anfänger machst du schon durch das Training allein große Fortschritte. Es ist optional."
+        },
+        {
+          "q": "Verursacht Kreatin Haarausfall?",
+          "a": "Eine 12-wöchige Studie mit jungen trainierten Männern fand keinen Effekt auf DHT oder Haarmessungen. Sie deckt nicht jede Person und keine längere Einnahme ab."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/protein-klimmzuege/",
+          "title": "Protein für Klimmzüge: Wie viel brauchst du für mehr Kraft?"
+        },
+        {
+          "href": "/de/klimmzug-koerpergewicht/",
+          "title": "Klimmzug und Körpergewicht: Warum relative Kraft über deine Wiederholungen entscheidet"
+        },
+        {
+          "href": "/de/klimmzug-maximaltest/",
+          "title": "Klimmzug-Maximaltest: So testest du deine Wiederholungen zuverlässig"
+        },
+        {
+          "href": "/de/klimmzuege-muskelaufbau/",
+          "title": "Klimmzüge und Muskelaufbau: Was Rücken und Arme wachsen lässt und wie es weitergeht"
+        },
+        {
+          "href": "/de/klimmzuege-morgens-oder-abends/",
+          "title": "Klimmzüge morgens oder abends?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+        },
+        {
+          "label": "Lanhers C, et al. Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis. Sports Med, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/"
+        },
+        {
+          "label": "Kazeminasab F, et al. The Effects of Creatine Supplementation on Upper- and Lower-Body Strength and Power. Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40944139/"
+        },
+        {
+          "label": "Antonio J, et al. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+        },
+        {
+          "label": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+        }
+      ]
+    },
+    "tr": {
+      "title": "Barfiks İçin Kreatin: Tekrar Sayını Artırır mı?",
+      "description": "Barfiks için kreatin işe yarar mı? Üst vücut kuvvetine dair meta-analizler, ne kadar kullanılacağı, vücut ağırlığı ikilemi ve güvenlik notları.",
+      "headline": "Barfiks için kreatin işe yarar mı?",
+      "subtitle": "Araştırmalar neyi destekliyor, neyi kimse test etmedi ve nasıl kullanılır",
+      "read_time": "6 dk okuma",
+      "lede": "Muhtemelen biraz; ama bulduğumuz araştırmalarda bunu doğrudan barfiks için gösteren olmamış. Kreatin, deneylerde kısa ve zorlu üst vücut eforlarını iyileştiriyor; öte yandan vücut ağırlığını da artırabiliyor ve o ağırlığı her tekrarda sen kaldırıyorsun.",
+      "body_html": "<h2>Kreatin ne işe yarar?</h2>\n<p>Kreatin takviyesi kaslarında depolanan kreatini artırır. Bu, tekrarlanan yüksek yoğunluklu egzersizde yardımcı olur ve antrenmanda biraz daha fazla kaliteli iş çıkarmanı sağlayabilir.<sup>[1]</sup> En çok araştırılan spor takviyelerinden biridir.</p>\n\n<h2>Kreatin üst vücut kuvvetini artırır mı?</h2>\n<p>53 randomize, plasebo kontrollü çalışmayı kapsayan bir meta-analiz, üç dakikadan kısa eforlarda üst ekstremite kuvvetine baktı. Kreatinin anlamlı ama küçük bir etkisi vardı (birleştirilmiş etki büyüklüğü 0,32).<sup>[2]</sup> En net veriler, itiş hareketleri olan bench press ve göğüs presinden geliyor.</p>\n<p>2025 tarihli, 69 çalışmalık bir meta-analiz, direnç antrenmanıyla birlikte kreatinin bench veya göğüs presi kuvvetine plaseboya kıyasla ortalama yaklaşık 1,4 kg eklediğini buldu. El kavrama kuvvetinde net bir etki görülmedi; kazanımlar genç yetişkinlerde ve erkeklerde daha tutarlıydı.<sup>[3]</sup></p>\n\n<h2>Barfiks tekrarını artırır mı?</h2>\n<p>Boşluk tam burada. Yukarıdaki derlemeler barfiksi test etmedi; yani internette vaat edilen her tekrar sayısı bir tahmin. Barfiks seti kısa ve zorlu bir efordur, kreatin de tam bu tür işler için araştırılıyor; dolayısıyla haftalar süren antrenmanda küçük bir fayda akla yatkın. Antrenmanın yerini ise tutmaz.</p>\n\n<h2>Vücut ağırlığı ikilemi</h2>\n<p>Kreatinin en tutarlı şekilde bildirilen yan etkisi kilo artışıdır.<sup>[1]</sup> Başlarda bunun bir kısmı sudur; yükleme çalışmaları kısa vadede kabaca 0,5 ila 1 litre sıvı tutulumu bildirdi.<sup>[1]</sup> Barfikste her fazladan kilo yüktür.</p>\n<p>Bu, kreatinin tekrarlarına zarar verdiği anlamına gelmez; iki yönde de bir barfiks deneyi bulamadık. Ama etkisini tartıya veya etikete göre değil, kendi antrenman kaydına göre değerlendirmen gerektiği anlamına gelir. Devamı için <a href=\"/tr/barfiks-vucut-agirligi/\">vücut ağırlığı ve barfiks</a> yazısına bak.</p>\n\n<h2>Ne kadar kreatin kullanmalısın?</h2>\n<p>Sporcu beslenmesi görüş bildirisinde iki yaklaşım anlatılıyor:<sup>[1]</sup></p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Yaklaşım</th><th>Miktar</th><th>Not</th></tr></thead>\n<tbody>\n<tr><td>Yükleme, sonra idame</td><td>5 ila 7 gün boyunca günde yaklaşık 0,3 g/kg, dört doza bölünmüş; sonra günde 3 ila 5 g</td><td>Kas depolarını en hızlı doldurur</td></tr>\n<tr><td>Sabit doz</td><td>En baştan günde 3 ila 5 g</td><td>Daha basit, depoların dolması daha uzun sürer</td></tr>\n</tbody></table></div>\n<p>Daha sonraki bir uzman derlemesi de günde 3 ila 5 g'ı veya vücut ağırlığının kilosu başına 0,1 g'ı iyi tolere edilen dozlar olarak tanımlıyor ve yüklemenin şart olmadığını söylüyor.<sup>[4]</sup> Araştırmaların çoğunda kreatin monohidrat kullanılıyor.</p>\n\n<h2>Kreatin güvenli mi?</h2>\n<p>Görüş bildirisi, sağlıklı kişilerde kısa ve uzun süreli kullanımın güvenli ve iyi tolere edildiği sonucuna varıyor.<sup>[1]</sup> Bildirinin ve sonraki derlemenin yazarlarının birçoğu takviye şirketleriyle bağlarını beyan ediyor; okurken bunu hesaba kat.<sup>[4]</sup></p>\n<p>Böbrek hastalığın varsa, ilaç kullanıyorsan, hamileysen, emziriyorsan veya 18 yaşından küçüksen önce doktora danış.</p>\n<p>Saç dökülmesine gelince: direnç antrenmanı yapan 45 erkekle yürütülen 12 haftalık randomize bir deneyde, günde 5 g kullananlarda DHT veya saç ölçümlerinde plaseboya göre fark bulunmadı.<sup>[5]</sup> Bu, genç erkeklerle yapılmış tek ve kısa bir çalışmaydı.</p>\n\n<h2>En çok kim fayda görür?</h2>\n<p>Seni neyin sınırladığını düşün. Henüz tek bir barfiks bile çekemiyorsan asıl sorun vücut ağırlığına göre kuvvetin ve hareketin pratiğidir; yapılandırılmış bir plan takviyeden çok daha fazlasını yapar. Zaten birkaç tekrar çekiyor ve haftada iki üç kez sıkı antrenman yapıyorsan, antrenman kalitesindeki küçük bir artışın işe yarama olasılığı daha yüksek.</p>\n<p>Beslenme de önemli olabilir. Kreatin esas olarak et ve balıktan gelir; bu yüzden ikisini de az tüketenlerin kas depoları genellikle daha düşük başlar. Bu, barfikste daha büyük bir kazanımı garanti etmez; o da test edilmiş değil.</p>\n<p>Kilonun sayıldığı bir branşta yarışıyorsan veya barfiksi kolaylaştırmak için kilo veriyorsan, baştaki su artışı zamanlamanı bozabilir.</p>\n\n<h2>Kendi barfiksinde nasıl test edersin?</h2>\n<ul>\n<li>Başlamadan önce temiz bir <a href=\"/tr/maksimum-barfiks-testi/\">maksimum barfiks testi</a> yap, vücut ağırlığınla birlikte kaydet.</li>\n<li>Planını, uykunu ve beslenmeni olabildiğince sabit tut.</li>\n<li>8 hafta sonra aynı koşullarda tekrar test et.</li>\n<li>Kreatin olmadan da muhtemelen gelişeceğini unutma; tek bir test neden-sonuç kanıtlayamaz.</li>\n</ul>\n\n<h2>Kreatinden daha önemli olan ne?</h2>\n<p>İlerlemeli ve düzenli antrenman, yeterli <a href=\"/tr/barfiks-icin-protein/\">protein</a> ve yeterli <a href=\"/tr/uyku-barfiks-gucu/\">uyku</a>. Bunlar eksikse oradan başla.</p>",
+      "faq": [
+        {
+          "q": "Barfiks için ne kadar kreatin kullanmalıyım?",
+          "a": "Araştırmalarda yaygın olarak günde 3 ila 5 g kreatin monohidrat kullanılıyor. 5 ila 7 günlük yükleme isteğe bağlı. Bir sağlık sorunun varsa önce doktora danış."
+        },
+        {
+          "q": "Kreatin kilo aldırır mı?",
+          "a": "Aldırabilir. Kilo artışı en tutarlı bildirilen yan etki; başlarda kısmen sudan kaynaklanıyor."
+        },
+        {
+          "q": "Kreatini antrenmandan önce mi sonra mı almalıyım?",
+          "a": "Kas depolarını dolu tutan şey günlük alımdır. Zamanlamanın barfiks için fark yarattığına dair yeterince iyi bir kanıt bulamadık."
+        },
+        {
+          "q": "Yeni başlayanlar kreatin kullanabilir mi?",
+          "a": "Sağlıklı yetişkinler kullanabilir, ama yeni başlayan biri yalnızca antrenmandan çok şey kazanır. İsteğe bağlıdır."
+        },
+        {
+          "q": "Kreatin saç döker mi?",
+          "a": "Antrenmanlı genç erkeklerle yapılan 12 haftalık bir deney DHT veya saç ölçümlerinde etki bulmadı. Bu, herkesi veya daha uzun kullanımı kapsamıyor."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/barfiks-icin-protein/",
+          "title": "Barfiks için protein: Güçlenmek için ne kadar gerekir?"
+        },
+        {
+          "href": "/tr/barfiks-vucut-agirligi/",
+          "title": "Barfiks ve vücut ağırlığı: Tekrarlarını göreceli kuvvet belirler"
+        },
+        {
+          "href": "/tr/maksimum-barfiks-testi/",
+          "title": "Maksimum barfiks testi: Tekrarlarını güvenilir ölç"
+        },
+        {
+          "href": "/tr/barfiks-kas-gelisimi/",
+          "title": "Barfiks kas yapar mı? Sırt ve kolları büyüten ne, büyümeyi nasıl sürdürürsün"
+        },
+        {
+          "href": "/tr/barfiks-ne-zaman-cekilmeli/",
+          "title": "Barfiks ne zaman çekilmeli?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+        },
+        {
+          "label": "Lanhers C, et al. Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis. Sports Med, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/"
+        },
+        {
+          "label": "Kazeminasab F, et al. The Effects of Creatine Supplementation on Upper- and Lower-Body Strength and Power. Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40944139/"
+        },
+        {
+          "label": "Antonio J, et al. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+        },
+        {
+          "label": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+        }
+      ]
+    },
+    "es": {
+      "title": "Creatina para dominadas: ¿te ayuda a hacer más?",
+      "description": "¿Sirve la creatina para dominadas? Qué muestran los metaanálisis sobre la fuerza del tren superior, cuánto tomar, el efecto en el peso y la seguridad.",
+      "headline": "Creatina para dominadas: ¿funciona?",
+      "subtitle": "Qué respalda la investigación, qué no se ha probado y cómo tomarla",
+      "read_time": "6 min de lectura",
+      "lede": "Probablemente un poco, pero en la investigación que encontramos nadie lo ha demostrado directamente con dominadas. La creatina mejora en los ensayos los esfuerzos cortos e intensos del tren superior, y también puede aumentar el peso corporal, que tienes que levantar en cada repetición.",
+      "body_html": "<h2>¿Qué hace la creatina?</h2>\n<p>La suplementación con creatina aumenta la creatina almacenada en los músculos, lo que ayuda en el ejercicio intenso y repetido y puede permitirte hacer un poco más de trabajo de calidad en el entrenamiento.<sup>[1]</sup> Es uno de los suplementos deportivos más estudiados.</p>\n\n<h2>¿La creatina mejora la fuerza del tren superior?</h2>\n<p>Un metaanálisis de 53 estudios aleatorizados y controlados con placebo analizó la fuerza de las extremidades superiores en esfuerzos de menos de tres minutos. La creatina tuvo un efecto significativo pero pequeño (tamaño del efecto combinado de 0,32).<sup>[2]</sup> Los datos más claros proceden del press de banca y del press de pecho, que son ejercicios de empuje.</p>\n<p>Un metaanálisis de 2025 con 69 estudios halló que la creatina junto con el entrenamiento de fuerza añadió de media cerca de 1,4 kg a la fuerza en press de banca o de pecho en comparación con el placebo. No encontró un efecto claro en la fuerza de prensión de la mano, y las ganancias fueron más consistentes en adultos jóvenes y en hombres.<sup>[3]</sup></p>\n\n<h2>¿Te dará más repeticiones en dominadas?</h2>\n<p>Aquí está el vacío. Las revisiones anteriores no evaluaron las dominadas, así que cualquier cifra de repeticiones que veas prometida en internet es una suposición. Una serie de dominadas es un esfuerzo corto e intenso, el tipo de trabajo para el que se estudia la creatina, así que es plausible un pequeño beneficio tras semanas de entrenamiento. No sustituye al entrenamiento en sí.</p>\n\n<h2>El precio en peso corporal</h2>\n<p>El efecto secundario de la creatina que se describe de forma más constante es el aumento de peso.<sup>[1]</sup> Al principio, parte de él es agua; los estudios con fase de carga informaron de una retención de líquidos a corto plazo de entre 0,5 y 1 litro aproximadamente.<sup>[1]</sup> En una dominada, cada kilo de más es carga.</p>\n<p>Eso no significa que la creatina empeore tus repeticiones, y no encontramos ningún ensayo con dominadas en un sentido ni en otro. Sí significa que debes juzgarla por tu propio registro, no por la báscula ni por la etiqueta. Lee más en <a href=\"/es/dominadas-peso-corporal/\">peso corporal y dominadas</a>.</p>\n\n<h2>¿Cuánta creatina deberías tomar?</h2>\n<p>La declaración de posición sobre nutrición deportiva describe dos estrategias:<sup>[1]</sup></p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Estrategia</th><th>Cantidad</th><th>Nota</th></tr></thead>\n<tbody>\n<tr><td>Carga y luego mantenimiento</td><td>Cerca de 0,3 g/kg al día, repartidos en cuatro tomas, durante 5 a 7 días, y después de 3 a 5 g al día</td><td>Llena las reservas musculares más rápido</td></tr>\n<tr><td>Dosis constante</td><td>De 3 a 5 g al día desde el principio</td><td>Más sencilla, tarda más en llenar las reservas</td></tr>\n</tbody></table></div>\n<p>Una revisión de expertos posterior también describe de 3 a 5 g al día, o 0,1 g por kg de peso corporal, como bien tolerados, y señala que la fase de carga no es necesaria.<sup>[4]</sup> La mayoría de las investigaciones utiliza monohidrato de creatina.</p>\n\n<h2>¿Es segura la creatina?</h2>\n<p>La declaración de posición concluye que el uso a corto y largo plazo es seguro y se tolera bien en personas sanas.<sup>[1]</sup> Muchos de sus autores, y de los de la revisión posterior, declaran vínculos con empresas de suplementos, así que tenlo en cuenta al leerlas.<sup>[4]</sup></p>\n<p>Si tienes una enfermedad renal, tomas medicación, estás embarazada o en periodo de lactancia, o tienes menos de 18 años, consulta antes con un médico.</p>\n<p>Sobre la caída del cabello: un ensayo aleatorizado de 12 semanas con 45 hombres entrenados en fuerza que tomaron 5 g al día no encontró diferencias frente al placebo en la DHT ni en las mediciones del cabello.<sup>[5]</sup> Fue un solo estudio, corto y en hombres jóvenes.</p>\n\n<h2>¿A quién es probable que le aporte más?</h2>\n<p>Piensa en qué te está limitando. Si todavía no puedes hacer ni una dominada, tu principal problema es la fuerza en relación con tu peso y la práctica del movimiento, y un plan estructurado hará mucho más que un suplemento. Si ya haces varias repeticiones y entrenas duro dos o tres veces por semana, es más probable que te sirva un pequeño extra de calidad en el entrenamiento.</p>\n<p>La dieta también puede influir. La creatina procede sobre todo de la carne y el pescado, así que quienes comen poco de ambos suelen partir de reservas musculares más bajas. Eso no garantiza una mayor mejora en dominadas, algo que, de nuevo, no se ha probado.</p>\n<p>Si compites en un deporte en el que cuenta el peso corporal, o estás bajando de peso para que las dominadas te cuesten menos, la retención de agua inicial puede jugar en contra de tus plazos.</p>\n\n<h2>Cómo probarlo en tus propias dominadas</h2>\n<ul>\n<li>Antes de empezar, anota un <a href=\"/es/test-maximo-dominadas/\">test de dominadas máximas</a> con buena técnica y tu peso corporal.</li>\n<li>Mantén tu plan, tu sueño y tu alimentación lo más estables que puedas.</li>\n<li>Repite el test a las 8 semanas en las mismas condiciones.</li>\n<li>Recuerda que probablemente también habrías mejorado sin creatina, así que un solo test no puede demostrar la causa.</li>\n</ul>\n\n<h2>¿Qué importa más que la creatina?</h2>\n<p>Entrenar con regularidad y progresión, tomar suficiente <a href=\"/es/proteina-para-dominadas/\">proteína</a> y dormir lo suficiente (<a href=\"/es/sueno-fuerza-dominadas/\">sueño</a>). Si eso falla, empieza por ahí.</p>",
+      "faq": [
+        {
+          "q": "¿Cuánta creatina debo tomar para las dominadas?",
+          "a": "La investigación suele usar de 3 a 5 g de monohidrato de creatina al día. La carga durante 5 a 7 días es opcional. Si tienes algún problema de salud, consulta antes con un médico."
+        },
+        {
+          "q": "¿La creatina me hará pesar más?",
+          "a": "Puede. El aumento de peso es el efecto secundario descrito de forma más constante, en parte por agua al principio."
+        },
+        {
+          "q": "¿Es mejor tomar la creatina antes o después de entrenar?",
+          "a": "La toma diaria es lo que mantiene llenas las reservas musculares. No encontramos pruebas suficientemente buenas de que el momento importe para las dominadas."
+        },
+        {
+          "q": "¿Pueden tomar creatina los principiantes?",
+          "a": "Los adultos sanos pueden, pero un principiante gana mucho solo con entrenar. Es opcional."
+        },
+        {
+          "q": "¿La creatina provoca caída del cabello?",
+          "a": "Un ensayo de 12 semanas en hombres jóvenes entrenados no encontró efecto en la DHT ni en las mediciones del cabello. No abarca a todas las personas ni un uso más prolongado."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/proteina-para-dominadas/",
+          "title": "Proteína para dominadas: ¿cuánta necesitas para ganar fuerza?"
+        },
+        {
+          "href": "/es/dominadas-peso-corporal/",
+          "title": "Dominadas y peso corporal: por qué la fuerza relativa decide tus repeticiones"
+        },
+        {
+          "href": "/es/test-maximo-dominadas/",
+          "title": "Test de máximo de dominadas: cómo medir tus repeticiones con fiabilidad"
+        },
+        {
+          "href": "/es/dominadas-masa-muscular/",
+          "title": "Dominadas y masa muscular: qué hace crecer espalda y brazos y cómo seguir creciendo"
+        },
+        {
+          "href": "/es/dominadas-manana-o-tarde/",
+          "title": "¿Dominadas por la mañana o por la tarde?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+        },
+        {
+          "label": "Lanhers C, et al. Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis. Sports Med, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/"
+        },
+        {
+          "label": "Kazeminasab F, et al. The Effects of Creatine Supplementation on Upper- and Lower-Body Strength and Power. Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40944139/"
+        },
+        {
+          "label": "Antonio J, et al. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+        },
+        {
+          "label": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Créatine pour les tractions : plus de répétitions ?",
+      "description": "La créatine pour les tractions, utile ou non ? Les méta-analyses sur la force du haut du corps, le dosage, l'effet sur le poids et la sécurité.",
+      "headline": "La créatine pour les tractions, ça marche ?",
+      "subtitle": "Ce que la recherche soutient, ce que personne n'a testé et comment la prendre",
+      "read_time": "6 min de lecture",
+      "lede": "Probablement un peu, mais dans les recherches que nous avons trouvées, personne ne l'a montré directement sur les tractions. La créatine améliore les efforts courts et intenses du haut du corps dans les essais, et elle peut aussi faire monter le poids du corps, que tu dois soulever à chaque répétition.",
+      "body_html": "<h2>À quoi sert la créatine ?</h2>\n<p>La supplémentation augmente les réserves de créatine dans tes muscles, ce qui aide lors d'efforts intenses répétés et peut te permettre d'abattre un peu plus de travail de qualité à l'entraînement.<sup>[1]</sup> C'est l'un des compléments sportifs les plus étudiés.</p>\n\n<h2>La créatine améliore-t-elle la force du haut du corps ?</h2>\n<p>Une méta-analyse de 53 études randomisées contre placebo s'est intéressée à la force des membres supérieurs lors d'efforts de moins de trois minutes. La créatine avait un effet significatif mais faible (taille d'effet combinée de 0,32).<sup>[2]</sup> Les données les plus nettes viennent du développé couché et de la presse pectorale, qui sont des exercices de poussée.</p>\n<p>Une méta-analyse de 2025 portant sur 69 études a montré que la créatine associée à la musculation ajoutait en moyenne environ 1,4 kg à la force au développé couché ou à la presse pectorale par rapport au placebo. Elle n'a pas trouvé d'effet net sur la force de préhension, et les gains étaient plus réguliers chez les adultes jeunes et les hommes.<sup>[3]</sup></p>\n\n<h2>Va-t-elle te faire gagner des tractions ?</h2>\n<p>C'est là qu'il manque des données. Les revues ci-dessus n'ont pas testé les tractions : tout nombre de répétitions promis en ligne relève donc de la supposition. Une série de tractions est un effort court et intense, le type de travail pour lequel la créatine est étudiée ; un petit bénéfice sur plusieurs semaines d'entraînement est donc plausible. Elle ne remplacera pas l'entraînement lui-même.</p>\n\n<h2>Le compromis avec le poids du corps</h2>\n<p>L'effet secondaire de la créatine le plus régulièrement rapporté est la prise de poids.<sup>[1]</sup> Au début, c'est en partie de l'eau ; les études avec phase de charge ont rapporté une rétention d'eau à court terme d'environ 0,5 à 1 litre.<sup>[1]</sup> Aux tractions, chaque kilo en plus est une charge à soulever.</p>\n<p>Cela ne veut pas dire que la créatine fait baisser tes répétitions, et nous n'avons trouvé aucun essai sur les tractions, dans un sens comme dans l'autre. Cela veut dire qu'il faut la juger d'après ton propre carnet d'entraînement, pas d'après la balance ou l'étiquette. Pour en savoir plus : <a href=\"/fr/tractions-poids-du-corps/\">poids du corps et tractions</a>.</p>\n\n<h2>Quelle dose de créatine prendre ?</h2>\n<p>La prise de position en nutrition sportive décrit deux approches :<sup>[1]</sup></p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Approche</th><th>Quantité</th><th>Remarque</th></tr></thead>\n<tbody>\n<tr><td>Charge puis entretien</td><td>Environ 0,3 g/kg par jour, en quatre prises, pendant 5 à 7 jours, puis 3 à 5 g par jour</td><td>Remplit le plus vite les réserves musculaires</td></tr>\n<tr><td>Dose régulière</td><td>3 à 5 g par jour dès le début</td><td>Plus simple, les réserves se remplissent plus lentement</td></tr>\n</tbody></table></div>\n<p>Une revue d'experts plus récente décrit aussi 3 à 5 g par jour, ou 0,1 g par kg de poids corporel, comme bien tolérés, et indique que la phase de charge n'est pas obligatoire.<sup>[4]</sup> La plupart des recherches utilisent la créatine monohydrate.</p>\n\n<h2>La créatine est-elle sans danger ?</h2>\n<p>La prise de position conclut que son usage à court et à long terme est sûr et bien toléré chez les personnes en bonne santé.<sup>[1]</sup> Beaucoup de ses auteurs, comme ceux de la revue plus récente, déclarent des liens avec des fabricants de compléments : tiens-en compte en les lisant.<sup>[4]</sup></p>\n<p>Si tu as une maladie rénale, si tu prends un traitement, si tu es enceinte ou si tu allaites, ou si tu as moins de 18 ans, demande d'abord l'avis d'un médecin.</p>\n<p>À propos de la chute des cheveux : un essai randomisé de 12 semaines chez 45 hommes pratiquant la musculation et prenant 5 g par jour n'a trouvé aucune différence avec le placebo sur la DHT ni sur les mesures capillaires.<sup>[5]</sup> Il s'agit d'une seule étude courte chez des hommes jeunes.</p>\n\n<h2>Qui a le plus de chances d'en profiter ?</h2>\n<p>Demande-toi ce qui te limite. Si tu ne sais pas encore faire une seule traction, ton principal problème est la force rapportée au poids du corps et la pratique du mouvement, et un programme structuré fera bien plus qu'un complément. Si tu fais déjà plusieurs répétitions et que tu t'entraînes dur deux ou trois fois par semaine, un petit surplus de qualité à l'entraînement a plus de chances d'être utile.</p>\n<p>L'alimentation peut aussi jouer. La créatine vient surtout de la viande et du poisson : les personnes qui en mangent peu ont donc tendance à partir avec des réserves musculaires plus basses. Cela ne garantit pas un gain plus important aux tractions, ce qui, là encore, n'a pas été testé.</p>\n<p>Si tu pratiques un sport avec pesée, ou si tu perds du poids pour faciliter tes tractions, la prise d'eau du début peut tomber au mauvais moment.</p>\n\n<h2>Comment la tester sur tes propres tractions</h2>\n<ul>\n<li>Note un <a href=\"/fr/test-max-tractions/\">test de tractions max</a> propre et ton poids avant de commencer.</li>\n<li>Garde ton programme, ton sommeil et ton alimentation aussi stables que possible.</li>\n<li>Refais le test après 8 semaines dans les mêmes conditions.</li>\n<li>N'oublie pas que tu aurais probablement progressé aussi sans créatine : un seul test ne prouve donc pas la cause.</li>\n</ul>\n\n<h2>Qu'est-ce qui compte plus que la créatine ?</h2>\n<p>Un entraînement régulier avec de la progression, assez de <a href=\"/fr/proteines-pour-tractions/\">protéines</a> et assez de <a href=\"/fr/sommeil-force-tractions/\">sommeil</a>. Si l'un d'eux manque, commence par là.</p>",
+      "faq": [
+        {
+          "q": "Combien de créatine prendre pour les tractions ?",
+          "a": "La recherche utilise couramment 3 à 5 g de créatine monohydrate par jour. Une phase de charge de 5 à 7 jours est facultative. Demande d'abord l'avis d'un médecin si tu as un problème de santé."
+        },
+        {
+          "q": "La créatine va-t-elle me faire grossir ?",
+          "a": "Elle peut te faire prendre du poids. C'est l'effet secondaire le plus régulièrement rapporté, en partie à cause de l'eau au début."
+        },
+        {
+          "q": "Faut-il prendre la créatine avant ou après l'entraînement ?",
+          "a": "C'est la prise quotidienne qui maintient les réserves musculaires pleines. Nous n'avons pas trouvé de preuves assez solides que le moment compte pour les tractions."
+        },
+        {
+          "q": "Les débutants peuvent-ils prendre de la créatine ?",
+          "a": "Les adultes en bonne santé le peuvent, mais un débutant progresse déjà beaucoup avec le seul entraînement. C'est facultatif."
+        },
+        {
+          "q": "La créatine fait-elle tomber les cheveux ?",
+          "a": "Un essai de 12 semaines chez de jeunes hommes entraînés n'a trouvé aucun effet sur la DHT ni sur les mesures capillaires. Il ne couvre pas tout le monde ni un usage plus long."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/proteines-pour-tractions/",
+          "title": "Protéines et tractions : combien pour gagner en force ?"
+        },
+        {
+          "href": "/fr/tractions-poids-du-corps/",
+          "title": "Tractions et poids du corps : pourquoi la force relative décide de tes répétitions"
+        },
+        {
+          "href": "/fr/test-max-tractions/",
+          "title": "Test max de tractions : mesurer tes répétitions de façon fiable"
+        },
+        {
+          "href": "/fr/tractions-prise-de-masse/",
+          "title": "Tractions et prise de masse : ce qui fait grossir dos et bras, et comment continuer"
+        },
+        {
+          "href": "/fr/tractions-matin-ou-soir/",
+          "title": "Tractions le matin ou le soir : quand les faire ?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Kreider RB, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. J Int Soc Sports Nutr, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+        },
+        {
+          "label": "Lanhers C, et al. Creatine Supplementation and Upper Limb Strength Performance: A Systematic Review and Meta-Analysis. Sports Med, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27328852/"
+        },
+        {
+          "label": "Kazeminasab F, et al. The Effects of Creatine Supplementation on Upper- and Lower-Body Strength and Power. Nutrients, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40944139/"
+        },
+        {
+          "label": "Antonio J, et al. Common questions and misconceptions about creatine supplementation. J Int Soc Sports Nutr, 2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33557850/"
+        },
+        {
+          "label": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr, 2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+        }
+      ]
+    }
+  }
+}
