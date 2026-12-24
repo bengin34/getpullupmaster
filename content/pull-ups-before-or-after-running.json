@@ -1,0 +1,367 @@
+{
+  "slugs": {
+    "en": "pull-ups-before-or-after-running",
+    "de": "klimmzuege-und-laufen",
+    "tr": "barfiks-ve-kosu",
+    "es": "dominadas-y-correr",
+    "fr": "tractions-et-course-a-pied"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "Pull-Ups Before or After Running? How to Combine Both",
+      "description": "Should you do pull-ups before or after a run? What concurrent training research says about strength and cardio, exercise order and weekly planning.",
+      "headline": "Pull-ups and running: which should come first?",
+      "subtitle": "How to train strength and cardio together without one holding back the other",
+      "read_time": "6 min read",
+      "lede": "If pull-ups are your priority, do them first or on a separate part of the day. Research on combined training shows that cardio does not meaningfully block strength or muscle gains for most recreational trainees, though explosive strength can suffer.",
+      "body_html": "<h2>Does running hurt your pull-ups?</h2>\n<p>The worry is called the interference effect. A meta-analysis of 43 studies compared strength training plus aerobic training with the same strength training alone. Maximal strength and muscle growth were not compromised. Explosive strength gains were smaller, especially when both were done in the same session.<sup>[1]</sup> The type of cardio, running or cycling, did not change that result.</p>\n<p>An older meta-analysis was less optimistic: running, but not cycling, reduced strength and muscle gains, and more frequent and longer endurance work meant more interference.<sup>[2]</sup> A 2026 umbrella review of 17 meta-analyses again found strength and muscle gains comparable to strength training alone.<sup>[3]</sup></p>\n<p>Most of this research measured the legs or whole-body strength, not pull-ups. Running mainly tires your legs, so direct interference with a pulling exercise is likely to be smaller, but that is reasoning, not a trial result.</p>\n\n<h2>Pull-ups before or after running?</h2>\n<p>A review of exercise order found that doing strength work before endurance work was better for lower-body dynamic strength, while order made no clear difference for muscle size or aerobic fitness.<sup>[4]</sup> The umbrella review found no significant order effect overall, with a trend favouring strength first.<sup>[3]</sup></p>\n<p>Put together: the order matters less than people think. Do first whatever you care about most, while you are fresh.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Your priority</th><th>Order</th></tr></thead>\n<tbody>\n<tr><td>First pull-up or more reps</td><td>Pull-ups, then run</td></tr>\n<tr><td>A race or running pace</td><td>Run, then pull-ups</td></tr>\n<tr><td>General fitness</td><td>Either; keep the one you skip most often first</td></tr>\n<tr><td>Explosive moves such as muscle-ups</td><td>Separate sessions, several hours apart</td></tr>\n</tbody></table></div>\n\n<h2>A sample week</h2>\n<p>This is a starting template, not a tested programme.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Day</th><th>Pull-ups</th><th>Running</th></tr></thead>\n<tbody>\n<tr><td>Monday</td><td>Main session</td><td>Rest</td></tr>\n<tr><td>Tuesday</td><td>Rest</td><td>Easy run</td></tr>\n<tr><td>Wednesday</td><td>Main session</td><td>Rest</td></tr>\n<tr><td>Thursday</td><td>Rest</td><td>Harder run</td></tr>\n<tr><td>Friday</td><td>Main session</td><td>Short easy run afterwards</td></tr>\n<tr><td>Weekend</td><td>Rest</td><td>Long run or rest</td></tr>\n</tbody></table></div>\n\n<h2>What if you do both in one session?</h2>\n<p>Warm up, do your pull-up sets with full rest, then run. If you run first, keep it easy and give your breathing time to settle before hard sets. Rest between sets still counts: see <a href=\"/pull-up-rest-time-between-sets/\">rest time between pull-up sets</a>.</p>\n\n<h2>How to tell if running is getting in the way</h2>\n<p>Keep one comparable set in your log, such as your first set of the week. Then look at trends over three or four weeks, not single days.</p>\n<ul>\n<li>Reps rise or hold while mileage rises: nothing to change.</li>\n<li>Reps drop only the day after a hard or long run: move the pull-up session.</li>\n<li>Reps drop for weeks: reduce running volume for a while, or check food and sleep.</li>\n<li>Elbow or shoulder pain: that is a pull-up loading issue more than a running one; cut pulling volume.</li>\n</ul>\n<p>These are coaching rules of thumb. Change one thing at a time so you can see what helped.</p>\n\n<h2>Working on your first pull-up while you run</h2>\n<p>If you cannot do a pull-up yet, you do not need to give up running. The following is a coaching suggestion, not a tested programme.</p>\n<p>Put two or three short pull-up sessions in the week, ideally on days without a hard run. Each can be brief: a few hangs, some rows and a couple of controlled lowerings, with full rest between sets. Stop while the reps are still clean.</p>\n<p>If your week is already full, add the pull work before an easy run rather than after a long one. A tired grip and a tired trunk make practice sloppier.</p>\n<p>Give the plan a few weeks before changing it. The <a href=\"/first-pull-up/\">first pull-up guide</a> explains the steps from hang to full rep.</p>\n\n<h2>What running can change for pull-ups</h2>\n<p>A lot of running raises your energy needs. If you eat too little, recovery and strength can suffer. Body weight also changes your pull-up load, in either direction; see <a href=\"/body-weight-and-pull-ups/\">body weight and pull-ups</a>. Watch your log: if reps stall for weeks while mileage climbs, cut some running or add food and rest, then check again with a <a href=\"/deload-week-pull-ups/\">deload week</a> if you feel run down.</p>",
+      "faq": [
+        {
+          "q": "Should I do pull-ups before or after cardio?",
+          "a": "Before, if pull-ups are your priority. The effect of order in research is small, so consistency matters more."
+        },
+        {
+          "q": "Does running cause muscle loss in the back?",
+          "a": "The research we read found muscle growth was not clearly reduced by adding aerobic training. It did not test running's effect on back muscle specifically."
+        },
+        {
+          "q": "Can I do pull-ups on running days?",
+          "a": "Yes. If possible, separate them by a few hours, especially if you care about explosive strength."
+        },
+        {
+          "q": "How many days a week can I do both?",
+          "a": "Many people manage two or three pull-up days and two or three runs. Start lower and add only if you recover."
+        },
+        {
+          "q": "Is cycling better than running for keeping strength?",
+          "a": "One older meta-analysis found more interference from running; a newer one found no difference by cardio type."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Schumann M, et al. Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function. Sports Med, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+        },
+        {
+          "label": "Wilson JM, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+        },
+        {
+          "label": "Held S, et al. Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+        },
+        {
+          "label": "Eddens L, et al. The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Med, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/pull-up-workout-plan/",
+          "title": "Pull-up workout plan: a weekly routine to add reps"
+        },
+        {
+          "href": "/how-often-to-do-pull-ups/",
+          "title": "How often should you do pull-ups? Frequency, weekly volume and recovery"
+        },
+        {
+          "href": "/pull-up-rest-time-between-sets/",
+          "title": "How long should you rest between pull-up sets?"
+        },
+        {
+          "href": "/body-weight-and-pull-ups/",
+          "title": "Body weight and pull-ups: why relative strength decides your reps"
+        },
+        {
+          "href": "/best-time-to-do-pull-ups/",
+          "title": "What is the best time to do pull-ups?"
+        }
+      ]
+    },
+    "de": {
+      "title": "Klimmzüge und Laufen: Was solltest du zuerst machen?",
+      "description": "Klimmzüge und Laufen kombinieren: Was die Forschung zu Kraft plus Ausdauer, zur Reihenfolge und zur Wochenplanung sagt, mit Beispielwoche für dich.",
+      "headline": "Klimmzüge vor oder nach dem Laufen?",
+      "subtitle": "So trainierst du Kraft und Ausdauer zusammen, ohne dass eins das andere ausbremst",
+      "read_time": "6 Min. Lesezeit",
+      "lede": "Wenn Klimmzüge für dich Priorität haben, mach sie zuerst oder zu einer anderen Tageszeit. Die Forschung zum kombinierten Training zeigt, dass Cardio bei den meisten Freizeitsportlern die Zuwächse an Kraft und Muskeln nicht nennenswert blockiert, auch wenn die Explosivkraft leiden kann.",
+      "body_html": "<h2>Schadet Laufen deinen Klimmzügen?</h2>\n<p>Die Sorge heißt Interferenzeffekt. Eine Meta-Analyse von 43 Studien verglich Krafttraining plus Ausdauertraining mit demselben Krafttraining allein. Maximalkraft und Muskelwachstum wurden nicht beeinträchtigt. Die Zuwächse bei der Explosivkraft waren kleiner, vor allem wenn beides in derselben Einheit stattfand.<sup>[1]</sup> Die Art des Cardiotrainings, Laufen oder Radfahren, änderte daran nichts.</p>\n<p>Eine ältere Meta-Analyse war weniger optimistisch: Laufen, aber nicht Radfahren, verringerte die Zuwächse an Kraft und Muskeln, und häufigeres und längeres Ausdauertraining bedeutete mehr Interferenz.<sup>[2]</sup> Eine Umbrella-Review von 2026 über 17 Meta-Analysen fand wiederum Zuwächse an Kraft und Muskeln, die mit reinem Krafttraining vergleichbar waren.<sup>[3]</sup></p>\n<p>Der Großteil dieser Forschung hat die Beine oder die Ganzkörperkraft gemessen, nicht Klimmzüge. Laufen ermüdet vor allem deine Beine, deshalb dürfte die direkte Störung einer Zugübung geringer sein. Das ist aber eine Überlegung, kein Studienergebnis.</p>\n\n<h2>Klimmzüge vor oder nach dem Laufen?</h2>\n<p>Eine Übersichtsarbeit zur Übungsreihenfolge ergab, dass Kraft vor Ausdauer für die dynamische Kraft des Unterkörpers besser war, während die Reihenfolge bei Muskelgröße und aerober Fitness keinen klaren Unterschied machte.<sup>[4]</sup> Die Umbrella-Review fand insgesamt keinen signifikanten Effekt der Reihenfolge, mit einer Tendenz zugunsten von Kraft zuerst.<sup>[3]</sup></p>\n<p>Zusammengenommen heißt das: Die Reihenfolge ist weniger wichtig, als viele denken. Mach zuerst, was dir am wichtigsten ist, solange du frisch bist.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Deine Priorität</th><th>Reihenfolge</th></tr></thead>\n<tbody>\n<tr><td>Erster Klimmzug oder mehr Wiederholungen</td><td>Klimmzüge, dann laufen</td></tr>\n<tr><td>Ein Wettkampf oder dein Lauftempo</td><td>Laufen, dann Klimmzüge</td></tr>\n<tr><td>Allgemeine Fitness</td><td>Beides geht; zieh das vor, was du am häufigsten ausfallen lässt</td></tr>\n<tr><td>Explosive Bewegungen wie Muscle-ups</td><td>Getrennte Einheiten mit mehreren Stunden Abstand</td></tr>\n</tbody></table></div>\n\n<h2>Eine Beispielwoche</h2>\n<p>Das ist eine Vorlage für den Einstieg, kein getestetes Programm.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Tag</th><th>Klimmzüge</th><th>Laufen</th></tr></thead>\n<tbody>\n<tr><td>Montag</td><td>Haupteinheit</td><td>Pause</td></tr>\n<tr><td>Dienstag</td><td>Pause</td><td>Lockerer Lauf</td></tr>\n<tr><td>Mittwoch</td><td>Haupteinheit</td><td>Pause</td></tr>\n<tr><td>Donnerstag</td><td>Pause</td><td>Härterer Lauf</td></tr>\n<tr><td>Freitag</td><td>Haupteinheit</td><td>Danach kurzer, lockerer Lauf</td></tr>\n<tr><td>Wochenende</td><td>Pause</td><td>Langer Lauf oder Pause</td></tr>\n</tbody></table></div>\n\n<h2>Und wenn du beides in einer Einheit machst?</h2>\n<p>Wärm dich auf, mach deine Klimmzugsätze mit vollen Pausen und lauf danach. Wenn du zuerst läufst, halte es locker und lass deine Atmung zur Ruhe kommen, bevor die harten Sätze beginnen. Die Satzpause zählt trotzdem: siehe <a href=\"/de/klimmzug-pause-zwischen-saetzen/\">Pausenzeit zwischen Klimmzugsätzen</a>.</p>\n\n<h2>So erkennst du, ob das Laufen stört</h2>\n<p>Halte in deinem Trainingstagebuch einen vergleichbaren Satz fest, etwa den ersten Satz der Woche. Schau dann auf den Trend über drei oder vier Wochen, nicht auf einzelne Tage.</p>\n<ul>\n<li>Die Wiederholungen steigen oder bleiben stabil, während die Laufkilometer zunehmen: nichts ändern.</li>\n<li>Die Wiederholungen sinken nur am Tag nach einem harten oder langen Lauf: Verschieb die Klimmzugeinheit.</li>\n<li>Die Wiederholungen sinken über Wochen: Reduziere eine Zeit lang den Laufumfang oder prüfe Essen und Schlaf.</li>\n<li>Schmerzen an Ellbogen oder Schulter: Das liegt eher an der Klimmzugbelastung als am Laufen. Reduziere das Zugvolumen.</li>\n</ul>\n<p>Das sind Faustregeln aus der Trainingspraxis. Ändere immer nur eine Sache, damit du siehst, was geholfen hat.</p>\n\n<h2>Zum ersten Klimmzug, während du läufst</h2>\n<p>Wenn du noch keinen Klimmzug schaffst, musst du das Laufen nicht aufgeben. Das Folgende ist ein Trainertipp, kein getestetes Programm.</p>\n<p>Plane zwei oder drei kurze Klimmzug-Einheiten pro Woche ein, am besten an Tagen ohne harten Lauf. Jede darf knapp sein: ein paar Hänge, etwas Rudern und zwei kontrollierte Ablassbewegungen, mit voller Pause zwischen den Sätzen. Hör auf, solange die Wiederholungen noch sauber sind.</p>\n<p>Ist deine Woche schon voll, häng das Zugtraining lieber vor einen lockeren Lauf als hinter einen langen. Müde Hände und ein müder Rumpf machen das Üben unsauber.</p>\n<p>Gib dem Plan ein paar Wochen, bevor du ihn änderst. Die <a href=\"/de/erster-klimmzug/\">Anleitung zum ersten Klimmzug</a> erklärt die Schritte vom Hang bis zur vollen Wiederholung.</p>\n\n<h2>Was Laufen an deinen Klimmzügen ändern kann</h2>\n<p>Viel Laufen erhöht deinen Energiebedarf. Wenn du zu wenig isst, können Regeneration und Kraft leiden. Auch dein Körpergewicht verändert deine Klimmzuglast, in beide Richtungen; siehe <a href=\"/de/klimmzug-koerpergewicht/\">Körpergewicht und Klimmzüge</a>. Behalte dein Tagebuch im Blick: Wenn die Wiederholungen wochenlang stagnieren, während die Kilometer steigen, streich etwas Laufen oder ergänze Essen und Ruhe. Prüfe dann erneut, mit einer <a href=\"/de/klimmzug-deload-woche/\">Deload-Woche</a>, falls du dich ausgelaugt fühlst.</p>",
+      "faq": [
+        {
+          "q": "Sollte ich Klimmzüge vor oder nach dem Cardio machen?",
+          "a": "Davor, wenn Klimmzüge deine Priorität sind. Der Effekt der Reihenfolge ist in der Forschung klein, deshalb zählt Regelmäßigkeit mehr."
+        },
+        {
+          "q": "Führt Laufen zu Muskelabbau im Rücken?",
+          "a": "Die Forschung, die wir gelesen haben, ergab, dass zusätzliches Ausdauertraining das Muskelwachstum nicht eindeutig verringert. Die Wirkung des Laufens speziell auf die Rückenmuskulatur wurde nicht getestet."
+        },
+        {
+          "q": "Kann ich an Lauftagen Klimmzüge machen?",
+          "a": "Ja. Wenn möglich, leg ein paar Stunden dazwischen, vor allem wenn dir Explosivkraft wichtig ist."
+        },
+        {
+          "q": "An wie vielen Tagen pro Woche kann ich beides machen?",
+          "a": "Viele schaffen zwei oder drei Klimmzugtage und zwei oder drei Läufe. Fang niedriger an und steigere nur, wenn du dich gut erholst."
+        },
+        {
+          "q": "Ist Radfahren besser als Laufen, um Kraft zu erhalten?",
+          "a": "Eine ältere Meta-Analyse fand mehr Interferenz durch Laufen, eine neuere keinen Unterschied je nach Cardio-Art."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/klimmzug-trainingsplan/",
+          "title": "Klimmzug Trainingsplan: So steigerst du deine Wiederholungen"
+        },
+        {
+          "href": "/de/klimmzuege-wie-oft-trainieren/",
+          "title": "Wie oft solltest du Klimmzüge trainieren? Frequenz, Wochenvolumen und Erholung"
+        },
+        {
+          "href": "/de/klimmzug-pause-zwischen-saetzen/",
+          "title": "Klimmzug Pause zwischen den Sätzen: Wie lange solltest du ausruhen?"
+        },
+        {
+          "href": "/de/klimmzug-koerpergewicht/",
+          "title": "Klimmzug und Körpergewicht: Warum relative Kraft über deine Wiederholungen entscheidet"
+        },
+        {
+          "href": "/de/klimmzuege-morgens-oder-abends/",
+          "title": "Klimmzüge morgens oder abends?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Schumann M, et al. Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function. Sports Med, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+        },
+        {
+          "label": "Wilson JM, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+        },
+        {
+          "label": "Held S, et al. Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+        },
+        {
+          "label": "Eddens L, et al. The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Med, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"
+        }
+      ]
+    },
+    "tr": {
+      "title": "Barfiks ve Koşu: Koşudan Önce mi Sonra mı?",
+      "description": "Barfiks ve koşu birlikte nasıl yapılır, barfiks koşudan önce mi sonra mı? Kuvvet ve kardiyoyu birleştiren araştırmalar, sıralama ve haftalık plan.",
+      "headline": "Barfiks ve koşu: hangisi önce gelmeli?",
+      "subtitle": "Kuvvet ve kardiyoyu biri diğerini baltalamadan nasıl birlikte çalışırsın",
+      "read_time": "6 dk okuma",
+      "lede": "Önceliğin barfiksse onu önce ya da günün ayrı bir bölümünde yap. Kombine antrenman araştırmaları, hobi düzeyinde çalışanların çoğunda kardiyonun kuvvet veya kas kazanımını anlamlı ölçüde engellemediğini, ama patlayıcı kuvvetin olumsuz etkilenebileceğini gösteriyor.",
+      "body_html": "<h2>Koşu barfiksine zarar verir mi?</h2>\n<p>Bu endişenin adı girişim (interference) etkisi. 43 çalışmalık bir meta-analiz, kuvvet antrenmanına aerobik antrenman eklemeyi aynı kuvvet antrenmanının tek başına yapılmasıyla karşılaştırdı. Maksimal kuvvet ve kas gelişimi olumsuz etkilenmedi. Patlayıcı kuvvet kazanımları ise, özellikle ikisi aynı seansta yapıldığında, daha küçüktü.<sup>[1]</sup> Kardiyo türü, koşu ya da bisiklet, bu sonucu değiştirmedi.</p>\n<p>Daha eski bir meta-analiz daha az iyimserdi: bisiklet değil ama koşu, kuvvet ve kas kazanımını azaltıyordu; daha sık ve uzun dayanıklılık çalışması da daha fazla girişim demekti.<sup>[2]</sup> 17 meta-analizi kapsayan 2026 tarihli bir şemsiye derleme ise kuvvet ve kas kazanımlarını yine tek başına kuvvet antrenmanıyla karşılaştırılabilir buldu.<sup>[3]</sup></p>\n<p>Bu araştırmaların çoğu barfiksi değil, bacak veya tüm vücut kuvvetini ölçtü. Koşu esas olarak bacaklarını yorar; bu yüzden bir çekiş hareketine doğrudan girişimin daha küçük olması muhtemel, ama bu bir akıl yürütme, deney sonucu değil.</p>\n\n<h2>Barfiks koşudan önce mi sonra mı?</h2>\n<p>Egzersiz sırasını inceleyen bir derleme, kuvvet çalışmasını dayanıklılıktan önce yapmanın alt vücut dinamik kuvveti için daha iyi olduğunu, sıranın kas büyüklüğü veya aerobik kondisyonda ise net bir fark yaratmadığını buldu.<sup>[4]</sup> Şemsiye derleme genel olarak anlamlı bir sıra etkisi bulmadı; kuvveti öne almaktan yana bir eğilim vardı.<sup>[3]</sup></p>\n<p>Toparlarsak: sıra, sanıldığından daha az önemli. En çok neyi önemsiyorsan onu dinçken, önce yap.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Önceliğin</th><th>Sıra</th></tr></thead>\n<tbody>\n<tr><td>İlk barfiks veya daha fazla tekrar</td><td>Önce barfiks, sonra koşu</td></tr>\n<tr><td>Bir yarış veya koşu temposu</td><td>Önce koşu, sonra barfiks</td></tr>\n<tr><td>Genel kondisyon</td><td>Fark etmez; en sık atladığını öne al</td></tr>\n<tr><td>Muscle-up gibi patlayıcı hareketler</td><td>Birkaç saat arayla ayrı seanslar</td></tr>\n</tbody></table></div>\n\n<h2>Örnek bir hafta</h2>\n<p>Bu bir başlangıç şablonu, test edilmiş bir program değil.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Gün</th><th>Barfiks</th><th>Koşu</th></tr></thead>\n<tbody>\n<tr><td>Pazartesi</td><td>Ana antrenman</td><td>Dinlenme</td></tr>\n<tr><td>Salı</td><td>Dinlenme</td><td>Hafif koşu</td></tr>\n<tr><td>Çarşamba</td><td>Ana antrenman</td><td>Dinlenme</td></tr>\n<tr><td>Perşembe</td><td>Dinlenme</td><td>Daha zorlu koşu</td></tr>\n<tr><td>Cuma</td><td>Ana antrenman</td><td>Ardından kısa, hafif koşu</td></tr>\n<tr><td>Hafta sonu</td><td>Dinlenme</td><td>Uzun koşu veya dinlenme</td></tr>\n</tbody></table></div>\n\n<h2>İkisini aynı seansta yaparsan?</h2>\n<p>Isın, barfiks setlerini tam dinlenerek yap, sonra koş. Önce koşacaksan koşuyu hafif tut ve zorlu setlerden önce nefesinin düzene girmesini bekle. Set arası dinlenme yine önemli: <a href=\"/tr/barfiks-set-arasi-dinlenme/\">barfiks setleri arasında dinlenme süresi</a> yazısına bak.</p>\n\n<h2>Koşunun engel olup olmadığını nasıl anlarsın?</h2>\n<p>Kayıtlarında karşılaştırılabilir tek bir set tut, örneğin haftanın ilk setini. Sonra tek tek günlere değil, üç dört haftalık eğilime bak.</p>\n<ul>\n<li>Koşu mesafen artarken tekrarların artıyor veya korunuyorsa: değiştirecek bir şey yok.</li>\n<li>Tekrarlar yalnızca zorlu veya uzun koşunun ertesi günü düşüyorsa: barfiks antrenmanının gününü kaydır.</li>\n<li>Tekrarlar haftalarca düşüyorsa: bir süre koşu hacmini azalt ya da beslenmeni ve uykunu kontrol et.</li>\n<li>Dirsek veya omuz ağrısı varsa: bu koşudan çok barfiks yüklenmesiyle ilgili bir sorun; çekiş hacmini azalt.</li>\n</ul>\n<p>Bunlar antrenörlükte kullanılan pratik kurallar. Neyin işe yaradığını görebilmek için her seferinde tek bir şeyi değiştir.</p>\n\n<h2>Koşarken ilk barfiksine çalışmak</h2>\n<p>Henüz barfiks çekemiyorsan koşuyu bırakman gerekmez. Aşağıdakiler bir antrenör önerisidir, test edilmiş bir program değil.</p>\n<p>Haftaya, tercihen zorlu koşu olmayan günlere, iki ya da üç kısa barfiks antrenmanı koy. Her biri kısa olabilir: birkaç asılma, biraz kürek çekişi ve bir iki kontrollü iniş, setler arasında tam dinlenmeyle. Tekrarlar hâlâ temizken bırak.</p>\n<p>Haftan zaten doluysa çekiş çalışmasını uzun bir koşunun sonrasına değil, rahat bir koşunun öncesine ekle. Yorgun eller ve yorgun bir gövde pratiği özensizleştirir.</p>\n<p>Planı değiştirmeden önce ona birkaç hafta ver. <a href=\"/tr/ilk-barfiks/\">İlk barfiks rehberi</a> asılmadan tam tekrara giden adımları anlatıyor.</p>\n\n<h2>Koşu barfiks için neyi değiştirebilir?</h2>\n<p>Çok koşmak enerji ihtiyacını artırır. Az yersen toparlanma ve kuvvet zarar görebilir. Vücut ağırlığı da barfiks yükünü iki yönde de değiştirir; <a href=\"/tr/barfiks-vucut-agirligi/\">vücut ağırlığı ve barfiks</a> yazısına bak. Kayıtlarını izle: mesafe artarken tekrarlar haftalarca yerinde sayıyorsa koşuyu biraz kıs veya yemek ve dinlenme ekle; kendini yorgun hissediyorsan bir <a href=\"/tr/barfiks-deload-haftasi/\">deload (yük azaltma) haftasıyla</a> yeniden kontrol et.</p>",
+      "faq": [
+        {
+          "q": "Barfiks kardiyodan önce mi sonra mı yapılmalı?",
+          "a": "Önceliğin barfiksse önce. Araştırmalarda sıranın etkisi küçük; bu yüzden süreklilik daha önemli."
+        },
+        {
+          "q": "Koşu sırtta kas kaybına yol açar mı?",
+          "a": "Okuduğumuz araştırmalar, aerobik antrenman eklemenin kas gelişimini net biçimde azaltmadığını buldu. Koşunun özellikle sırt kasına etkisi test edilmedi."
+        },
+        {
+          "q": "Koşu günlerinde barfiks çekebilir miyim?",
+          "a": "Evet. Mümkünse, özellikle patlayıcı kuvveti önemsiyorsan, aralarına birkaç saat koy."
+        },
+        {
+          "q": "Haftada kaç gün ikisini birden yapabilirim?",
+          "a": "Birçok kişi iki üç barfiks günü ile iki üç koşuyu idare edebiliyor. Daha azıyla başla, yalnızca toparlanabiliyorsan artır."
+        },
+        {
+          "q": "Kuvveti korumak için bisiklet koşudan daha mı iyi?",
+          "a": "Daha eski bir meta-analiz koşuda daha fazla girişim buldu; daha yeni bir tanesi kardiyo türüne göre fark bulmadı."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/barfiks-antrenman-programi/",
+          "title": "Barfiks antrenman programı: tekrar sayını artıran haftalık plan"
+        },
+        {
+          "href": "/tr/haftada-kac-gun-barfiks/",
+          "title": "Haftada kaç gün barfiks yapmalısın? Sıklık, haftalık hacim ve toparlanma"
+        },
+        {
+          "href": "/tr/barfiks-set-arasi-dinlenme/",
+          "title": "Barfiks setleri arasında ne kadar dinlenmelisin?"
+        },
+        {
+          "href": "/tr/barfiks-vucut-agirligi/",
+          "title": "Barfiks ve vücut ağırlığı: Tekrarlarını göreceli kuvvet belirler"
+        },
+        {
+          "href": "/tr/barfiks-ne-zaman-cekilmeli/",
+          "title": "Barfiks ne zaman çekilmeli?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Schumann M, et al. Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function. Sports Med, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+        },
+        {
+          "label": "Wilson JM, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+        },
+        {
+          "label": "Held S, et al. Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+        },
+        {
+          "label": "Eddens L, et al. The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Med, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"
+        }
+      ]
+    },
+    "es": {
+      "title": "Dominadas y correr: ¿antes o después de correr?",
+      "description": "Dominadas y correr: ¿antes o después? Qué dice la investigación sobre combinar fuerza y cardio, el orden de los ejercicios y cómo planificar la semana.",
+      "headline": "Dominadas y correr: ¿qué va primero?",
+      "subtitle": "Cómo entrenar fuerza y cardio juntos sin que uno frene al otro",
+      "read_time": "6 min de lectura",
+      "lede": "Si las dominadas son tu prioridad, hazlas primero o en otro momento del día. La investigación sobre entrenamiento combinado muestra que el cardio no bloquea de forma relevante las ganancias de fuerza o músculo en la mayoría de los deportistas recreativos, aunque la fuerza explosiva puede resentirse.",
+      "body_html": "<h2>¿Correr perjudica tus dominadas?</h2>\n<p>Esta preocupación se conoce como efecto de interferencia. Un metaanálisis de 43 estudios comparó el entrenamiento de fuerza más entrenamiento aeróbico con el mismo entrenamiento de fuerza solo. La fuerza máxima y el crecimiento muscular no se vieron comprometidos. Las ganancias de fuerza explosiva fueron menores, sobre todo cuando ambos se hacían en la misma sesión.<sup>[1]</sup> El tipo de cardio, correr o bicicleta, no cambió ese resultado.</p>\n<p>Un metaanálisis más antiguo fue menos optimista: correr, pero no la bicicleta, redujo las ganancias de fuerza y músculo, y un trabajo de resistencia más frecuente y prolongado implicó más interferencia.<sup>[2]</sup> Una revisión paraguas de 2026 con 17 metaanálisis volvió a encontrar ganancias de fuerza y músculo comparables a las del entrenamiento de fuerza solo.<sup>[3]</sup></p>\n<p>La mayor parte de esta investigación midió las piernas o la fuerza de todo el cuerpo, no las dominadas. Correr cansa sobre todo las piernas, así que es probable que la interferencia directa con un ejercicio de tracción sea menor, pero eso es un razonamiento, no el resultado de un ensayo.</p>\n\n<h2>¿Dominadas antes o después de correr?</h2>\n<p>Una revisión sobre el orden de los ejercicios halló que hacer la fuerza antes de la resistencia era mejor para la fuerza dinámica del tren inferior, mientras que el orden no marcó una diferencia clara en el tamaño muscular ni en la capacidad aeróbica.<sup>[4]</sup> La revisión paraguas no halló un efecto significativo del orden en general, con una tendencia a favor de la fuerza primero.<sup>[3]</sup></p>\n<p>En resumen: el orden importa menos de lo que se piensa. Haz primero lo que más te importe, mientras estás fresco.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Tu prioridad</th><th>Orden</th></tr></thead>\n<tbody>\n<tr><td>La primera dominada o más repeticiones</td><td>Dominadas y luego correr</td></tr>\n<tr><td>Una carrera o tu ritmo al correr</td><td>Correr y luego dominadas</td></tr>\n<tr><td>Forma física general</td><td>Cualquiera; pon primero lo que más sueles saltarte</td></tr>\n<tr><td>Movimientos explosivos como los muscle-ups</td><td>Sesiones separadas, con varias horas entre ellas</td></tr>\n</tbody></table></div>\n\n<h2>Una semana de ejemplo</h2>\n<p>Es una plantilla para empezar, no un programa probado.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Día</th><th>Dominadas</th><th>Carrera</th></tr></thead>\n<tbody>\n<tr><td>Lunes</td><td>Sesión principal</td><td>Descanso</td></tr>\n<tr><td>Martes</td><td>Descanso</td><td>Rodaje suave</td></tr>\n<tr><td>Miércoles</td><td>Sesión principal</td><td>Descanso</td></tr>\n<tr><td>Jueves</td><td>Descanso</td><td>Carrera más exigente</td></tr>\n<tr><td>Viernes</td><td>Sesión principal</td><td>Rodaje corto y suave después</td></tr>\n<tr><td>Fin de semana</td><td>Descanso</td><td>Tirada larga o descanso</td></tr>\n</tbody></table></div>\n\n<h2>¿Y si haces ambas cosas en la misma sesión?</h2>\n<p>Calienta, haz tus series de dominadas con descanso completo y después corre. Si corres primero, hazlo suave y deja que se calme la respiración antes de las series duras. El descanso entre series sigue contando: consulta <a href=\"/es/descanso-entre-series-dominadas/\">cuánto descansar entre series de dominadas</a>.</p>\n\n<h2>Cómo saber si correr te está estorbando</h2>\n<p>Mantén en tu registro una serie comparable, por ejemplo la primera serie de la semana. Después observa la tendencia durante tres o cuatro semanas, no días sueltos.</p>\n<ul>\n<li>Las repeticiones suben o se mantienen mientras aumentan los kilómetros: no cambies nada.</li>\n<li>Las repeticiones bajan solo al día siguiente de una carrera dura o larga: mueve la sesión de dominadas.</li>\n<li>Las repeticiones bajan durante semanas: reduce un tiempo el volumen de carrera, o revisa la comida y el sueño.</li>\n<li>Dolor de codo u hombro: es más un problema de carga en las dominadas que de correr; reduce el volumen de tracción.</li>\n</ul>\n<p>Son reglas prácticas de entrenamiento. Cambia una sola cosa cada vez para ver qué ha ayudado.</p>\n\n<h2>Buscar tu primera dominada mientras corres</h2>\n<p>Si todavía no haces una dominada, no tienes que dejar de correr. Lo que sigue es una sugerencia de entrenamiento, no un programa probado.</p>\n<p>Mete en la semana dos o tres sesiones cortas de dominadas, a ser posible en días sin carrera dura. Cada una puede ser breve: unos colgados, algo de remo y un par de bajadas controladas, con descanso completo entre series. Para cuando las repeticiones aún sean limpias.</p>\n<p>Si tu semana ya está llena, pon el trabajo de tracción antes de un rodaje suave y no después de una tirada larga. Con el agarre y el tronco cansados se practica peor.</p>\n<p>Dale unas semanas al plan antes de cambiarlo. La <a href=\"/es/primera-dominada/\">guía de la primera dominada</a> explica los pasos desde el colgado hasta la repetición completa.</p>\n\n<h2>Qué puede cambiar correr en tus dominadas</h2>\n<p>Correr mucho aumenta tus necesidades de energía. Si comes demasiado poco, la recuperación y la fuerza pueden resentirse. El peso corporal también cambia la carga de tus dominadas, en un sentido o en otro; consulta <a href=\"/es/dominadas-peso-corporal/\">peso corporal y dominadas</a>. Vigila tu registro: si las repeticiones se estancan durante semanas mientras suben los kilómetros, reduce algo la carrera o añade comida y descanso, y vuelve a comprobarlo con una <a href=\"/es/semana-descarga-dominadas/\">semana de descarga</a> si notas mucho cansancio.</p>",
+      "faq": [
+        {
+          "q": "¿Debo hacer dominadas antes o después del cardio?",
+          "a": "Antes, si las dominadas son tu prioridad. El efecto del orden en la investigación es pequeño, así que la constancia importa más."
+        },
+        {
+          "q": "¿Correr hace perder músculo en la espalda?",
+          "a": "La investigación que leímos halló que añadir entrenamiento aeróbico no redujo claramente el crecimiento muscular. No evaluó específicamente el efecto de correr en los músculos de la espalda."
+        },
+        {
+          "q": "¿Puedo hacer dominadas los días que corro?",
+          "a": "Sí. Si es posible, sepáralas unas horas, sobre todo si te importa la fuerza explosiva."
+        },
+        {
+          "q": "¿Cuántos días a la semana puedo hacer las dos cosas?",
+          "a": "Muchas personas llevan bien dos o tres días de dominadas y dos o tres carreras. Empieza con menos y añade solo si te recuperas."
+        },
+        {
+          "q": "¿Es mejor la bicicleta que correr para conservar la fuerza?",
+          "a": "Un metaanálisis más antiguo encontró más interferencia al correr; uno más reciente no halló diferencias según el tipo de cardio."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/rutina-dominadas/",
+          "title": "Rutina de dominadas para ganar repeticiones"
+        },
+        {
+          "href": "/es/cuantas-veces-entrenar-dominadas/",
+          "title": "¿Cuántas veces a la semana entrenar dominadas? Frecuencia, volumen semanal y recuperación"
+        },
+        {
+          "href": "/es/descanso-entre-series-dominadas/",
+          "title": "¿Cuánto debes descansar entre series de dominadas?"
+        },
+        {
+          "href": "/es/dominadas-peso-corporal/",
+          "title": "Dominadas y peso corporal: por qué la fuerza relativa decide tus repeticiones"
+        },
+        {
+          "href": "/es/dominadas-manana-o-tarde/",
+          "title": "¿Dominadas por la mañana o por la tarde?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Schumann M, et al. Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function. Sports Med, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+        },
+        {
+          "label": "Wilson JM, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+        },
+        {
+          "label": "Held S, et al. Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+        },
+        {
+          "label": "Eddens L, et al. The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Med, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Tractions et course à pied : avant ou après ?",
+      "description": "Tractions et course à pied : lesquelles faire en premier ? Ce que dit la recherche sur la force et le cardio, l'ordre des exercices et la semaine type.",
+      "headline": "Tractions et course à pied : par quoi commencer, avant ou après ?",
+      "subtitle": "Comment combiner force et cardio sans que l'un freine l'autre",
+      "read_time": "6 min de lecture",
+      "lede": "Si les tractions sont ta priorité, fais-les en premier ou à un autre moment de la journée. La recherche sur l'entraînement combiné montre que le cardio ne freine pas de façon notable les gains de force ou de muscle chez la plupart des pratiquants loisirs, même si la force explosive peut en pâtir.",
+      "body_html": "<h2>La course à pied nuit-elle à tes tractions ?</h2>\n<p>Cette crainte porte un nom : l'effet d'interférence. Une méta-analyse de 43 études a comparé la musculation associée à l'endurance avec la même musculation seule. La force maximale et la prise de muscle n'étaient pas compromises. Les gains de force explosive étaient plus faibles, surtout quand les deux étaient réalisés dans la même séance.<sup>[1]</sup> Le type de cardio, course ou vélo, ne changeait pas ce résultat.</p>\n<p>Une méta-analyse plus ancienne était moins optimiste : la course, mais pas le vélo, réduisait les gains de force et de muscle, et un travail d'endurance plus fréquent et plus long provoquait davantage d'interférence.<sup>[2]</sup> Une revue parapluie de 2026 portant sur 17 méta-analyses a de nouveau trouvé des gains de force et de muscle comparables à ceux de la musculation seule.<sup>[3]</sup></p>\n<p>L'essentiel de ces recherches mesurait la force des jambes ou du corps entier, pas les tractions. La course fatigue surtout les jambes : l'interférence directe avec un exercice de tirage est donc probablement plus faible, mais c'est un raisonnement, pas le résultat d'un essai.</p>\n\n<h2>Tractions avant ou après la course ?</h2>\n<p>Une revue sur l'ordre des exercices a montré que placer la musculation avant l'endurance était préférable pour la force dynamique du bas du corps, alors que l'ordre ne changeait rien de net pour le volume musculaire ou la capacité aérobie.<sup>[4]</sup> La revue parapluie n'a pas trouvé d'effet significatif de l'ordre dans l'ensemble, avec une tendance en faveur de la force en premier.<sup>[3]</sup></p>\n<p>En résumé : l'ordre compte moins qu'on ne le pense. Commence par ce qui t'importe le plus, quand tu es frais.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Ta priorité</th><th>Ordre</th></tr></thead>\n<tbody>\n<tr><td>Une première traction ou plus de répétitions</td><td>Tractions, puis course</td></tr>\n<tr><td>Une course ou une allure</td><td>Course, puis tractions</td></tr>\n<tr><td>La forme générale</td><td>Au choix ; place en premier ce que tu zappes le plus souvent</td></tr>\n<tr><td>Des mouvements explosifs comme le muscle-up</td><td>Séances séparées, à plusieurs heures d'intervalle</td></tr>\n</tbody></table></div>\n\n<h2>Une semaine type</h2>\n<p>C'est un modèle de départ, pas un programme testé.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Jour</th><th>Tractions</th><th>Course</th></tr></thead>\n<tbody>\n<tr><td>Lundi</td><td>Séance principale</td><td>Repos</td></tr>\n<tr><td>Mardi</td><td>Repos</td><td>Footing tranquille</td></tr>\n<tr><td>Mercredi</td><td>Séance principale</td><td>Repos</td></tr>\n<tr><td>Jeudi</td><td>Repos</td><td>Course plus intense</td></tr>\n<tr><td>Vendredi</td><td>Séance principale</td><td>Petit footing tranquille ensuite</td></tr>\n<tr><td>Week-end</td><td>Repos</td><td>Sortie longue ou repos</td></tr>\n</tbody></table></div>\n\n<h2>Et si tu fais les deux dans la même séance ?</h2>\n<p>Échauffe-toi, fais tes séries de tractions avec un repos complet, puis cours. Si tu cours d'abord, reste en aisance et laisse ta respiration se calmer avant les séries difficiles. La récupération entre les séries compte toujours : vois le <a href=\"/fr/repos-entre-series-tractions/\">temps de repos entre les séries de tractions</a>.</p>\n\n<h2>Comment savoir si la course te gêne</h2>\n<p>Garde dans ton carnet une série comparable, par exemple ta première série de la semaine. Regarde ensuite la tendance sur trois ou quatre semaines, pas sur des jours isolés.</p>\n<ul>\n<li>Les répétitions montent ou se maintiennent alors que le kilométrage augmente : ne change rien.</li>\n<li>Les répétitions ne baissent que le lendemain d'une course intense ou longue : déplace la séance de tractions.</li>\n<li>Les répétitions baissent pendant des semaines : réduis un moment le volume de course, ou vérifie ton alimentation et ton sommeil.</li>\n<li>Douleur au coude ou à l'épaule : c'est un problème de charge aux tractions plus que de course ; réduis le volume de tirage.</li>\n</ul>\n<p>Ce sont des règles empiriques de coaching. Change une seule chose à la fois pour voir ce qui a aidé.</p>\n\n<h2>Viser ta première traction tout en courant</h2>\n<p>Si tu ne fais pas encore de traction, tu n'as pas besoin d'arrêter de courir. Ce qui suit est un conseil d'entraînement, pas un programme testé.</p>\n<p>Place deux ou trois courtes séances de tractions dans la semaine, idéalement les jours sans sortie intense. Chacune peut être brève : quelques suspensions, un peu de rowing et deux descentes contrôlées, avec un repos complet entre les séries. Arrête tant que les répétitions sont propres.</p>\n<p>Si ta semaine est déjà chargée, ajoute le travail de tirage avant un footing tranquille plutôt qu'après une sortie longue. Des mains et un tronc fatigués rendent la pratique brouillonne.</p>\n<p>Laisse quelques semaines au plan avant de le changer. Le <a href=\"/fr/premiere-traction/\">guide de la première traction</a> explique les étapes, de la suspension à la répétition complète.</p>\n\n<h2>Ce que la course peut changer pour tes tractions</h2>\n<p>Courir beaucoup augmente tes besoins en énergie. Si tu ne manges pas assez, la récupération et la force peuvent en souffrir. Le poids du corps modifie aussi la charge de tes tractions, dans un sens comme dans l'autre ; vois <a href=\"/fr/tractions-poids-du-corps/\">poids du corps et tractions</a>. Surveille ton carnet : si les répétitions stagnent pendant des semaines alors que le kilométrage grimpe, réduis un peu la course ou ajoute de la nourriture et du repos, puis refais le point avec une <a href=\"/fr/semaine-decharge-tractions/\">semaine de décharge</a> si tu te sens à plat.</p>",
+      "faq": [
+        {
+          "q": "Faut-il faire les tractions avant ou après le cardio ?",
+          "a": "Avant, si les tractions sont ta priorité. L'effet de l'ordre est faible dans les études : la régularité compte davantage."
+        },
+        {
+          "q": "La course fait-elle perdre du muscle dans le dos ?",
+          "a": "Les recherches que nous avons lues ont montré que l'ajout d'endurance ne réduisait pas clairement la prise de muscle. Elles n'ont pas testé spécifiquement l'effet de la course sur les muscles du dos."
+        },
+        {
+          "q": "Peut-on faire des tractions les jours de course ?",
+          "a": "Oui. Si possible, espace-les de quelques heures, surtout si la force explosive compte pour toi."
+        },
+        {
+          "q": "Combien de jours par semaine peut-on faire les deux ?",
+          "a": "Beaucoup de gens gèrent deux ou trois jours de tractions et deux ou trois sorties. Commence plus bas et n'ajoute que si tu récupères."
+        },
+        {
+          "q": "Le vélo est-il meilleur que la course pour garder sa force ?",
+          "a": "Une méta-analyse plus ancienne a trouvé plus d'interférence avec la course ; une plus récente n'a trouvé aucune différence selon le type de cardio."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/programme-tractions/",
+          "title": "Programme de tractions : un plan de la semaine pour progresser"
+        },
+        {
+          "href": "/fr/tractions-frequence-entrainement/",
+          "title": "Combien de fois par semaine faire des tractions ? Fréquence, volume hebdomadaire et récupération"
+        },
+        {
+          "href": "/fr/repos-entre-series-tractions/",
+          "title": "Combien de temps se reposer entre les séries de tractions ?"
+        },
+        {
+          "href": "/fr/tractions-poids-du-corps/",
+          "title": "Tractions et poids du corps : pourquoi la force relative décide de tes répétitions"
+        },
+        {
+          "href": "/fr/tractions-matin-ou-soir/",
+          "title": "Tractions le matin ou le soir : quand les faire ?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Schumann M, et al. Compatibility of Concurrent Aerobic and Strength Training for Skeletal Muscle Size and Function. Sports Med, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34757594/"
+        },
+        {
+          "label": "Wilson JM, et al. Concurrent training: a meta-analysis examining interference of aerobic and resistance exercises. J Strength Cond Res, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22002517/"
+        },
+        {
+          "label": "Held S, et al. Maximizing Adaptations in Concurrent Training: An Umbrella Review of Meta-analyses. Sports Med, 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+        },
+        {
+          "label": "Eddens L, et al. The Role of Intra-Session Exercise Sequence in the Interference Effect: A Systematic Review with Meta-Analysis. Sports Med, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28917030/"
+        }
+      ]
+    }
+  }
+}

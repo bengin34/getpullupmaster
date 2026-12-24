@@ -1,0 +1,387 @@
+{
+  "slugs": {
+    "en": "pull-ups-after-a-break",
+    "de": "klimmzuege-nach-trainingspause",
+    "tr": "aradan-sonra-barfiks",
+    "es": "dominadas-despues-de-un-paron",
+    "fr": "reprendre-les-tractions-apres-une-pause"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "Pull-Ups After a Break: How to Get Your Reps Back",
+      "description": "Lost pull-ups after a break? What detraining and retraining studies show, how fast strength fades and a simple plan to rebuild your reps safely.",
+      "headline": "Getting your pull-ups back after a break",
+      "subtitle": "How much strength fades, how it returns and how to restart without overdoing it",
+      "read_time": "6 min read",
+      "lede": "You will likely have lost some reps, but usually not everything you built. Studies show strength falls when training stops and tends to come back with retraining, so restart below your old level and build up over a few weeks.",
+      "body_html": "<h2>How fast do you lose strength?</h2>\n<p>A meta-analysis of 103 studies found that stopping resistance training reduced maximal strength, submaximal strength and power, and that longer breaks meant larger losses. The drop was bigger in people over 65.<sup>[1]</sup></p>\n<p>The loss is gradual. A review of long breaks, more than four weeks, concluded that force production declines slowly and usually stays above untrained values for a very long time.<sup>[2]</sup></p>\n<p>Pull-ups add two complications the studies do not cover. If your body weight went up during the break, each rep is heavier. And your grip and palms may have lost their tolerance before your back lost its strength.</p>\n\n<h2>Does muscle memory exist?</h2>\n<p>Retraining often goes well. In a study of untrained adults, one group trained 10 weeks, stopped for 10 weeks and trained 10 more. Strength and muscle size fell during the break, then came back quickly, and they finished at a similar level to a group that trained for 20 weeks without the break.<sup>[3]</sup></p>\n<p>The mechanism is less settled. In one study, muscle fibres kept the extra nuclei gained in training through 16 weeks off, but this did not clearly translate into faster gains in retraining.<sup>[4]</sup> In another, leg strength stayed partly elevated after 20 weeks off, while muscle size returned to baseline.<sup>[5]</sup> Neither study used pull-ups.</p>\n\n<h2>A simple return plan</h2>\n<p>This is a coaching template, not a tested protocol. Adjust it to the length of your break and how you feel.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Week</th><th>What to do</th><th>Effort</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>2 sessions: hangs, scapular pulls, 3 to 4 short sets</td><td>Leave at least 3 reps in reserve</td></tr>\n<tr><td>2</td><td>2 to 3 sessions, add a set</td><td>2 to 3 reps in reserve</td></tr>\n<tr><td>3</td><td>Return to your normal frequency</td><td>1 to 2 reps in reserve</td></tr>\n<tr><td>4</td><td>Retest your max when fresh</td><td>One clean set</td></tr>\n</tbody></table></div>\n\n<h2>How long was your break?</h2>\n<p>There are no tested cut-offs for pull-ups, so treat this as a coaching guide:</p>\n<ul>\n<li><strong>Up to two weeks:</strong> warm up well, do one lighter session, then carry on.</li>\n<li><strong>A few weeks to three months:</strong> follow the four-week plan above.</li>\n<li><strong>Longer than that:</strong> stretch each week of the plan to two, and retest only when the sessions feel normal.</li>\n</ul>\n<p>Write down your first session. Comparing week three with week one tells you more than comparing it with your best month a year ago.</p>\n\n<h2>How to start if you cannot do one anymore</h2>\n<p>Go back one step, not to zero. Use <a href=\"/negative-pull-ups/\">negative pull-ups</a> gently, <a href=\"/inverted-rows-pull-ups/\">inverted rows</a> or band help, and <a href=\"/scapular-pull-ups-how-to/\">scapular pull-ups</a>. Keep negatives few at first: unfamiliar lowering work is what tends to make you <a href=\"/sore-after-pull-ups/\">sore</a>.</p>\n\n<h2>Mistakes to avoid</h2>\n<ul>\n<li>Testing your old max on day one.</li>\n<li>Doing your old weekly volume in the first week.</li>\n<li>Ignoring elbow or shoulder pain because you \"used to do more\".</li>\n<li>Adding weight before your bodyweight reps are clean again.</li>\n</ul>\n<p>If your break was caused by injury, surgery or illness, get clearance and a rehab plan from a clinician. This article is about ordinary time off.</p>\n\n<h2>What to expect in the first sessions back</h2>\n<p>This is practical guidance rather than study results. The movement itself often feels familiar before the reps come back, which makes it tempting to push early. Three things tend to set the limit:</p>\n<p><strong>Hands.</strong> Skin that has lost its calluses can get sore or tear. Keep early sets short and see <a href=\"/pull-up-calluses-hand-care/\">hand care for the bar</a>.</p>\n<p><strong>Elbows and shoulders.</strong> They may complain a day or two after a session that felt easy. Vary your grip and add volume one step at a time.</p>\n<p><strong>Technique.</strong> Start each rep from a controlled hang and stop the set when your form changes. A short, clean set is a better baseline than a grinding one.</p>\n\n<h2>How to keep reps during the next break</h2>\n<p>You do not need your full plan to hold on to strength. The detraining review found that reduced training limits losses if intensity is kept, even with much less volume.<sup>[2]</sup> In practice, one or two short sessions a week with a few hard sets is worth doing when life gets busy. A planned <a href=\"/deload-week-pull-ups/\">deload week</a> is a different thing and not a break you need to recover from.</p>",
+      "faq": [
+        {
+          "q": "How long does it take to get pull-ups back?",
+          "a": "There is no tested figure for pull-ups. In a study with 10 weeks off, strength and size came back quickly during retraining. Judge by your own log."
+        },
+        {
+          "q": "Do you lose pull-up strength in two weeks?",
+          "a": "Losses depend on the length of the break, and strength tends to fade slowly. Expect the first session to feel harder, then test after a few sessions."
+        },
+        {
+          "q": "Why did I lose reps so quickly?",
+          "a": "Body weight, grip, sleep and simple lack of practice can all lower your rep count, not only lost muscle."
+        },
+        {
+          "q": "Should I start with negatives after a break?",
+          "a": "A few controlled ones are fine. Too many at once can leave you very sore, so build up."
+        },
+        {
+          "q": "How often should I train when restarting?",
+          "a": "Two sessions in the first week is a sensible start, then return to your usual frequency if joints and soreness allow."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bosquet L, et al. Effect of training cessation on muscular performance: a meta-analysis. Scand J Med Sci Sports, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+        },
+        {
+          "label": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II. Sports Med, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999420/"
+        },
+        {
+          "label": "Halonen EJ, et al. Does Taking a Break Matter. Scand J Med Sci Sports, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39364857/"
+        },
+        {
+          "label": "Cumming KT, et al. Muscle memory in humans: evidence for myonuclear permanence. J Physiol, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+        },
+        {
+          "label": "Psilander N, et al. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number. J Appl Physiol, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30991013/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/max-pull-up-test/",
+          "title": "Max pull-up test: how to test your reps reliably"
+        },
+        {
+          "href": "/negative-pull-ups/",
+          "title": "Negative pull-ups: how eccentric training builds your first pull-up"
+        },
+        {
+          "href": "/how-often-to-do-pull-ups/",
+          "title": "How often should you do pull-ups? Frequency, weekly volume and recovery"
+        },
+        {
+          "href": "/sore-after-pull-ups/",
+          "title": "Sore after pull-ups: how long it lasts, whether to train and when to worry"
+        },
+        {
+          "href": "/deload-week-pull-ups/",
+          "title": "Pull-up deload week: when and how to back off"
+        }
+      ]
+    },
+    "de": {
+      "title": "Klimmzüge nach Trainingspause: So kommst du zurück",
+      "description": "Klimmzüge nach Trainingspause: Was Studien zu Kraftverlust und Wiedereinstieg zeigen, wie schnell Kraft nachlässt und wie du sicher wieder aufbaust.",
+      "headline": "Klimmzüge nach der Trainingspause wieder aufbauen",
+      "subtitle": "Wie viel Kraft verloren geht, wie sie zurückkommt und wie du neu startest, ohne zu übertreiben",
+      "read_time": "6 Min. Lesezeit",
+      "lede": "Ein paar Wiederholungen wirst du wahrscheinlich verloren haben, aber meist nicht alles, was du aufgebaut hast. Studien zeigen, dass die Kraft sinkt, wenn das Training aufhört, und mit erneutem Training tendenziell zurückkommt. Starte also unter deinem alten Niveau und steigere dich über ein paar Wochen.",
+      "body_html": "<h2>Wie schnell verlierst du Kraft?</h2>\n<p>Eine Meta-Analyse von 103 Studien ergab, dass das Absetzen des Krafttrainings die Maximalkraft, die submaximale Kraft und die Leistung (Power) verringerte und dass längere Pausen größere Verluste bedeuteten. Bei Menschen über 65 war der Rückgang stärker.<sup>[1]</sup></p>\n<p>Der Verlust kommt schleichend. Eine Übersichtsarbeit zu langen Pausen von mehr als vier Wochen kam zu dem Schluss, dass die Kraftentwicklung langsam abnimmt und meist sehr lange über dem untrainierten Niveau bleibt.<sup>[2]</sup></p>\n<p>Bei Klimmzügen kommen zwei Probleme dazu, die die Studien nicht abdecken. Wenn du in der Pause zugenommen hast, ist jede Wiederholung schwerer. Und Griff und Handflächen haben ihre Belastbarkeit vielleicht schon verloren, bevor dein Rücken an Kraft verloren hat.</p>\n\n<h2>Gibt es das Muskelgedächtnis?</h2>\n<p>Der Wiedereinstieg läuft oft gut. In einer Studie mit untrainierten Erwachsenen trainierte eine Gruppe 10 Wochen, pausierte 10 Wochen und trainierte dann weitere 10 Wochen. Kraft und Muskelgröße sanken in der Pause, kamen dann schnell zurück, und am Ende lag die Gruppe auf ähnlichem Niveau wie eine, die 20 Wochen ohne Pause trainiert hatte.<sup>[3]</sup></p>\n<p>Der Mechanismus ist weniger geklärt. In einer Studie behielten Muskelfasern die im Training gewonnenen zusätzlichen Zellkerne über 16 Wochen Pause, was aber nicht eindeutig zu schnelleren Zuwächsen beim Wiedereinstieg führte.<sup>[4]</sup> In einer anderen blieb die Beinkraft nach 20 Wochen Pause teilweise erhöht, während die Muskelgröße auf den Ausgangswert zurückging.<sup>[5]</sup> Keine der beiden Studien untersuchte Klimmzüge.</p>\n\n<h2>Ein einfacher Plan für den Wiedereinstieg</h2>\n<p>Das ist eine Vorlage aus der Trainingspraxis, kein getestetes Protokoll. Passe sie an die Länge deiner Pause und dein Befinden an.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Woche</th><th>Was du machst</th><th>Anstrengung</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>2 Einheiten: Hängen, Scapula-Pulls, 3 bis 4 kurze Sätze</td><td>Mindestens 3 Wiederholungen in Reserve</td></tr>\n<tr><td>2</td><td>2 bis 3 Einheiten, einen Satz mehr</td><td>2 bis 3 Wiederholungen in Reserve</td></tr>\n<tr><td>3</td><td>Zurück zu deiner normalen Häufigkeit</td><td>1 bis 2 Wiederholungen in Reserve</td></tr>\n<tr><td>4</td><td>Maximum erneut testen, wenn du frisch bist</td><td>Ein sauberer Satz</td></tr>\n</tbody></table></div>\n\n<h2>Wie lang war deine Pause?</h2>\n<p>Für Klimmzüge gibt es keine getesteten Grenzwerte, sieh das also als Orientierung aus der Praxis:</p>\n<ul>\n<li><strong>Bis zu zwei Wochen:</strong> gut aufwärmen, eine leichtere Einheit machen, dann normal weiter.</li>\n<li><strong>Ein paar Wochen bis drei Monate:</strong> dem Vier-Wochen-Plan oben folgen.</li>\n<li><strong>Länger als das:</strong> jede Woche des Plans auf zwei strecken und erst neu testen, wenn sich die Einheiten normal anfühlen.</li>\n</ul>\n<p>Schreib deine erste Einheit auf. Der Vergleich von Woche drei mit Woche eins sagt dir mehr als der Vergleich mit deinem besten Monat vor einem Jahr.</p>\n\n<h2>So startest du, wenn du keinen mehr schaffst</h2>\n<p>Geh einen Schritt zurück, nicht auf null. Nutze vorsichtig <a href=\"/de/negative-klimmzuege/\">Negativ-Klimmzüge</a>, <a href=\"/de/umgekehrtes-rudern-klimmzug/\">Inverted Rows</a> oder ein Band und <a href=\"/de/scapula-pull-ups-anleitung/\">Scapula Pull-ups</a>. Mach anfangs nur wenige Negative: Ungewohnte Absenkarbeit ist das, was tendenziell <a href=\"/de/muskelkater-klimmzug/\">Muskelkater</a> macht.</p>\n\n<h2>Diese Fehler solltest du vermeiden</h2>\n<ul>\n<li>Am ersten Tag dein altes Maximum testen.</li>\n<li>In der ersten Woche dein altes Wochenvolumen absolvieren.</li>\n<li>Schmerzen an Ellbogen oder Schulter ignorieren, weil du „früher mehr geschafft“ hast.</li>\n<li>Zusatzgewicht nehmen, bevor die Wiederholungen mit Körpergewicht wieder sauber sind.</li>\n</ul>\n<p>Wenn deine Pause durch eine Verletzung, Operation oder Krankheit kam, hol dir ärztliche Freigabe und einen Reha-Plan. In diesem Artikel geht es um ganz normale Auszeiten.</p>\n\n<h2>Was dich in den ersten Einheiten erwartet</h2>\n<p>Das sind Praxistipps, keine Studienergebnisse. Die Bewegung fühlt sich oft schon wieder vertraut an, bevor die Wiederholungen zurück sind, und das verleitet dazu, früh Gas zu geben. Drei Dinge setzen meist die Grenze:</p>\n<p><strong>Hände.</strong> Haut, die ihre Hornhaut verloren hat, wird leicht wund oder reißt. Halte die ersten Sätze kurz und lies die Tipps zur <a href=\"/de/klimmzug-hornhaut-handpflege/\">Handpflege an der Stange</a>.</p>\n<p><strong>Ellbogen und Schultern.</strong> Sie melden sich manchmal erst ein, zwei Tage nach einer Einheit, die sich leicht angefühlt hat. Wechsle den Griff und steigere den Umfang Schritt für Schritt.</p>\n<p><strong>Technik.</strong> Starte jede Wiederholung aus einem kontrollierten Hang und beende den Satz, wenn die Form nachlässt. Ein kurzer, sauberer Satz ist der bessere Ausgangswert als ein erzwungener.</p>\n\n<h2>So behältst du deine Wiederholungen in der nächsten Pause</h2>\n<p>Du brauchst nicht deinen vollen Plan, um die Kraft zu halten. Die Übersichtsarbeit zum Trainingsabbau ergab, dass reduziertes Training die Verluste begrenzt, wenn die Intensität erhalten bleibt, selbst bei deutlich weniger Umfang.<sup>[2]</sup> In der Praxis lohnen sich ein oder zwei kurze Einheiten pro Woche mit ein paar harten Sätzen, wenn es im Alltag stressig wird. Eine geplante <a href=\"/de/klimmzug-deload-woche/\">Deload-Woche</a> ist etwas anderes und keine Pause, von der du dich erholen musst.</p>",
+      "faq": [
+        {
+          "q": "Wie lange dauert es, bis die Klimmzüge wieder da sind?",
+          "a": "Für Klimmzüge gibt es keinen getesteten Wert. In einer Studie mit 10 Wochen Pause kamen Kraft und Muskelgröße beim erneuten Training schnell zurück. Orientiere dich an deinem eigenen Trainingstagebuch."
+        },
+        {
+          "q": "Verliert man in zwei Wochen Klimmzugkraft?",
+          "a": "Die Verluste hängen von der Länge der Pause ab, und Kraft lässt eher langsam nach. Rechne damit, dass sich die erste Einheit schwerer anfühlt, und teste nach ein paar Einheiten."
+        },
+        {
+          "q": "Warum habe ich so schnell Wiederholungen verloren?",
+          "a": "Körpergewicht, Griffkraft, Schlaf und schlicht fehlende Übung können deine Wiederholungszahl senken, nicht nur verlorene Muskeln."
+        },
+        {
+          "q": "Sollte ich nach einer Pause mit Negativ-Klimmzügen anfangen?",
+          "a": "Ein paar kontrollierte sind in Ordnung. Zu viele auf einmal können starken Muskelkater machen, also steigere dich langsam."
+        },
+        {
+          "q": "Wie oft sollte ich beim Wiedereinstieg trainieren?",
+          "a": "Zwei Einheiten in der ersten Woche sind ein sinnvoller Start. Danach kehrst du zu deiner gewohnten Häufigkeit zurück, wenn Gelenke und Muskelkater es zulassen."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/klimmzug-maximaltest/",
+          "title": "Klimmzug-Maximaltest: So testest du deine Wiederholungen zuverlässig"
+        },
+        {
+          "href": "/de/negative-klimmzuege/",
+          "title": "Negative Klimmzüge: So baut exzentrisches Training deinen ersten Klimmzug auf"
+        },
+        {
+          "href": "/de/klimmzuege-wie-oft-trainieren/",
+          "title": "Wie oft solltest du Klimmzüge trainieren? Frequenz, Wochenvolumen und Erholung"
+        },
+        {
+          "href": "/de/muskelkater-klimmzug/",
+          "title": "Muskelkater nach Klimmzügen: wie lange er dauert, ob du trainieren darfst und wann du aufpassen solltest"
+        },
+        {
+          "href": "/de/klimmzug-deload-woche/",
+          "title": "Klimmzug-Deload-Woche: Wann und wie du runterfährst"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bosquet L, et al. Effect of training cessation on muscular performance: a meta-analysis. Scand J Med Sci Sports, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+        },
+        {
+          "label": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II. Sports Med, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999420/"
+        },
+        {
+          "label": "Halonen EJ, et al. Does Taking a Break Matter. Scand J Med Sci Sports, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39364857/"
+        },
+        {
+          "label": "Cumming KT, et al. Muscle memory in humans: evidence for myonuclear permanence. J Physiol, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+        },
+        {
+          "label": "Psilander N, et al. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number. J Appl Physiol, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30991013/"
+        }
+      ]
+    },
+    "tr": {
+      "title": "Aradan Sonra Barfiks: Tekrarlarını Nasıl Geri Kazanırsın",
+      "description": "Aradan sonra barfiks çekemiyor musun? Antrenmanı bırakma ve yeniden başlama araştırmaları, kuvvetin ne hızla azaldığı ve güvenli bir dönüş planı.",
+      "headline": "Aradan sonra barfiks: eski formuna dönüş",
+      "subtitle": "Kuvvetin ne kadarı gider, nasıl geri gelir ve abartmadan nasıl yeniden başlanır",
+      "read_time": "6 dk okuma",
+      "lede": "Muhtemelen birkaç tekrar kaybetmişsindir, ama genellikle kazandığın her şeyi değil. Araştırmalar, antrenman bırakılınca kuvvetin düştüğünü ve yeniden antrenmanla geri gelme eğiliminde olduğunu gösteriyor. O yüzden eski seviyenin altından başla ve birkaç haftada yüksel.",
+      "body_html": "<h2>Kuvvet ne kadar hızlı kaybedilir?</h2>\n<p>103 çalışmalık bir meta-analiz, direnç antrenmanını bırakmanın maksimal kuvveti, submaksimal kuvveti ve gücü azalttığını, araların uzadıkça kayıpların büyüdüğünü buldu. Düşüş 65 yaş üstünde daha büyüktü.<sup>[1]</sup></p>\n<p>Kayıp kademelidir. Dört haftadan uzun araları inceleyen bir derleme, kuvvet üretiminin yavaş azaldığı ve genellikle çok uzun süre antrenmansız değerlerin üzerinde kaldığı sonucuna vardı.<sup>[2]</sup></p>\n<p>Barfiks, çalışmaların kapsamadığı iki zorluk ekler. Ara sırasında kilo aldıysan her tekrar daha ağırdır. Ayrıca sırtın gücünü kaybetmeden önce kavraman ve avuçların dayanıklılığını yitirmiş olabilir.</p>\n\n<h2>Kas hafızası diye bir şey var mı?</h2>\n<p>Yeniden başlamak çoğu zaman iyi gider. Antrenmansız yetişkinlerle yapılan bir çalışmada bir grup 10 hafta antrenman yaptı, 10 hafta ara verdi ve 10 hafta daha çalıştı. Kuvvet ve kas büyüklüğü arada düştü, sonra hızla geri geldi ve grup, 20 hafta ara vermeden çalışan grupla benzer seviyede bitirdi.<sup>[3]</sup></p>\n<p>Mekanizma ise daha tartışmalı. Bir çalışmada kas lifleri, antrenmanda kazanılan ek çekirdekleri 16 haftalık ara boyunca korudu, ama bu yeniden antrenmanda açıkça daha hızlı kazanıma dönüşmedi.<sup>[4]</sup> Bir başkasında 20 haftalık aradan sonra bacak kuvveti kısmen yüksek kalırken kas büyüklüğü başlangıç düzeyine döndü.<sup>[5]</sup> İki çalışmada da barfiks kullanılmadı.</p>\n\n<h2>Basit bir dönüş planı</h2>\n<p>Bu bir antrenörlük şablonu, test edilmiş bir protokol değil. Aranın uzunluğuna ve nasıl hissettiğine göre uyarla.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Hafta</th><th>Ne yapacaksın</th><th>Efor</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>2 antrenman: asılma, kürek kemiği çekişi, 3 ila 4 kısa set</td><td>En az 3 tekrar cebinde kalsın</td></tr>\n<tr><td>2</td><td>2 ila 3 antrenman, bir set ekle</td><td>2 ila 3 tekrar cebinde</td></tr>\n<tr><td>3</td><td>Normal antrenman sıklığına dön</td><td>1 ila 2 tekrar cebinde</td></tr>\n<tr><td>4</td><td>Dinçken maksimumunu yeniden test et</td><td>Tek temiz set</td></tr>\n</tbody></table></div>\n\n<h2>Ne kadar ara verdin?</h2>\n<p>Barfiks için test edilmiş sınırlar yok; bunu bir antrenörlük rehberi olarak gör:</p>\n<ul>\n<li><strong>İki haftaya kadar:</strong> iyice ısın, daha hafif bir antrenman yap, sonra devam et.</li>\n<li><strong>Birkaç haftadan üç aya:</strong> yukarıdaki dört haftalık planı uygula.</li>\n<li><strong>Daha uzunsa:</strong> planın her haftasını iki haftaya yay ve ancak antrenmanlar normal hissettirmeye başlayınca yeniden test et.</li>\n</ul>\n<p>İlk antrenmanını not al. Üçüncü haftayı birinci haftayla karşılaştırmak, bir yıl önceki en iyi ayınla karşılaştırmaktan daha çok şey söyler.</p>\n\n<h2>Artık bir tane bile çekemiyorsan nasıl başlarsın?</h2>\n<p>Sıfıra değil, bir adım geriye dön. Yumuşak bir şekilde <a href=\"/tr/negatif-barfiks/\">negatif barfiks</a>, <a href=\"/tr/australian-pull-up-barfiks/\">ters kürek çekişi</a> veya direnç bandı desteği ve <a href=\"/tr/skapular-barfiks-nasil-yapilir/\">kürek kemiği barfiksi</a> kullan. Başta negatifleri az tut: alışık olmadığın indirme çalışması genellikle <a href=\"/tr/barfiks-sonrasi-kas-agrisi/\">kas ağrısı</a> yapan şeydir.</p>\n\n<h2>Kaçınman gereken hatalar</h2>\n<ul>\n<li>İlk gün eski maksimumunu denemek.</li>\n<li>İlk hafta eski haftalık hacmini yapmak.</li>\n<li>\"Eskiden daha fazlasını yapardım\" diye dirsek veya omuz ağrısını görmezden gelmek.</li>\n<li>Vücut ağırlığı tekrarların yeniden temiz olmadan ağırlık eklemek.</li>\n</ul>\n<p>Aran sakatlık, ameliyat veya hastalık yüzündense bir sağlık uzmanından onay ve rehabilitasyon planı al. Bu yazı sıradan aralarla ilgili.</p>\n\n<h2>İlk antrenmanlarda seni ne bekler?</h2>\n<p>Bunlar araştırma sonucu değil, pratik önerilerdir. Hareket çoğu zaman tekrarlar geri gelmeden önce tanıdık hissettirir ve bu da erkenden yüklenmeye iter. Sınırı genellikle üç şey belirler:</p>\n<p><strong>Eller.</strong> Nasırı kaybolmuş deri kolayca acıyabilir ya da yırtılabilir. İlk setleri kısa tut ve <a href=\"/tr/barfiks-nasir-el-bakimi/\">barfiks için el bakımı</a> yazısına bak.</p>\n<p><strong>Dirsekler ve omuzlar.</strong> Kolay geçmiş gibi görünen bir antrenmandan bir iki gün sonra ses verebilirler. Tutuşunu değiştir ve hacmi adım adım artır.</p>\n<p><strong>Teknik.</strong> Her tekrara kontrollü bir asılıştan başla ve formun bozulduğunda seti bitir. Kısa ve temiz bir set, zorlanarak bitirilen bir setten daha iyi bir başlangıç ölçüsüdür.</p>\n\n<h2>Bir sonraki arada tekrarlarını nasıl korursun?</h2>\n<p>Kuvvetini korumak için tam planına ihtiyacın yok. Antrenmanı bırakma derlemesi, yoğunluk korunursa azaltılmış antrenmanın, hacim çok daha düşük olsa bile kayıpları sınırladığını buldu.<sup>[2]</sup> Pratikte, hayat yoğunlaştığında haftada birkaç zorlu setten oluşan bir iki kısa antrenman yapmaya değer. Planlı bir <a href=\"/tr/barfiks-deload-haftasi/\">deload (yük azaltma) haftası</a> ise farklı bir şeydir; toparlanman gereken bir ara değildir.</p>",
+      "faq": [
+        {
+          "q": "Barfiks tekrarları ne kadar sürede geri gelir?",
+          "a": "Barfiks için test edilmiş bir süre yok. 10 haftalık aralı bir çalışmada kuvvet ve kas büyüklüğü yeniden antrenmanda hızla geri geldi. Kendi kaydına bakarak değerlendir."
+        },
+        {
+          "q": "İki haftada barfiks gücü kaybolur mu?",
+          "a": "Kayıplar aranın uzunluğuna bağlı ve kuvvet yavaş azalma eğiliminde. İlk antrenmanın daha zor gelmesini bekle, birkaç antrenmandan sonra test et."
+        },
+        {
+          "q": "Tekrarlarım neden bu kadar çabuk düştü?",
+          "a": "Sadece kaybedilen kas değil; vücut ağırlığı, kavrama, uyku ve basitçe pratik eksikliği de tekrar sayını düşürebilir."
+        },
+        {
+          "q": "Aradan sonra negatif barfiksle mi başlamalıyım?",
+          "a": "Birkaç kontrollü tekrar uygundur. Bir anda çok fazlası ciddi kas ağrısı yapabilir; kademeli artır."
+        },
+        {
+          "q": "Yeniden başlarken ne sıklıkta antrenman yapmalıyım?",
+          "a": "İlk hafta iki antrenman mantıklı bir başlangıç; sonra eklemlerin ve kas ağrın izin veriyorsa normal sıklığına dön."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/maksimum-barfiks-testi/",
+          "title": "Maksimum barfiks testi: Tekrarlarını güvenilir ölç"
+        },
+        {
+          "href": "/tr/negatif-barfiks/",
+          "title": "Negatif barfiks: eksantrik antrenman ilk barfiksini nasıl kurar"
+        },
+        {
+          "href": "/tr/haftada-kac-gun-barfiks/",
+          "title": "Haftada kaç gün barfiks yapmalısın? Sıklık, haftalık hacim ve toparlanma"
+        },
+        {
+          "href": "/tr/barfiks-sonrasi-kas-agrisi/",
+          "title": "Barfiks sonrası kas ağrısı: ne kadar sürer, antrenman yapmalı mısın, ne zaman endişelenmeli"
+        },
+        {
+          "href": "/tr/barfiks-deload-haftasi/",
+          "title": "Barfiks deload haftası: Ne zaman ve nasıl hafifletilir?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bosquet L, et al. Effect of training cessation on muscular performance: a meta-analysis. Scand J Med Sci Sports, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+        },
+        {
+          "label": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II. Sports Med, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999420/"
+        },
+        {
+          "label": "Halonen EJ, et al. Does Taking a Break Matter. Scand J Med Sci Sports, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39364857/"
+        },
+        {
+          "label": "Cumming KT, et al. Muscle memory in humans: evidence for myonuclear permanence. J Physiol, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+        },
+        {
+          "label": "Psilander N, et al. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number. J Appl Physiol, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30991013/"
+        }
+      ]
+    },
+    "es": {
+      "title": "Volver a hacer dominadas después de un parón",
+      "description": "Cómo volver a hacer dominadas después de un parón: qué dicen los estudios sobre pérdida y recuperación de fuerza, y un plan sencillo para retomarlas.",
+      "headline": "Cómo volver a hacer dominadas después de un parón",
+      "subtitle": "Cuánta fuerza se pierde, cómo vuelve y cómo retomar sin pasarte",
+      "read_time": "6 min de lectura",
+      "lede": "Es probable que hayas perdido algunas repeticiones, pero normalmente no todo lo que habías ganado. Los estudios muestran que la fuerza baja al dejar de entrenar y tiende a volver al retomar, así que empieza por debajo de tu nivel anterior y sube durante unas semanas.",
+      "body_html": "<h2>¿A qué velocidad se pierde la fuerza?</h2>\n<p>Un metaanálisis de 103 estudios halló que dejar el entrenamiento de fuerza reducía la fuerza máxima, la fuerza submáxima y la potencia, y que las pausas más largas suponían mayores pérdidas. La caída fue mayor en personas de más de 65 años.<sup>[1]</sup></p>\n<p>La pérdida es gradual. Una revisión sobre pausas largas, de más de cuatro semanas, concluyó que la producción de fuerza disminuye lentamente y suele mantenerse por encima de los valores de una persona no entrenada durante mucho tiempo.<sup>[2]</sup></p>\n<p>Las dominadas añaden dos complicaciones que los estudios no contemplan. Si tu peso corporal subió durante el parón, cada repetición pesa más. Y puede que tu agarre y las palmas hayan perdido tolerancia antes de que tu espalda perdiera fuerza.</p>\n\n<h2>¿Existe la memoria muscular?</h2>\n<p>El reentrenamiento suele ir bien. En un estudio con adultos no entrenados, un grupo entrenó 10 semanas, paró 10 semanas y entrenó otras 10. La fuerza y el tamaño muscular bajaron durante la pausa, luego volvieron rápido, y terminaron a un nivel similar al de un grupo que entrenó 20 semanas sin parar.<sup>[3]</sup></p>\n<p>El mecanismo está menos claro. En un estudio, las fibras musculares conservaron los núcleos extra ganados con el entrenamiento durante 16 semanas de parón, pero esto no se tradujo claramente en ganancias más rápidas al reentrenar.<sup>[4]</sup> En otro, la fuerza de las piernas seguía parcialmente elevada tras 20 semanas de parón, mientras que el tamaño muscular había vuelto al punto de partida.<sup>[5]</sup> Ninguno de los dos usó dominadas.</p>\n\n<h2>Un plan sencillo de regreso</h2>\n<p>Es una plantilla de entrenamiento, no un protocolo probado. Ajústala según la duración de tu parón y cómo te sientas.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Semana</th><th>Qué hacer</th><th>Esfuerzo</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>2 sesiones: colgarte, dominadas escapulares, de 3 a 4 series cortas</td><td>Deja al menos 3 repeticiones en reserva</td></tr>\n<tr><td>2</td><td>De 2 a 3 sesiones, añade una serie</td><td>2 a 3 repeticiones en reserva</td></tr>\n<tr><td>3</td><td>Vuelve a tu frecuencia habitual</td><td>1 a 2 repeticiones en reserva</td></tr>\n<tr><td>4</td><td>Repite tu test máximo estando descansado</td><td>Una serie limpia</td></tr>\n</tbody></table></div>\n\n<h2>¿Cuánto duró tu parón?</h2>\n<p>No hay límites comprobados para las dominadas, así que tómalo como una guía de entrenamiento:</p>\n<ul>\n<li><strong>Hasta dos semanas:</strong> calienta bien, haz una sesión más ligera y sigue con normalidad.</li>\n<li><strong>De unas semanas a tres meses:</strong> sigue el plan de cuatro semanas de arriba.</li>\n<li><strong>Más que eso:</strong> alarga cada semana del plan a dos, y repite el test solo cuando las sesiones se sientan normales.</li>\n</ul>\n<p>Anota tu primera sesión. Comparar la tercera semana con la primera te dice más que compararla con tu mejor mes de hace un año.</p>\n\n<h2>Cómo empezar si ya no puedes hacer ni una</h2>\n<p>Retrocede un paso, no hasta cero. Usa con suavidad las <a href=\"/es/dominadas-negativas/\">dominadas negativas</a>, el <a href=\"/es/remo-invertido-dominadas/\">remo invertido</a> o la ayuda de una banda, y las <a href=\"/es/dominadas-escapulares-como-hacerlas/\">dominadas escapulares</a>. Al principio haz pocas negativas: el trabajo de bajada al que no estás acostumbrado es el que suele <a href=\"/es/agujetas-dominadas/\">dejarte con agujetas</a>.</p>\n\n<h2>Errores que conviene evitar</h2>\n<ul>\n<li>Probar tu antiguo máximo el primer día.</li>\n<li>Hacer tu antiguo volumen semanal en la primera semana.</li>\n<li>Ignorar el dolor de codo u hombro porque «antes hacías más».</li>\n<li>Añadir peso antes de que las repeticiones con tu propio peso vuelvan a ser limpias.</li>\n</ul>\n<p>Si el parón se debió a una lesión, una cirugía o una enfermedad, pide el alta y un plan de rehabilitación a un profesional sanitario. Este artículo trata de las pausas normales.</p>\n\n<h2>Qué esperar en las primeras sesiones</h2>\n<p>Esto es orientación práctica, no resultados de estudios. El movimiento suele resultar familiar antes de que vuelvan las repeticiones, y eso invita a apretar demasiado pronto. Tres cosas suelen marcar el límite:</p>\n<p><strong>Manos.</strong> La piel que ha perdido los callos se irrita o se abre con facilidad. Haz series cortas al principio y revisa el <a href=\"/es/callos-manos-dominadas/\">cuidado de las manos en la barra</a>.</p>\n<p><strong>Codos y hombros.</strong> Pueden quejarse uno o dos días después de una sesión que te pareció fácil. Cambia de agarre y sube el volumen paso a paso.</p>\n<p><strong>Técnica.</strong> Empieza cada repetición desde un colgado controlado y corta la serie cuando cambie la forma. Una serie corta y limpia es mejor referencia que una sufrida.</p>\n\n<h2>Cómo conservar repeticiones en la próxima pausa</h2>\n<p>No necesitas tu plan completo para mantener la fuerza. La revisión sobre desentrenamiento halló que entrenar menos limita las pérdidas si se mantiene la intensidad, incluso con mucho menos volumen.<sup>[2]</sup> En la práctica, cuando la vida se complica, merece la pena hacer una o dos sesiones cortas por semana con unas pocas series exigentes. Una <a href=\"/es/semana-descarga-dominadas/\">semana de descarga</a> planificada es otra cosa y no es un parón del que tengas que recuperarte.</p>",
+      "faq": [
+        {
+          "q": "¿Cuánto se tarda en volver a hacer las mismas dominadas?",
+          "a": "No hay una cifra comprobada para las dominadas. En un estudio con 10 semanas de parón, la fuerza y el tamaño volvieron rápido al reentrenar. Guíate por tu propio registro."
+        },
+        {
+          "q": "¿Se pierde fuerza en dominadas en dos semanas?",
+          "a": "Las pérdidas dependen de la duración de la pausa, y la fuerza tiende a bajar despacio. Cuenta con que la primera sesión se sienta más dura y haz el test tras unas cuantas sesiones."
+        },
+        {
+          "q": "¿Por qué perdí repeticiones tan rápido?",
+          "a": "El peso corporal, el agarre, el sueño y la simple falta de práctica pueden bajar tus repeticiones, no solo la pérdida de músculo."
+        },
+        {
+          "q": "¿Debo empezar con negativas después de un parón?",
+          "a": "Unas pocas controladas están bien. Demasiadas de golpe pueden dejarte con muchas agujetas, así que aumenta poco a poco."
+        },
+        {
+          "q": "¿Cada cuánto debo entrenar al retomar?",
+          "a": "Dos sesiones en la primera semana son un comienzo sensato; después vuelve a tu frecuencia habitual si las articulaciones y las agujetas lo permiten."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/test-maximo-dominadas/",
+          "title": "Test de máximo de dominadas: cómo medir tus repeticiones con fiabilidad"
+        },
+        {
+          "href": "/es/dominadas-negativas/",
+          "title": "Dominadas negativas: cómo el trabajo excéntrico construye tu primera dominada"
+        },
+        {
+          "href": "/es/cuantas-veces-entrenar-dominadas/",
+          "title": "¿Cuántas veces a la semana entrenar dominadas? Frecuencia, volumen semanal y recuperación"
+        },
+        {
+          "href": "/es/agujetas-dominadas/",
+          "title": "Agujetas tras las dominadas: cuánto duran, si debes entrenar y cuándo preocuparte"
+        },
+        {
+          "href": "/es/semana-descarga-dominadas/",
+          "title": "Semana de descarga en dominadas: cuándo y cómo aflojar"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bosquet L, et al. Effect of training cessation on muscular performance: a meta-analysis. Scand J Med Sci Sports, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+        },
+        {
+          "label": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II. Sports Med, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999420/"
+        },
+        {
+          "label": "Halonen EJ, et al. Does Taking a Break Matter. Scand J Med Sci Sports, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39364857/"
+        },
+        {
+          "label": "Cumming KT, et al. Muscle memory in humans: evidence for myonuclear permanence. J Physiol, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+        },
+        {
+          "label": "Psilander N, et al. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number. J Appl Physiol, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30991013/"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Reprendre les tractions après une pause : retrouver ses reps",
+      "description": "Reprendre les tractions après une pause : ce que montrent les études sur le désentraînement, la vitesse de perte de force et un plan simple et prudent.",
+      "headline": "Reprendre les tractions après une pause",
+      "subtitle": "Combien de force se perd, comment elle revient et comment redémarrer sans en faire trop",
+      "read_time": "6 min de lecture",
+      "lede": "Tu as sans doute perdu quelques répétitions, mais en général pas tout ce que tu avais construit. Les études montrent que la force baisse quand l'entraînement s'arrête et tend à revenir avec la reprise : redémarre sous ton ancien niveau et remonte sur quelques semaines.",
+      "body_html": "<h2>À quelle vitesse perd-on de la force ?</h2>\n<p>Une méta-analyse de 103 études a montré que l'arrêt de la musculation réduisait la force maximale, la force sous-maximale et la puissance, et que les pauses plus longues entraînaient des pertes plus importantes. La baisse était plus marquée après 65 ans.<sup>[1]</sup></p>\n<p>La perte est progressive. Une revue sur les longues pauses, de plus de quatre semaines, a conclu que la production de force décline lentement et reste généralement au-dessus du niveau non entraîné pendant très longtemps.<sup>[2]</sup></p>\n<p>Les tractions ajoutent deux complications que les études ne couvrent pas. Si ton poids a augmenté pendant la pause, chaque répétition est plus lourde. Et ta poigne comme tes paumes ont pu perdre leur tolérance avant que ton dos perde sa force.</p>\n\n<h2>La mémoire musculaire existe-t-elle ?</h2>\n<p>La reprise se passe souvent bien. Dans une étude sur des adultes non entraînés, un groupe s'est entraîné 10 semaines, a arrêté 10 semaines puis a repris 10 semaines. La force et le volume musculaire ont baissé pendant la pause, puis sont vite revenus, et ce groupe a terminé à un niveau proche de celui d'un groupe entraîné 20 semaines sans interruption.<sup>[3]</sup></p>\n<p>Le mécanisme est moins bien établi. Dans une étude, les fibres musculaires ont conservé pendant 16 semaines d'arrêt les noyaux supplémentaires acquis à l'entraînement, mais cela ne s'est pas clairement traduit par des progrès plus rapides à la reprise.<sup>[4]</sup> Dans une autre, la force des jambes restait en partie élevée après 20 semaines d'arrêt, alors que le volume musculaire était revenu à son point de départ.<sup>[5]</sup> Aucune des deux ne portait sur les tractions.</p>\n\n<h2>Un plan de reprise simple</h2>\n<p>C'est un modèle de coaching, pas un protocole testé. Adapte-le à la durée de ta pause et à tes sensations.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Semaine</th><th>Quoi faire</th><th>Effort</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>2 séances : suspensions, tractions scapulaires, 3 à 4 séries courtes</td><td>Garde au moins 3 répétitions en réserve</td></tr>\n<tr><td>2</td><td>2 à 3 séances, ajoute une série</td><td>2 à 3 répétitions en réserve</td></tr>\n<tr><td>3</td><td>Reviens à ta fréquence habituelle</td><td>1 à 2 répétitions en réserve</td></tr>\n<tr><td>4</td><td>Reteste ton max en étant frais</td><td>Une série propre</td></tr>\n</tbody></table></div>\n\n<h2>Combien de temps a duré ta pause ?</h2>\n<p>Il n'existe pas de seuils testés pour les tractions, prends donc ceci comme un repère de coaching :</p>\n<ul>\n<li><strong>Jusqu'à deux semaines :</strong> échauffe-toi bien, fais une séance plus légère, puis continue.</li>\n<li><strong>De quelques semaines à trois mois :</strong> suis le plan de quatre semaines ci-dessus.</li>\n<li><strong>Plus longtemps :</strong> fais durer chaque semaine du plan deux semaines, et ne reteste que lorsque les séances te semblent normales.</li>\n</ul>\n<p>Note ta première séance. Comparer la troisième semaine à la première t'en dira plus que la comparer à ton meilleur mois d'il y a un an.</p>\n\n<h2>Comment repartir si tu n'arrives plus à en faire une</h2>\n<p>Recule d'une étape, sans repartir de zéro. Utilise en douceur les <a href=\"/fr/tractions-negatives/\">tractions négatives</a>, le <a href=\"/fr/rowing-inverse-tractions/\">rowing inversé</a> ou l'aide d'un élastique, et les <a href=\"/fr/tractions-scapulaires-comment-faire/\">tractions scapulaires</a>. Fais peu de négatives au début : c'est le travail de descente inhabituel qui a tendance à donner des <a href=\"/fr/courbatures-tractions/\">courbatures</a>.</p>\n\n<h2>Les erreurs à éviter</h2>\n<ul>\n<li>Tester ton ancien max dès le premier jour.</li>\n<li>Reprendre ton ancien volume hebdomadaire dès la première semaine.</li>\n<li>Ignorer une douleur au coude ou à l'épaule parce que tu « en faisais plus avant ».</li>\n<li>Ajouter du lest avant que tes répétitions au poids du corps soient à nouveau propres.</li>\n</ul>\n<p>Si ta pause est due à une blessure, une opération ou une maladie, demande le feu vert et un programme de rééducation à un professionnel de santé. Cet article concerne les interruptions ordinaires.</p>\n\n<h2>À quoi t'attendre lors des premières séances</h2>\n<p>Il s'agit de conseils pratiques, pas de résultats d'études. Le mouvement redevient souvent familier avant que les répétitions reviennent, ce qui pousse à forcer trop tôt. Trois choses fixent généralement la limite :</p>\n<p><strong>Les mains.</strong> Une peau qui a perdu sa corne s'irrite ou se déchire facilement. Fais des séries courtes au début et consulte les <a href=\"/fr/callosites-mains-tractions/\">soins des mains à la barre</a>.</p>\n<p><strong>Les coudes et les épaules.</strong> Ils peuvent se manifester un ou deux jours après une séance qui semblait facile. Varie ta prise et augmente le volume par étapes.</p>\n<p><strong>La technique.</strong> Commence chaque répétition en suspension contrôlée et arrête la série quand la forme se dégrade. Une série courte et propre est un meilleur repère qu'une série arrachée.</p>\n\n<h2>Comment garder tes répétitions pendant la prochaine pause</h2>\n<p>Tu n'as pas besoin de ton programme complet pour conserver ta force. La revue sur le désentraînement a montré qu'un entraînement réduit limite les pertes si l'intensité est maintenue, même avec beaucoup moins de volume.<sup>[2]</sup> En pratique, une ou deux séances courtes par semaine avec quelques séries difficiles valent la peine quand la vie s'accélère. Une <a href=\"/fr/semaine-decharge-tractions/\">semaine de décharge</a> planifiée, c'est autre chose : ce n'est pas une pause dont il faut se remettre.</p>",
+      "faq": [
+        {
+          "q": "Combien de temps faut-il pour retrouver ses tractions ?",
+          "a": "Il n'existe pas de chiffre testé pour les tractions. Dans une étude avec 10 semaines d'arrêt, la force et le volume sont vite revenus à la reprise. Fie-toi à ton propre carnet."
+        },
+        {
+          "q": "Perd-on de la force aux tractions en deux semaines ?",
+          "a": "Les pertes dépendent de la durée de la pause, et la force tend à diminuer lentement. Attends-toi à une première séance plus dure, puis teste-toi après quelques séances."
+        },
+        {
+          "q": "Pourquoi ai-je perdu des répétitions aussi vite ?",
+          "a": "Le poids du corps, la poigne, le sommeil et le simple manque de pratique peuvent tous faire baisser ton nombre de répétitions, pas seulement la perte de muscle."
+        },
+        {
+          "q": "Faut-il commencer par des négatives après une pause ?",
+          "a": "Quelques-unes bien contrôlées, c'est très bien. Trop d'un coup peuvent te laisser de fortes courbatures : augmente progressivement."
+        },
+        {
+          "q": "À quelle fréquence s'entraîner à la reprise ?",
+          "a": "Deux séances la première semaine sont un début raisonnable, puis reviens à ta fréquence habituelle si tes articulations et tes courbatures le permettent."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/test-max-tractions/",
+          "title": "Test max de tractions : mesurer tes répétitions de façon fiable"
+        },
+        {
+          "href": "/fr/tractions-negatives/",
+          "title": "Tractions négatives : comment le travail excentrique construit ta première traction"
+        },
+        {
+          "href": "/fr/tractions-frequence-entrainement/",
+          "title": "Combien de fois par semaine faire des tractions ? Fréquence, volume hebdomadaire et récupération"
+        },
+        {
+          "href": "/fr/courbatures-tractions/",
+          "title": "Courbatures après les tractions : combien de temps, faut-il s'entraîner et quand s'inquiéter"
+        },
+        {
+          "href": "/fr/semaine-decharge-tractions/",
+          "title": "Semaine de décharge aux tractions : quand et comment lever le pied"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Bosquet L, et al. Effect of training cessation on muscular performance: a meta-analysis. Scand J Med Sci Sports, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23347054/"
+        },
+        {
+          "label": "Mujika I, Padilla S. Detraining: loss of training-induced physiological and performance adaptations. Part II. Sports Med, 2000",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10999420/"
+        },
+        {
+          "label": "Halonen EJ, et al. Does Taking a Break Matter. Scand J Med Sci Sports, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39364857/"
+        },
+        {
+          "label": "Cumming KT, et al. Muscle memory in humans: evidence for myonuclear permanence. J Physiol, 2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+        },
+        {
+          "label": "Psilander N, et al. Effects of training, detraining, and retraining on strength, hypertrophy, and myonuclear number. J Appl Physiol, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30991013/"
+        }
+      ]
+    }
+  }
+}

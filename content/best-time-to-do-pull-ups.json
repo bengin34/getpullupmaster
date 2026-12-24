@@ -1,0 +1,367 @@
+{
+  "slugs": {
+    "en": "best-time-to-do-pull-ups",
+    "de": "klimmzuege-morgens-oder-abends",
+    "tr": "barfiks-ne-zaman-cekilmeli",
+    "es": "dominadas-manana-o-tarde",
+    "fr": "tractions-matin-ou-soir"
+  },
+  "priority": "0.8",
+  "langs": {
+    "en": {
+      "title": "Best Time to Do Pull-Ups: Morning or Evening?",
+      "description": "Should you do pull-ups in the morning or evening? What research says about time of day, strength gains and warming up, plus how to choose.",
+      "headline": "What is the best time to do pull-ups?",
+      "subtitle": "Morning or evening: performance today and gains over weeks are different questions",
+      "read_time": "5 min read",
+      "lede": "The best time is the one you can keep. People are often a bit stronger later in the day, but in training studies, strength and muscle gains were similar for morning and evening lifting.",
+      "body_html": "<h2>Are you stronger in the evening?</h2>\n<p>Often, slightly. A meta-analysis of time-of-day studies found some evidence that handgrip strength peaks between about 14:00 and 21:00, with stronger evidence that jumping and sprint power are higher between 13:00 and 20:00.<sup>[1]</sup> A second review of training studies also found greater strength in the evening before training began.<sup>[2]</sup></p>\n<p>Neither tested pull-ups. Still, if your morning max is a rep below your evening max, that is not a sign that something is wrong.</p>\n\n<h2>Do evening pull-ups build more strength?</h2>\n<p>This is the more useful question. The review of 11 training studies found that strength gains were similar whether people trained in the morning or in the evening, and so were gains in muscle size.<sup>[2]</sup></p>\n<p>It also found that people who trained in the morning could close the gap: their morning strength rose to about the level of their evening strength. So if your goal or test happens in the morning, practising then makes sense.<sup>[2]</sup></p>\n\n<h2>Morning vs evening pull-ups</h2>\n<div class=\"table-scroll\"><table>\n<thead><tr><th></th><th>Morning</th><th>Evening</th></tr></thead>\n<tbody>\n<tr><td>How it may feel</td><td>Stiffer, maybe a rep short</td><td>Often a bit stronger</td></tr>\n<tr><td>Warm-up</td><td>Give it more time</td><td>Normal warm-up</td></tr>\n<tr><td>Consistency</td><td>Done before the day gets busy</td><td>Can be pushed aside by work or plans</td></tr>\n<tr><td>Long-term gains</td><td>Similar in studies</td><td>Similar in studies</td></tr>\n</tbody></table></div>\n<p>The rows on feel and consistency are practical observations, not study results.</p>\n\n<h2>Does a longer warm-up help in the morning?</h2>\n<p>Part of the daily difference follows body temperature. In a small study of eight trained men, adding a 20-minute general warm-up in the morning brought jump performance close to afternoon levels.<sup>[3]</sup> Another study of cycling sprints found that warming up helped at both times but did not remove the afternoon advantage in the first sprint.<sup>[4]</sup></p>\n<p>Neither used pull-ups. A sensible approach is a few minutes of general movement, shoulder circles, a couple of <a href=\"/scapular-pull-ups-how-to/\">scapular pull-ups</a> and one or two easy sets. Our <a href=\"/shoulder-warm-up-pull-ups/\">pull-up warm-up guide</a> shows a sequence.</p>\n\n<h2>A simple morning routine</h2>\n<p>If mornings are your only slot, this order keeps it short. It is a coaching suggestion, not a tested protocol:</p>\n<ul>\n<li>Three to five minutes of brisk walking, marching or jumping jacks.</li>\n<li>Arm circles and a few push-ups against a wall or counter.</li>\n<li>Two short hangs and a set of scapular pull-ups.</li>\n<li>One set at about half of your best, then your working sets.</li>\n</ul>\n<p>In the evening you can usually shorten the general part if you have been moving all day, but keep the easy first set.</p>\n\n<h2>What about pull-ups before bed?</h2>\n<p>We did not find a study on evening pull-ups and sleep, so we will not claim either way. If a hard late session leaves you wired, move it earlier. <a href=\"/sleep-and-pull-ups/\">Sleep matters for your training</a> more than the clock time of your sets.</p>\n\n<h2>Does timing matter for your first pull-up?</h2>\n<p>We found no study on beginners working towards a first pull-up at different times of day. The training research above points to the same answer for you as for anyone: regular practice matters, the hour much less.</p>\n<p>What does help is comparing like with like. If you track a hang time or a slow lowering, note when you did it. A better number on an evening after a morning test may only be the time of day, not progress. Judge progress across a few weeks of sessions at your usual hour.</p>\n<p>Also think about food and sleep around your slot. If you feel flat training before breakfast, try a small meal first or move the session, and see what your log says.</p>\n\n<h2>How to choose your time</h2>\n<ul>\n<li>Pick the slot you can repeat two or three days a week.</li>\n<li>Keep it similar from week to week so your log is comparable.</li>\n<li>Do your <a href=\"/max-pull-up-test/\">max test</a> at the same time of day each time.</li>\n<li>If you only have a doorway bar and two minutes, a few easy sets spread through the day is another option: see <a href=\"/grease-the-groove-pull-ups/\">grease the groove</a>.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Is it OK to do pull-ups first thing in the morning?",
+          "a": "Yes, for healthy people. Warm up first and do not judge yourself against your evening numbers."
+        },
+        {
+          "q": "Do evening workouts build more muscle?",
+          "a": "A meta-analysis of training studies found similar muscle growth for morning and evening resistance training."
+        },
+        {
+          "q": "Why can I do fewer pull-ups in the morning?",
+          "a": "Strength and power are often lower early in the day, partly linked to body temperature. A longer warm-up may narrow the gap."
+        },
+        {
+          "q": "Should I test my max in the morning or evening?",
+          "a": "Either, as long as you keep it the same. Comparing a morning test with an evening test adds noise."
+        },
+        {
+          "q": "Can I split pull-ups between morning and evening?",
+          "a": "Yes. Splitting your sets is a practical way to fit them in; the studies here compared one time against another, not split sessions."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knaier R, et al. Diurnal Variation in Maximum Endurance and Maximum Strength Performance: A Systematic Review and Meta-analysis. Med Sci Sports Exerc, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34431827/"
+        },
+        {
+          "label": "Grgic J, et al. The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength. Chronobiol Int, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30704301/"
+        },
+        {
+          "label": "Taylor K, et al. Warm-up affects diurnal variation in power output. Int J Sports Med, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305444/"
+        },
+        {
+          "label": "Carmo AAL, et al. Active warm-up and time-of-day effects on repeated-sprint performance. Eur J Appl Physiol, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36152058/"
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/shoulder-warm-up-pull-ups/",
+          "title": "Pull-up warm-up: shoulder and upper-back mobility for the overhead hang"
+        },
+        {
+          "href": "/how-often-to-do-pull-ups/",
+          "title": "How often should you do pull-ups? Frequency, weekly volume and recovery"
+        },
+        {
+          "href": "/max-pull-up-test/",
+          "title": "Max pull-up test: how to test your reps reliably"
+        },
+        {
+          "href": "/sleep-and-pull-ups/",
+          "title": "Sleep and pull-up strength: how rest affects your reps"
+        },
+        {
+          "href": "/pull-ups-before-or-after-running/",
+          "title": "Pull-ups and running: which should come first?"
+        }
+      ]
+    },
+    "de": {
+      "title": "Klimmzüge morgens oder abends: Was ist besser?",
+      "description": "Klimmzüge morgens oder abends? Was die Forschung zu Tageszeit, Kraftzuwachs und Aufwärmen sagt und wie du die passende Trainingszeit für dich findest.",
+      "headline": "Klimmzüge morgens oder abends?",
+      "subtitle": "Leistung heute und Fortschritt über Wochen sind zwei verschiedene Fragen",
+      "read_time": "5 Min. Lesezeit",
+      "lede": "Die beste Zeit ist die, die du durchhalten kannst. Oft ist man später am Tag etwas stärker, aber in Trainingsstudien waren die Zuwächse an Kraft und Muskeln beim Training am Morgen und am Abend ähnlich.",
+      "body_html": "<h2>Bist du abends stärker?</h2>\n<p>Oft ein wenig. Eine Meta-Analyse von Studien zur Tageszeit fand einige Hinweise, dass die Griffkraft zwischen etwa 14:00 und 21:00 Uhr am höchsten ist, und stärkere Belege dafür, dass Sprung- und Sprintleistung zwischen 13:00 und 20:00 Uhr höher sind.<sup>[1]</sup> Eine zweite Übersichtsarbeit zu Trainingsstudien fand vor Trainingsbeginn ebenfalls mehr Kraft am Abend.<sup>[2]</sup></p>\n<p>Keine der beiden hat Klimmzüge getestet. Trotzdem gilt: Wenn dein Maximum am Morgen eine Wiederholung unter dem am Abend liegt, ist das kein Zeichen, dass etwas nicht stimmt.</p>\n\n<h2>Bauen Klimmzüge am Abend mehr Kraft auf?</h2>\n<p>Das ist die nützlichere Frage. Die Übersichtsarbeit mit 11 Trainingsstudien ergab, dass die Kraftzuwächse ähnlich waren, egal ob morgens oder abends trainiert wurde, und das galt auch für die Zuwächse an Muskelgröße.<sup>[2]</sup></p>\n<p>Außerdem zeigte sich, dass Menschen, die morgens trainierten, den Rückstand aufholen konnten: Ihre Kraft am Morgen stieg etwa auf das Niveau ihrer Abendkraft. Wenn dein Ziel oder dein Test also am Morgen liegt, ist es sinnvoll, dann zu üben.<sup>[2]</sup></p>\n\n<h2>Klimmzüge am Morgen und am Abend im Vergleich</h2>\n<div class=\"table-scroll\"><table>\n<thead><tr><th></th><th>Morgens</th><th>Abends</th></tr></thead>\n<tbody>\n<tr><td>Wie es sich anfühlen kann</td><td>Steifer, vielleicht eine Wiederholung weniger</td><td>Oft etwas stärker</td></tr>\n<tr><td>Aufwärmen</td><td>Mehr Zeit nehmen</td><td>Normales Aufwärmen</td></tr>\n<tr><td>Regelmäßigkeit</td><td>Erledigt, bevor der Tag voll wird</td><td>Arbeit oder Pläne können es verdrängen</td></tr>\n<tr><td>Langfristige Zuwächse</td><td>In Studien ähnlich</td><td>In Studien ähnlich</td></tr>\n</tbody></table></div>\n<p>Die Zeilen zu Gefühl und Regelmäßigkeit sind Beobachtungen aus der Praxis, keine Studienergebnisse.</p>\n\n<h2>Hilft morgens ein längeres Aufwärmen?</h2>\n<p>Ein Teil des Unterschieds im Tagesverlauf hängt mit der Körpertemperatur zusammen. In einer kleinen Studie mit acht trainierten Männern brachte ein zusätzliches 20-minütiges allgemeines Aufwärmen am Morgen die Sprungleistung nahe an die Nachmittagswerte.<sup>[3]</sup> Eine andere Studie zu Sprints auf dem Rad fand, dass Aufwärmen zu beiden Zeiten half, den Vorteil am Nachmittag im ersten Sprint aber nicht aufhob.<sup>[4]</sup></p>\n<p>Keine der beiden untersuchte Klimmzüge. Sinnvoll sind ein paar Minuten allgemeine Bewegung, Schulterkreisen, einige <a href=\"/de/scapula-pull-ups-anleitung/\">Scapula Pull-ups</a> und ein oder zwei leichte Sätze. Unsere <a href=\"/de/klimmzug-aufwaermen/\">Anleitung zum Aufwärmen für Klimmzüge</a> zeigt eine Abfolge.</p>\n\n<h2>Eine einfache Morgenroutine</h2>\n<p>Wenn du nur morgens Zeit hast, hält diese Reihenfolge es kurz. Sie ist ein Vorschlag aus der Trainingspraxis, kein getestetes Protokoll:</p>\n<ul>\n<li>Drei bis fünf Minuten zügiges Gehen, Marschieren oder Hampelmänner.</li>\n<li>Armkreisen und ein paar Liegestütze an der Wand oder an der Arbeitsplatte.</li>\n<li>Zweimal kurz hängen und ein Satz Scapula Pull-ups.</li>\n<li>Ein Satz mit etwa der Hälfte deines Maximums, dann deine Arbeitssätze.</li>\n</ul>\n<p>Abends kannst du den allgemeinen Teil meist kürzen, wenn du den ganzen Tag in Bewegung warst. Den leichten ersten Satz solltest du aber behalten.</p>\n\n<h2>Und Klimmzüge vor dem Schlafengehen?</h2>\n<p>Wir haben keine Studie zu Klimmzügen am Abend und Schlaf gefunden, deshalb behaupten wir weder das eine noch das andere. Wenn dich eine harte späte Einheit aufdreht, leg sie früher. <a href=\"/de/schlaf-klimmzug-kraft/\">Schlaf ist für dein Training wichtiger</a> als die Uhrzeit deiner Sätze.</p>\n\n<h2>Spielt die Uhrzeit beim ersten Klimmzug eine Rolle?</h2>\n<p>Wir haben keine Studie gefunden, die Anfänger auf dem Weg zum ersten Klimmzug zu verschiedenen Tageszeiten untersucht hat. Die Trainingsforschung oben spricht für dieselbe Antwort wie bei allen anderen: Regelmäßiges Üben zählt, die Uhrzeit viel weniger.</p>\n<p>Was hilft, ist Gleiches mit Gleichem zu vergleichen. Wenn du Hängezeit oder langsames Ablassen notierst, schreib dazu, wann du es gemacht hast. Ein besserer Wert am Abend nach einem Test am Morgen kann nur an der Tageszeit liegen und muss kein Fortschritt sein. Beurteile ihn über ein paar Wochen zu deiner gewohnten Uhrzeit.</p>\n<p>Denk auch an Essen und Schlaf rund um dein Zeitfenster. Wenn du dich vor dem Frühstück schlapp fühlst, iss vorher eine Kleinigkeit oder verschieb die Einheit und schau, was dein Trainingstagebuch sagt.</p>\n\n<h2>So wählst du deine Trainingszeit</h2>\n<ul>\n<li>Nimm das Zeitfenster, das du an zwei oder drei Tagen pro Woche wiederholen kannst.</li>\n<li>Halte es von Woche zu Woche ähnlich, damit dein Trainingstagebuch vergleichbar bleibt.</li>\n<li>Mach deinen <a href=\"/de/klimmzug-maximaltest/\">Maximaltest</a> jedes Mal zur gleichen Tageszeit.</li>\n<li>Wenn du nur eine Türreckstange und zwei Minuten hast, sind ein paar leichte Sätze über den Tag verteilt eine weitere Möglichkeit: siehe <a href=\"/de/grease-the-groove-klimmzuege/\">Grease the Groove</a>.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Ist es okay, direkt morgens Klimmzüge zu machen?",
+          "a": "Ja, für gesunde Menschen. Wärm dich vorher auf und miss dich nicht an deinen Abendwerten."
+        },
+        {
+          "q": "Baut Training am Abend mehr Muskeln auf?",
+          "a": "Eine Meta-Analyse von Trainingsstudien fand beim Krafttraining am Morgen und am Abend ein ähnliches Muskelwachstum."
+        },
+        {
+          "q": "Warum schaffe ich morgens weniger Klimmzüge?",
+          "a": "Kraft und Leistung sind früh am Tag oft niedriger, was teilweise mit der Körpertemperatur zusammenhängt. Ein längeres Aufwärmen kann den Abstand verringern."
+        },
+        {
+          "q": "Sollte ich mein Maximum morgens oder abends testen?",
+          "a": "Beides geht, solange du bei einer Zeit bleibst. Ein Vergleich von Morgentest und Abendtest bringt Unschärfe hinein."
+        },
+        {
+          "q": "Kann ich Klimmzüge auf morgens und abends aufteilen?",
+          "a": "Ja. Die Sätze aufzuteilen ist ein praktischer Weg, sie unterzubringen. Die Studien hier haben eine Tageszeit mit einer anderen verglichen, nicht geteilte Einheiten."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/de/klimmzug-aufwaermen/",
+          "title": "Klimmzug aufwärmen: Schulter- und Rückenmobilität für den Hang über Kopf"
+        },
+        {
+          "href": "/de/klimmzuege-wie-oft-trainieren/",
+          "title": "Wie oft solltest du Klimmzüge trainieren? Frequenz, Wochenvolumen und Erholung"
+        },
+        {
+          "href": "/de/klimmzug-maximaltest/",
+          "title": "Klimmzug-Maximaltest: So testest du deine Wiederholungen zuverlässig"
+        },
+        {
+          "href": "/de/schlaf-klimmzug-kraft/",
+          "title": "Schlaf und Klimmzugkraft: Wie Erholung deine Wiederholungen beeinflusst"
+        },
+        {
+          "href": "/de/klimmzuege-und-laufen/",
+          "title": "Klimmzüge vor oder nach dem Laufen?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knaier R, et al. Diurnal Variation in Maximum Endurance and Maximum Strength Performance: A Systematic Review and Meta-analysis. Med Sci Sports Exerc, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34431827/"
+        },
+        {
+          "label": "Grgic J, et al. The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength. Chronobiol Int, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30704301/"
+        },
+        {
+          "label": "Taylor K, et al. Warm-up affects diurnal variation in power output. Int J Sports Med, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305444/"
+        },
+        {
+          "label": "Carmo AAL, et al. Active warm-up and time-of-day effects on repeated-sprint performance. Eur J Appl Physiol, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36152058/"
+        }
+      ]
+    },
+    "tr": {
+      "title": "Barfiks Ne Zaman Çekilmeli? Sabah mı Akşam mı?",
+      "description": "Barfiks ne zaman çekilmeli, sabah mı akşam mı? Günün saati, kuvvet kazanımı ve ısınma üzerine araştırmalar, bir de sana uyan saati seçme yolu.",
+      "headline": "Barfiks ne zaman çekilmeli?",
+      "subtitle": "Sabah mı akşam mı: bugünkü performans ile haftalar içindeki gelişim ayrı sorular",
+      "read_time": "5 dk okuma",
+      "lede": "En iyi zaman, sürdürebildiğin zamandır. İnsanlar günün ilerleyen saatlerinde çoğu zaman biraz daha güçlü olur, ama antrenman çalışmalarında kuvvet ve kas kazanımı sabah ve akşam çalışanlarda benzerdi.",
+      "body_html": "<h2>Akşamları daha mı güçlüsün?</h2>\n<p>Çoğu zaman, az da olsa. Günün saatine dair çalışmaların bir meta-analizi, el kavrama kuvvetinin yaklaşık 14.00 ile 21.00 arasında zirve yaptığına dair bir miktar kanıt, sıçrama ve sprint gücünün 13.00 ile 20.00 arasında daha yüksek olduğuna dair daha güçlü kanıt buldu.<sup>[1]</sup> Antrenman çalışmalarını inceleyen ikinci bir derleme de antrenman dönemi başlamadan önce akşam kuvvetinin daha yüksek olduğunu buldu.<sup>[2]</sup></p>\n<p>İkisi de barfiksi test etmedi. Yine de sabah maksimumun akşamkinden bir tekrar düşükse, bu bir şeylerin ters gittiğini göstermez.</p>\n\n<h2>Akşam barfiksi daha çok kuvvet kazandırır mı?</h2>\n<p>Asıl işe yarar soru bu. 11 antrenman çalışmasını inceleyen derleme, sabah ya da akşam antrenman yapanlarda kuvvet kazanımının benzer olduğunu, kas büyüklüğü kazanımının da öyle olduğunu buldu.<sup>[2]</sup></p>\n<p>Aynı derleme, sabah antrenman yapanların farkı kapatabildiğini de gördü: sabah kuvvetleri yaklaşık akşam kuvvetleri düzeyine yükseldi. Yani hedefin veya testin sabahsa, o saatte çalışmak mantıklı.<sup>[2]</sup></p>\n\n<h2>Sabah barfiksi ve akşam barfiksi</h2>\n<div class=\"table-scroll\"><table>\n<thead><tr><th></th><th>Sabah</th><th>Akşam</th></tr></thead>\n<tbody>\n<tr><td>Nasıl hissettirebilir</td><td>Daha tutuk, belki bir tekrar eksik</td><td>Çoğu zaman biraz daha güçlü</td></tr>\n<tr><td>Isınma</td><td>Daha fazla zaman ayır</td><td>Normal ısınma</td></tr>\n<tr><td>Süreklilik</td><td>Gün yoğunlaşmadan biter</td><td>İş veya planlar yüzünden ertelenebilir</td></tr>\n<tr><td>Uzun vadeli kazanım</td><td>Çalışmalarda benzer</td><td>Çalışmalarda benzer</td></tr>\n</tbody></table></div>\n<p>His ve süreklilik satırları pratik gözlemlerdir, çalışma sonucu değildir.</p>\n\n<h2>Sabahları daha uzun ısınma işe yarar mı?</h2>\n<p>Gün içindeki farkın bir kısmı vücut sıcaklığını izliyor. Antrenmanlı sekiz erkekle yapılan küçük bir çalışmada, sabah 20 dakikalık genel bir ısınma eklemek sıçrama performansını öğleden sonraki düzeye yaklaştırdı.<sup>[3]</sup> Bisiklet sprintleriyle yapılan bir başka çalışmada ısınma her iki saatte de fayda sağladı, ama ilk sprintteki öğleden sonra avantajını ortadan kaldırmadı.<sup>[4]</sup></p>\n<p>İkisinde de barfiks kullanılmadı. Mantıklı bir yaklaşım: birkaç dakika genel hareket, omuz çevirme, birkaç <a href=\"/tr/skapular-barfiks-nasil-yapilir/\">kürek kemiği barfiksi</a> ve bir iki kolay set. <a href=\"/tr/barfiks-isinma-hareketleri/\">Barfiks ısınma rehberimiz</a> örnek bir sıralama gösteriyor.</p>\n\n<h2>Basit bir sabah rutini</h2>\n<p>Tek boş vaktin sabahsa, bu sıralama işi kısa tutar. Bu bir antrenörlük önerisi, test edilmiş bir protokol değil:</p>\n<ul>\n<li>Üç ila beş dakika tempolu yürüyüş, yerinde yürüme veya jumping jack.</li>\n<li>Kol çevirme ve duvarda ya da tezgâhta birkaç şınav.</li>\n<li>İki kısa asılma ve bir set kürek kemiği barfiksi.</li>\n<li>En iyinin yaklaşık yarısıyla bir set, ardından çalışma setlerin.</li>\n</ul>\n<p>Akşamları, gün boyu hareket ettiysen genel kısmı genellikle kısaltabilirsin, ama kolay ilk seti atlama.</p>\n\n<h2>Yatmadan önce barfiks çekmek nasıl?</h2>\n<p>Akşam barfiksi ve uyku üzerine bir çalışma bulamadık, bu yüzden iki yönde de iddiada bulunmayacağız. Geç saatteki zorlu bir antrenman uykunu kaçırıyorsa daha erkene al. Antrenmanın için setlerinin saatinden çok <a href=\"/tr/uyku-barfiks-gucu/\">uyku önemli</a>.</p>\n\n<h2>İlk barfiks için saat önemli mi?</h2>\n<p>İlk barfiksine çalışan yeni başlayanları günün farklı saatlerinde karşılaştıran bir araştırma bulamadık. Yukarıdaki antrenman araştırmaları sana da herkese verdiği cevabı işaret ediyor: düzenli pratik önemli, saat ise çok daha az.</p>\n<p>İşe yarayan şey, benzeri benzerle karşılaştırmak. Asılma süreni ya da yavaş inişini not ediyorsan ne zaman yaptığını da yaz. Sabah testinden sonra akşam gelen daha iyi bir sonuç, gelişim değil yalnızca günün saati olabilir. Gelişimi, alışık olduğun saatte yaptığın birkaç haftalık antrenmana bakarak değerlendir.</p>\n<p>Antrenman saatinin çevresindeki yemek ve uykuyu da düşün. Kahvaltıdan önce halsiz hissediyorsan önce küçük bir şeyler ye ya da saati değiştir, sonra kayıtlarına bak.</p>\n\n<h2>Saatini nasıl seçersin?</h2>\n<ul>\n<li>Haftada iki üç gün tekrarlayabileceğin zamanı seç.</li>\n<li>Kayıtların karşılaştırılabilir olsun diye haftadan haftaya benzer tut.</li>\n<li><a href=\"/tr/maksimum-barfiks-testi/\">Maksimum testini</a> her seferinde günün aynı saatinde yap.</li>\n<li>Sadece bir kapı barın ve iki dakikan varsa, güne yayılmış birkaç kolay set de bir seçenek: <a href=\"/tr/grease-the-groove-barfiks/\">grease the groove</a> yöntemine bak.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Sabah kalkar kalkmaz barfiks çekilir mi?",
+          "a": "Evet, sağlıklı kişiler için sorun değil. Önce ısın ve kendini akşam sayılarınla kıyaslama."
+        },
+        {
+          "q": "Akşam antrenmanı daha fazla kas yapar mı?",
+          "a": "Antrenman çalışmalarının bir meta-analizi, sabah ve akşam direnç antrenmanında benzer kas gelişimi buldu."
+        },
+        {
+          "q": "Sabahları neden daha az barfiks çekiyorum?",
+          "a": "Kuvvet ve güç günün erken saatlerinde çoğu zaman daha düşüktür; bu kısmen vücut sıcaklığıyla ilgili. Daha uzun bir ısınma farkı azaltabilir."
+        },
+        {
+          "q": "Maksimumumu sabah mı akşam mı test etmeliyim?",
+          "a": "Saati sabit tuttuğun sürece ikisi de olur. Sabah testini akşam testiyle karşılaştırmak sonucu bulandırır."
+        },
+        {
+          "q": "Barfiksleri sabah ve akşam diye bölebilir miyim?",
+          "a": "Evet. Setleri bölmek onları güne sığdırmanın pratik bir yolu; buradaki çalışmalar bölünmüş antrenmanları değil, bir saati diğeriyle karşılaştırdı."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/tr/barfiks-isinma-hareketleri/",
+          "title": "Barfiks ısınması: baş üstü asılış için omuz ve sırt mobilitesi"
+        },
+        {
+          "href": "/tr/haftada-kac-gun-barfiks/",
+          "title": "Haftada kaç gün barfiks yapmalısın? Sıklık, haftalık hacim ve toparlanma"
+        },
+        {
+          "href": "/tr/maksimum-barfiks-testi/",
+          "title": "Maksimum barfiks testi: Tekrarlarını güvenilir ölç"
+        },
+        {
+          "href": "/tr/uyku-barfiks-gucu/",
+          "title": "Uyku ve barfiks gücü: Dinlenme tekrarlarını nasıl etkiler?"
+        },
+        {
+          "href": "/tr/barfiks-ve-kosu/",
+          "title": "Barfiks ve koşu: hangisi önce gelmeli?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knaier R, et al. Diurnal Variation in Maximum Endurance and Maximum Strength Performance: A Systematic Review and Meta-analysis. Med Sci Sports Exerc, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34431827/"
+        },
+        {
+          "label": "Grgic J, et al. The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength. Chronobiol Int, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30704301/"
+        },
+        {
+          "label": "Taylor K, et al. Warm-up affects diurnal variation in power output. Int J Sports Med, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305444/"
+        },
+        {
+          "label": "Carmo AAL, et al. Active warm-up and time-of-day effects on repeated-sprint performance. Eur J Appl Physiol, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36152058/"
+        }
+      ]
+    },
+    "es": {
+      "title": "Dominadas por la mañana o por la tarde: ¿cuándo mejor?",
+      "description": "¿Dominadas por la mañana o por la tarde? Qué dice la investigación sobre la hora del día, las ganancias de fuerza y el calentamiento, y cómo elegir.",
+      "headline": "¿Dominadas por la mañana o por la tarde?",
+      "subtitle": "Rendir hoy y progresar en semanas son dos preguntas distintas",
+      "read_time": "5 min de lectura",
+      "lede": "La mejor hora es la que puedas mantener. A menudo se tiene algo más de fuerza más tarde en el día, pero en los estudios de entrenamiento las ganancias de fuerza y músculo fueron similares al entrenar por la mañana o por la tarde.",
+      "body_html": "<h2>¿Tienes más fuerza por la tarde?</h2>\n<p>A menudo, un poco. Un metaanálisis de estudios sobre la hora del día encontró cierta evidencia de que la fuerza de prensión alcanza su máximo aproximadamente entre las 14:00 y las 21:00, con evidencia más sólida de que la potencia de salto y de esprint es mayor entre las 13:00 y las 20:00.<sup>[1]</sup> Una segunda revisión de estudios de entrenamiento también halló más fuerza por la tarde antes de empezar el programa.<sup>[2]</sup></p>\n<p>Ninguna evaluó las dominadas. Aun así, si tu máximo por la mañana es una repetición menor que el de la tarde, no es señal de que algo vaya mal.</p>\n\n<h2>¿Las dominadas por la tarde dan más fuerza a largo plazo?</h2>\n<p>Esta es la pregunta más útil. La revisión de 11 estudios de entrenamiento halló que las ganancias de fuerza fueron similares tanto si se entrenaba por la mañana como por la tarde, y lo mismo ocurrió con el tamaño muscular.<sup>[2]</sup></p>\n<p>También halló que quienes entrenaban por la mañana podían cerrar la brecha: su fuerza matutina subió hasta más o menos el nivel de la vespertina. Así que, si tu objetivo o tu prueba es por la mañana, tiene sentido practicar a esa hora.<sup>[2]</sup></p>\n\n<h2>Dominadas por la mañana frente a por la tarde</h2>\n<div class=\"table-scroll\"><table>\n<thead><tr><th></th><th>Mañana</th><th>Tarde</th></tr></thead>\n<tbody>\n<tr><td>Cómo puede sentirse</td><td>Más rigidez, quizá una repetición menos</td><td>A menudo algo más de fuerza</td></tr>\n<tr><td>Calentamiento</td><td>Dale más tiempo</td><td>Calentamiento normal</td></tr>\n<tr><td>Constancia</td><td>Hecho antes de que se complique el día</td><td>El trabajo o los planes pueden desplazarlo</td></tr>\n<tr><td>Ganancias a largo plazo</td><td>Similares en los estudios</td><td>Similares en los estudios</td></tr>\n</tbody></table></div>\n<p>Las filas sobre sensaciones y constancia son observaciones prácticas, no resultados de estudios.</p>\n\n<h2>¿Ayuda calentar más por la mañana?</h2>\n<p>Parte de la diferencia diaria sigue a la temperatura corporal. En un pequeño estudio con ocho hombres entrenados, añadir un calentamiento general de 20 minutos por la mañana acercó el rendimiento en salto a los niveles de la tarde.<sup>[3]</sup> Otro estudio de esprints en bicicleta halló que calentar ayudaba a ambas horas, pero no eliminaba la ventaja de la tarde en el primer esprint.<sup>[4]</sup></p>\n<p>Ninguno usó dominadas. Un enfoque sensato es hacer unos minutos de movimiento general, círculos de hombros, un par de <a href=\"/es/dominadas-escapulares-como-hacerlas/\">dominadas escapulares</a> y una o dos series fáciles. Nuestra <a href=\"/es/calentamiento-dominadas/\">guía de calentamiento para dominadas</a> muestra una secuencia.</p>\n\n<h2>Una rutina sencilla para la mañana</h2>\n<p>Si la mañana es tu único hueco, este orden la mantiene corta. Es una sugerencia de entrenamiento, no un protocolo probado:</p>\n<ul>\n<li>De tres a cinco minutos de caminata rápida, marcha o saltos de tijera (jumping jacks).</li>\n<li>Círculos con los brazos y unas flexiones contra la pared o una encimera.</li>\n<li>Dos colgadas cortas y una serie de dominadas escapulares.</li>\n<li>Una serie con cerca de la mitad de tu máximo y después tus series de trabajo.</li>\n</ul>\n<p>Por la tarde normalmente puedes acortar la parte general si te has movido todo el día, pero conserva la primera serie fácil.</p>\n\n<h2>¿Y las dominadas antes de dormir?</h2>\n<p>No encontramos ningún estudio sobre dominadas nocturnas y sueño, así que no afirmaremos nada en un sentido ni en otro. Si una sesión dura a última hora te deja acelerado, adelántala. <a href=\"/es/sueno-fuerza-dominadas/\">El sueño importa para tu entrenamiento</a> más que la hora del reloj de tus series.</p>\n\n<h2>¿Importa la hora para tu primera dominada?</h2>\n<p>No encontramos ningún estudio que compare a principiantes que buscan su primera dominada a distintas horas del día. La investigación de entrenamiento de arriba apunta a la misma respuesta que para cualquiera: importa practicar con regularidad, mucho menos la hora.</p>\n<p>Lo que sí ayuda es comparar cosas comparables. Si apuntas el tiempo colgado o una bajada lenta, anota cuándo lo hiciste. Una marca mejor por la tarde tras una prueba por la mañana puede deberse solo a la hora y no ser progreso. Valora tu avance a lo largo de varias semanas de sesiones a tu hora habitual.</p>\n<p>Piensa también en la comida y el sueño alrededor de tu horario. Si entrenar antes de desayunar te deja sin fuerzas, prueba a comer algo pequeño antes o cambia la sesión y mira qué dice tu registro.</p>\n\n<h2>Cómo elegir tu hora</h2>\n<ul>\n<li>Elige el hueco que puedas repetir dos o tres días por semana.</li>\n<li>Mantenlo parecido de una semana a otra para que tu registro sea comparable.</li>\n<li>Haz tu <a href=\"/es/test-maximo-dominadas/\">test máximo</a> siempre a la misma hora.</li>\n<li>Si solo tienes una barra de puerta y dos minutos, otra opción son unas pocas series fáciles repartidas durante el día: consulta <a href=\"/es/grease-the-groove-dominadas/\">el método grease the groove</a>.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "¿Está bien hacer dominadas nada más levantarse?",
+          "a": "Sí, en personas sanas. Calienta antes y no te compares con tus cifras de la tarde."
+        },
+        {
+          "q": "¿Entrenar por la tarde genera más músculo?",
+          "a": "Un metaanálisis de estudios de entrenamiento halló un crecimiento muscular similar con el entrenamiento de fuerza por la mañana y por la tarde."
+        },
+        {
+          "q": "¿Por qué hago menos dominadas por la mañana?",
+          "a": "La fuerza y la potencia suelen ser menores a primera hora, en parte por la temperatura corporal. Un calentamiento más largo puede reducir la diferencia."
+        },
+        {
+          "q": "¿Debo hacer el test máximo por la mañana o por la tarde?",
+          "a": "Cualquiera, siempre que mantengas la misma. Comparar un test de la mañana con uno de la tarde añade ruido."
+        },
+        {
+          "q": "¿Puedo repartir las dominadas entre la mañana y la tarde?",
+          "a": "Sí. Repartir las series es una forma práctica de encajarlas; los estudios citados aquí compararon una hora con otra, no sesiones divididas."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/es/calentamiento-dominadas/",
+          "title": "Calentamiento para dominadas: movilidad de hombros y espalda alta para colgarte"
+        },
+        {
+          "href": "/es/cuantas-veces-entrenar-dominadas/",
+          "title": "¿Cuántas veces a la semana entrenar dominadas? Frecuencia, volumen semanal y recuperación"
+        },
+        {
+          "href": "/es/test-maximo-dominadas/",
+          "title": "Test de máximo de dominadas: cómo medir tus repeticiones con fiabilidad"
+        },
+        {
+          "href": "/es/sueno-fuerza-dominadas/",
+          "title": "Sueño y fuerza en dominadas: cómo el descanso afecta tus repeticiones"
+        },
+        {
+          "href": "/es/dominadas-y-correr/",
+          "title": "Dominadas y correr: ¿qué va primero?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knaier R, et al. Diurnal Variation in Maximum Endurance and Maximum Strength Performance: A Systematic Review and Meta-analysis. Med Sci Sports Exerc, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34431827/"
+        },
+        {
+          "label": "Grgic J, et al. The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength. Chronobiol Int, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30704301/"
+        },
+        {
+          "label": "Taylor K, et al. Warm-up affects diurnal variation in power output. Int J Sports Med, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305444/"
+        },
+        {
+          "label": "Carmo AAL, et al. Active warm-up and time-of-day effects on repeated-sprint performance. Eur J Appl Physiol, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36152058/"
+        }
+      ]
+    },
+    "fr": {
+      "title": "Tractions le matin ou le soir : le meilleur moment ?",
+      "description": "Faire ses tractions le matin ou le soir ? Ce que dit la recherche sur l'heure, les gains de force et l'échauffement, et comment choisir ton créneau.",
+      "headline": "Tractions le matin ou le soir : quand les faire ?",
+      "subtitle": "Matin ou soir : la performance du jour et les progrès sur plusieurs semaines sont deux questions différentes",
+      "read_time": "5 min de lecture",
+      "lede": "Le meilleur moment est celui que tu peux tenir. On est souvent un peu plus fort plus tard dans la journée, mais dans les études d'entraînement, les gains de force et de muscle étaient similaires entre la musculation du matin et celle du soir.",
+      "body_html": "<h2>Est-on plus fort le soir ?</h2>\n<p>Souvent, légèrement. Une méta-analyse d'études sur l'heure de la journée a trouvé des indices montrant que la force de préhension culmine entre 14 h et 21 h environ, avec des preuves plus solides que la puissance au saut et au sprint est plus élevée entre 13 h et 20 h.<sup>[1]</sup> Une seconde revue d'études d'entraînement a aussi constaté une force plus grande le soir avant le début de l'entraînement.<sup>[2]</sup></p>\n<p>Aucune n'a testé les tractions. Quoi qu'il en soit, si ton max du matin est inférieur d'une répétition à celui du soir, ce n'est pas le signe d'un problème.</p>\n\n<h2>Les tractions du soir font-elles gagner plus de force ?</h2>\n<p>C'est la question la plus utile. La revue de 11 études d'entraînement a montré que les gains de force étaient similaires, que l'on s'entraîne le matin ou le soir, tout comme les gains de volume musculaire.<sup>[2]</sup></p>\n<p>Elle a aussi montré que les personnes qui s'entraînaient le matin pouvaient combler l'écart : leur force matinale montait à peu près au niveau de leur force du soir. Si ton objectif ou ton test a lieu le matin, t'entraîner à ce moment-là a donc du sens.<sup>[2]</sup></p>\n\n<h2>Tractions du matin ou du soir : le comparatif</h2>\n<div class=\"table-scroll\"><table>\n<thead><tr><th></th><th>Matin</th><th>Soir</th></tr></thead>\n<tbody>\n<tr><td>Sensations possibles</td><td>Plus raide, peut-être une répétition en moins</td><td>Souvent un peu plus fort</td></tr>\n<tr><td>Échauffement</td><td>Prends plus de temps</td><td>Échauffement normal</td></tr>\n<tr><td>Régularité</td><td>Fait avant que la journée se remplisse</td><td>Peut passer à la trappe à cause du travail ou d'autres projets</td></tr>\n<tr><td>Progrès à long terme</td><td>Similaires dans les études</td><td>Similaires dans les études</td></tr>\n</tbody></table></div>\n<p>Les lignes sur les sensations et la régularité sont des observations pratiques, pas des résultats d'études.</p>\n\n<h2>Un échauffement plus long aide-t-il le matin ?</h2>\n<p>Une partie de la différence au cours de la journée suit la température du corps. Dans une petite étude sur huit hommes entraînés, ajouter un échauffement général de 20 minutes le matin rapprochait la performance au saut des niveaux de l'après-midi.<sup>[3]</sup> Une autre étude sur des sprints à vélo a montré que l'échauffement aidait aux deux moments, sans supprimer l'avantage de l'après-midi sur le premier sprint.<sup>[4]</sup></p>\n<p>Aucune n'utilisait les tractions. Une approche raisonnable : quelques minutes de mouvement général, des cercles d'épaules, deux ou trois <a href=\"/fr/tractions-scapulaires-comment-faire/\">tractions scapulaires</a> et une ou deux séries faciles. Notre <a href=\"/fr/echauffement-tractions/\">guide d'échauffement pour les tractions</a> propose un enchaînement.</p>\n\n<h2>Une routine simple pour le matin</h2>\n<p>Si le matin est ton seul créneau, cet ordre permet de faire court. C'est une suggestion de coaching, pas un protocole testé :</p>\n<ul>\n<li>Trois à cinq minutes de marche rapide, de marche sur place ou de jumping jacks.</li>\n<li>Des cercles de bras et quelques pompes contre un mur ou un plan de travail.</li>\n<li>Deux suspensions courtes et une série de tractions scapulaires.</li>\n<li>Une série à environ la moitié de ton max, puis tes séries de travail.</li>\n</ul>\n<p>Le soir, tu peux en général raccourcir la partie générale si tu as bougé toute la journée, mais garde la première série facile.</p>\n\n<h2>Et les tractions avant de dormir ?</h2>\n<p>Nous n'avons pas trouvé d'étude sur les tractions le soir et le sommeil, nous ne trancherons donc pas. Si une séance intense et tardive te laisse sur les nerfs, avance-la. <a href=\"/fr/sommeil-force-tractions/\">Le sommeil compte pour ton entraînement</a> davantage que l'heure de tes séries.</p>\n\n<h2>L'heure compte-t-elle pour ta première traction ?</h2>\n<p>Nous n'avons trouvé aucune étude comparant des débutants qui visent leur première traction à différents moments de la journée. La recherche sur l'entraînement citée plus haut suggère la même réponse que pour les autres : la pratique régulière compte, l'heure beaucoup moins.</p>\n<p>Ce qui aide, c'est de comparer ce qui est comparable. Si tu notes ton temps de suspension ou une descente lente, note aussi quand tu l'as fait. Un meilleur résultat le soir après un test le matin peut venir de l'heure seule et non d'un progrès. Juge ta progression sur quelques semaines de séances à ton heure habituelle.</p>\n<p>Pense aussi aux repas et au sommeil autour de ton créneau. Si tu te sens à plat avant le petit-déjeuner, mange un peu avant ou déplace la séance, puis regarde ce que dit ton carnet.</p>\n\n<h2>Comment choisir ton moment</h2>\n<ul>\n<li>Choisis le créneau que tu peux répéter deux ou trois jours par semaine.</li>\n<li>Garde-le à peu près le même d'une semaine à l'autre pour que ton carnet reste comparable.</li>\n<li>Fais ton <a href=\"/fr/test-max-tractions/\">test max</a> à la même heure à chaque fois.</li>\n<li>Si tu n'as qu'une barre de porte et deux minutes, quelques séries faciles réparties dans la journée sont une autre option : vois la méthode <a href=\"/fr/grease-the-groove-tractions/\">grease the groove</a>.</li>\n</ul>",
+      "faq": [
+        {
+          "q": "Peut-on faire des tractions dès le réveil ?",
+          "a": "Oui, si tu es en bonne santé. Échauffe-toi d'abord et ne te juge pas sur tes chiffres du soir."
+        },
+        {
+          "q": "L'entraînement du soir fait-il prendre plus de muscle ?",
+          "a": "Une méta-analyse d'études d'entraînement a trouvé une prise de muscle similaire entre la musculation du matin et celle du soir."
+        },
+        {
+          "q": "Pourquoi est-ce que je fais moins de tractions le matin ?",
+          "a": "La force et la puissance sont souvent plus faibles en début de journée, en partie à cause de la température du corps. Un échauffement plus long peut réduire l'écart."
+        },
+        {
+          "q": "Faut-il tester son max le matin ou le soir ?",
+          "a": "L'un ou l'autre, à condition de toujours garder le même. Comparer un test du matin à un test du soir ajoute du bruit."
+        },
+        {
+          "q": "Peut-on répartir ses tractions entre le matin et le soir ?",
+          "a": "Oui. Répartir tes séries est un moyen pratique de les caser ; les études citées ici comparaient un horaire à un autre, pas des séances fractionnées."
+        }
+      ],
+      "keep_reading": [
+        {
+          "href": "/fr/echauffement-tractions/",
+          "title": "Échauffement avant les tractions : mobilité des épaules et du haut du dos"
+        },
+        {
+          "href": "/fr/tractions-frequence-entrainement/",
+          "title": "Combien de fois par semaine faire des tractions ? Fréquence, volume hebdomadaire et récupération"
+        },
+        {
+          "href": "/fr/test-max-tractions/",
+          "title": "Test max de tractions : mesurer tes répétitions de façon fiable"
+        },
+        {
+          "href": "/fr/sommeil-force-tractions/",
+          "title": "Sommeil et force aux tractions : l'effet du repos sur vos répétitions"
+        },
+        {
+          "href": "/fr/tractions-et-course-a-pied/",
+          "title": "Tractions et course à pied : par quoi commencer, avant ou après ?"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Knaier R, et al. Diurnal Variation in Maximum Endurance and Maximum Strength Performance: A Systematic Review and Meta-analysis. Med Sci Sports Exerc, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34431827/"
+        },
+        {
+          "label": "Grgic J, et al. The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength. Chronobiol Int, 2019",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30704301/"
+        },
+        {
+          "label": "Taylor K, et al. Warm-up affects diurnal variation in power output. Int J Sports Med, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21305444/"
+        },
+        {
+          "label": "Carmo AAL, et al. Active warm-up and time-of-day effects on repeated-sprint performance. Eur J Appl Physiol, 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36152058/"
+        }
+      ]
+    }
+  }
+}
