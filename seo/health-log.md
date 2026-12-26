@@ -26,3 +26,11 @@
 - GSC: skipped, worker Mac gcloud has no credentialed account (token empty, API 401). Fix tracked in MEN-4421.
 - Fixed: nothing needed.
 - Left: page-2/low-CTR analysis (needs MEN-4421).
+
+## 2026-12-26 (MEN-4555)
+- Crawl: 324 URLs. FATAL 0 · REVENUE 0 · FLUFF 0
+- GSC: 0 clicks · 20 impr
+- Fixed: nothing
+- Left: none
+- Vs 2026-12-19: +35 URLs; FATAL 0 · REVENUE 0 · FLUFF 0 unchanged.
+- GSC 2026-11-26..12-23: 0 page/query rows; no page-2 or low-CTR target.

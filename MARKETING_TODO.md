@@ -30,6 +30,7 @@
 ## Run log
 | Date | Skill / workflow | Baseline and evidence | Decision | Owner | Next review |
 |---|---|---|---|---|---|
+| 2026-12-26 | SEO health (seo-health, ecc:seo, seo-roast; MEN-4555) | Live crawl: 324 URLs, FATAL 0, REVENUE 0, FLUFF 0; GSC 2026-11-26..12-23: 0 clicks, 20 impressions, 0 page/query rows. `seo/health-log.md` | No verified fix; 0 new issues. Track organic clicks and FATAL+REVENUE next run. | Agent | 2027-01-02 |
 | 2026-10-25 | Setup | Vendored seo-audit / cro / copywriting; wrote `.agents/product-marketing.md` from repo evidence; no analytics present on site | Setup done; audit still pending owner inputs (baseline, Search Console) | Owner | 2026-10-26 |
 | 2026-10-25 | Initial audit (seo-audit + cro, code-only; no analytics exist) | 89 pages, all in sitemap, hreflang reciprocal + x-default, Article+FAQPage schema, 301/404/canonical OK, TTFB ~0.3s, LCP ~0.6s, CLS 0 (desktop). Store: App Store 1 rating, Google Play 100+ installs. See findings section below. | Proposals only; owner to confirm trial length and approve store-link attribution | Owner | 2026-11-02 |
 | 2026-10-30 | seo-audit follow-up (code-only) | 114 pages scanned: all have canonical + one H1; titles ≤60 except 3 home pages; 5 home descriptions 215-259 chars; sitemap had 0 `lastmod`. EN articles each get 10-30 inbound links. | Done (uncommitted): finding 5 (home title/description trimmed to ≤60 / ≤147 chars in 5 langs), finding 8 (`scripts/sitemap_lastmod.py`, 114 URLs). Finding 4 was already done in 1048fbb. | Owner | 2026-11-02 |
