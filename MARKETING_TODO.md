@@ -30,6 +30,7 @@
 ## Run log
 | Date | Skill / workflow | Baseline and evidence | Decision | Owner | Next review |
 |---|---|---|---|---|---|
+| 2026-12-30 | SEO articles (MEN-4636; ecc:seo, ecc:article-writing, ecc:brand-voice, ecc:market-research) | 324 sitemap URLs at start; 0 clicks / 18 impressions in 2026-11-29..12-26 GSC (`agent-ops/docs/seo/queue.md`). Candidate evidence below; no measured demand for these new queries. | Shipped 5 guides x 5 locales (towel, lifting straps, ring, chin-up technique, sets and reps). Track GSC clicks for new URLs by 2027-02-28. | Agent | 2027-02-28 |
 | 2026-12-26 | SEO health (seo-health, ecc:seo, seo-roast; MEN-4555) | Live crawl: 324 URLs, FATAL 0, REVENUE 0, FLUFF 0; GSC 2026-11-26..12-23: 0 clicks, 20 impressions, 0 page/query rows. `seo/health-log.md` | No verified fix; 0 new issues. Track organic clicks and FATAL+REVENUE next run. | Agent | 2027-01-02 |
 | 2026-10-25 | Setup | Vendored seo-audit / cro / copywriting; wrote `.agents/product-marketing.md` from repo evidence; no analytics present on site | Setup done; audit still pending owner inputs (baseline, Search Console) | Owner | 2026-10-26 |
 | 2026-10-25 | Initial audit (seo-audit + cro, code-only; no analytics exist) | 89 pages, all in sitemap, hreflang reciprocal + x-default, Article+FAQPage schema, 301/404/canonical OK, TTFB ~0.3s, LCP ~0.6s, CLS 0 (desktop). Store: App Store 1 rating, Google Play 100+ installs. See findings section below. | Proposals only; owner to confirm trial length and approve store-link attribution | Owner | 2026-11-02 |
@@ -65,4 +66,23 @@
 3. **first-pull-up rebuild via generator** with FAQ block and trimmed title/description. Metric: Search Console impressions/CTR for that URL family over 4 weeks vs prior 4 weeks (needs Search Console access). Guardrail: same sources, same claims, no new medical statements.
 
 **Not verified / needs owner:** Search Console access, 28-day organic baseline, mobile viewport screenshot (browser window resize failed; CSS review shows the sticky store bar is fixed to the bottom under 900px with 72px body padding and safe-area inset, so no content overlap is expected; confirm on a real phone). Google Play shows no rating yet (listing has too few ratings to display one; 100+ installs, updated 2026-10-22).
+
+## New guide candidates — 2026-12-30
+
+Coverage gap against `content/*.json` and current guide slugs. Query phrasing is editorial hypothesis; search volume and ranking difficulty unmeasured. Sources support the subject, not demand.
+
+| Status | Topic / target query | Distinct intent | Source evidence |
+|---|---|---|---|
+| Rejected: existing | Band-assisted pull-ups / band assisted pull up | Already live at `/band-assisted-pull-ups/` and four localized URLs; outside new-page scope | [ASCA band-assistance experiment](https://strengthandconditioning.org/jasc-31-3/3828-original-scientific-research-study-the-effects-of-elastic-band-assistance-during-pull-ups) |
+| Done 2026-12-30 | Chin-up form / how to do a chin up | Step-by-step underhand technique; comparison page has a different intent | [PubMed grip comparison](https://pubmed.ncbi.nlm.nih.gov/21068680/) |
+| Done 2026-12-30 | Towel pull-ups / towel pull ups | Towel setup, grip demand; grip/forearm anatomy guide covers different intent | [PubMed towel comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
+| Done 2026-12-30 | Ring pull-ups / ring pull ups | Independent rotating handles; distinct from ring muscle-up and fixed-bar guide | [PubMed suspension-handle comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
+| Rejected: existing | Doorway pull-up bar safety / doorway pull up bar setup | `/home-pull-up-bar-guide/` already covers doorway safety and installation | [Pull-up-bar injury analysis](https://pubmed.ncbi.nlm.nih.gov/42945744/) |
+| Done 2026-12-30 | Lifting straps for pull-ups / pull ups with straps | Strap use and grip-limited sets; no earlier accessory-specific guide | [Lifting-strap evidence review](https://pubmed.ncbi.nlm.nih.gov/41569827/) |
+| Done 2026-12-30 | Pull-up sets and reps / how many sets of pull ups | Programming a session; existing frequency/rest guides cover different decisions | [Time-efficient resistance-training review](https://pubmed.ncbi.nlm.nih.gov/34125411/) |
+| Backlog | Pull-up grip endurance / grip endurance for pull ups | Fatigue management rather than muscle anatomy | [Towel comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
+| Backlog | Pull-up form range / full range of motion pull ups | Rep standard rather than common-mistakes list | [Pull-up variation EMG study](https://pubmed.ncbi.nlm.nih.gov/28011412/) |
+| Backlog | Pull-up bar injury prevention / pull up bar fall | Incident mechanisms; narrower than buying/installing a bar | [Injury analysis](https://pubmed.ncbi.nlm.nih.gov/42945744/) |
+| Backlog | Suspension rows vs pull-ups / suspension rows for pull ups | Horizontal-pull exercise selection; distinct from floor-supported inverted rows | [Suspension-training systematic review](https://pubmed.ncbi.nlm.nih.gov/29902124/) |
+| Backlog | Pull-up strength with little time / short pull up workout | Time-limited plan; distinct from general weekly plan | [Time-efficient training review](https://pubmed.ncbi.nlm.nih.gov/34125411/) |
 
