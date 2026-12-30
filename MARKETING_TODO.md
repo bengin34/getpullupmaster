@@ -77,7 +77,8 @@ Coverage gap against `content/*.json` and current guide slugs. Query phrasing is
 | Selected | Chin-up form / how to do a chin up | Step-by-step underhand technique; comparison page has a different intent | [PubMed grip comparison](https://pubmed.ncbi.nlm.nih.gov/21068680/) |
 | Done 2026-12-30 | Towel pull-ups / towel pull ups | Towel setup, grip demand; grip/forearm anatomy guide covers different intent | [PubMed towel comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
 | Selected | Suspension-handle pull-ups / suspension pull ups | Handle setup and movement; distinct from muscle-up progression | [PubMed suspension comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
-| Selected | Doorway pull-up bar safety / doorway pull up bar setup | Equipment fit and pre-use checks; no equipment guide | [Pull-up-bar injury analysis](https://pubmed.ncbi.nlm.nih.gov/42945744/) |
+| Rejected: existing | Doorway pull-up bar safety / doorway pull up bar setup | `/home-pull-up-bar-guide/` already covers doorway safety and installation | [Pull-up-bar injury analysis](https://pubmed.ncbi.nlm.nih.gov/42945744/) |
+| Done 2026-12-30 | Lifting straps for pull-ups / pull ups with straps | Strap use and grip-limited sets; no earlier accessory-specific guide | [Lifting-strap evidence review](https://pubmed.ncbi.nlm.nih.gov/41569827/) |
 | Selected | Pull-up sets and reps / how many sets of pull ups | Programming a session; existing frequency/rest guides cover different decisions | [Time-efficient resistance-training review](https://pubmed.ncbi.nlm.nih.gov/34125411/) |
 | Backlog | Pull-up grip endurance / grip endurance for pull ups | Fatigue management rather than muscle anatomy | [Towel comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
 | Backlog | Pull-up form range / full range of motion pull ups | Rep standard rather than common-mistakes list | [Pull-up variation EMG study](https://pubmed.ncbi.nlm.nih.gov/28011412/) |
