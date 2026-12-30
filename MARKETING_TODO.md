@@ -74,7 +74,7 @@ Coverage gap against `content/*.json` and current guide slugs. Query phrasing is
 | Status | Topic / target query | Distinct intent | Source evidence |
 |---|---|---|---|
 | Rejected: existing | Band-assisted pull-ups / band assisted pull up | Already live at `/band-assisted-pull-ups/` and four localized URLs; outside new-page scope | [ASCA band-assistance experiment](https://strengthandconditioning.org/jasc-31-3/3828-original-scientific-research-study-the-effects-of-elastic-band-assistance-during-pull-ups) |
-| Selected | Chin-up form / how to do a chin up | Step-by-step underhand technique; comparison page has a different intent | [PubMed grip comparison](https://pubmed.ncbi.nlm.nih.gov/21068680/) |
+| Done 2026-12-30 | Chin-up form / how to do a chin up | Step-by-step underhand technique; comparison page has a different intent | [PubMed grip comparison](https://pubmed.ncbi.nlm.nih.gov/21068680/) |
 | Done 2026-12-30 | Towel pull-ups / towel pull ups | Towel setup, grip demand; grip/forearm anatomy guide covers different intent | [PubMed towel comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
 | Done 2026-12-30 | Ring pull-ups / ring pull ups | Independent rotating handles; distinct from ring muscle-up and fixed-bar guide | [PubMed suspension-handle comparison](https://pubmed.ncbi.nlm.nih.gov/28828073/) |
 | Rejected: existing | Doorway pull-up bar safety / doorway pull up bar setup | `/home-pull-up-bar-guide/` already covers doorway safety and installation | [Pull-up-bar injury analysis](https://pubmed.ncbi.nlm.nih.gov/42945744/) |
