@@ -30,6 +30,7 @@
 ## Run log
 | Date | Skill / workflow | Baseline and evidence | Decision | Owner | Next review |
 |---|---|---|---|---|---|
+| 2027-01-02 | SEO health (MEN-4728; seo-health, ecc:seo, internal-linking, seo-roast) | Live crawl: 349 URLs, FATAL 0, REVENUE 0, FLUFF 0; GSC 2026-12-02..29: 0 clicks, 17 impressions, 0 page/query rows. `seo/health-log.md` | 5 localized home-to-negative-guide links. Hypothesis: more crawl paths to guide. Metric: FATAL+REVENUE count (`seo/health-log.md`) + GSC clicks for 5 linked guide URLs. Check by 2027-01-30. | Agent | 2027-01-30 |
 | 2026-12-30 | SEO articles (MEN-4636; ecc:seo, ecc:article-writing, ecc:brand-voice, ecc:market-research) | 324 sitemap URLs at start; 0 clicks / 18 impressions in 2026-11-29..12-26 GSC (`agent-ops/docs/seo/queue.md`). Candidate evidence below; no measured demand for these new queries. | Shipped 5 guides x 5 locales (towel, lifting straps, ring, chin-up technique, sets and reps). Track GSC clicks for new URLs by 2027-02-28. | Agent | 2027-02-28 |
 | 2026-12-26 | SEO health (seo-health, ecc:seo, seo-roast; MEN-4555) | Live crawl: 324 URLs, FATAL 0, REVENUE 0, FLUFF 0; GSC 2026-11-26..12-23: 0 clicks, 20 impressions, 0 page/query rows. `seo/health-log.md` | No verified fix; 0 new issues. Track organic clicks and FATAL+REVENUE next run. | Agent | 2027-01-02 |
 | 2026-10-25 | Setup | Vendored seo-audit / cro / copywriting; wrote `.agents/product-marketing.md` from repo evidence; no analytics present on site | Setup done; audit still pending owner inputs (baseline, Search Console) | Owner | 2026-10-26 |
