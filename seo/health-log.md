@@ -34,3 +34,10 @@
 - Left: none
 - Vs 2026-12-19: +35 URLs; FATAL 0 · REVENUE 0 · FLUFF 0 unchanged.
 - GSC 2026-11-26..12-23: 0 page/query rows; no page-2 or low-CTR target.
+
+## 2027-01-02 (MEN-4728)
+- Crawl: 349 URLs. FATAL 0 · REVENUE 0 · FLUFF 0
+- GSC: 0 clicks · 17 impr
+- Fixed: 5 home-to-guide links
+- Left: none
+- GSC 2026-12-02..29: 0 page/query rows; no page-2 or low-CTR target.
